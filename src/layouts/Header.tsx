@@ -1,9 +1,15 @@
 /* eslint-disable jsx-a11y/alt-text */
 /* eslint-disable @next/next/no-img-element */
+import {
+  Description,
+  Dialog,
+  DialogPanel,
+  DialogTitle,
+} from "@headlessui/react";
 import { useState } from "react";
 
 const Header = () => {
-  const [isOpened, setIsOpen] = useState<boolean>(false);
+  const [isOpen, setIsOpen] = useState<boolean>(false);
 
   const toggleMenu = () => {
     setIsOpen((prevState) => !prevState);
@@ -16,7 +22,10 @@ const Header = () => {
           <div className="w-52 h-[58px] relative">
             <img src="/csologo.svg" alt="Company Logo" />
           </div>
-          <div className="justify-start items-center gap-2 flex">
+          <button
+            onClick={toggleMenu}
+            className="justify-start items-center gap-2 flex"
+          >
             <svg
               width="24"
               height="24"
@@ -37,16 +46,99 @@ const Header = () => {
                 fill="black"
               />
             </svg>
-            <button
-              onClick={toggleMenu}
-              className="text-black text-base font-bold font-['Roboto'] leading-tight"
-            >
+            <div className="text-black text-base font-bold font-['Roboto'] leading-tight">
               Menu
-            </button>
-          </div>
+            </div>
+          </button>
         </div>
       </div>
-      {isOpened && (
+      <Dialog
+        open={isOpen}
+        onClose={() => setIsOpen(false)}
+        className="relative z-50"
+      >
+        <div className="fixed inset-0 flex w-screen items-center justify-center">
+          <DialogPanel className="w-full space-y-4 border bg-white pb-12 min-h-full">
+            <div className="px-5 py-6">
+              <div className="container max-w-7xl flex items-center justify-between gap-2">
+                <div className="w-52 h-[58px] relative"></div>
+                <button
+                  onClick={toggleMenu}
+                  className="justify-start items-center gap-2 flex"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g>
+                      <g>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M17.3174 2.6825C17.3756 2.74056 17.4218 2.80953 17.4533 2.88546C17.4848 2.96139 17.501 3.04279 17.501 3.125C17.501 3.20721 17.4848 3.28861 17.4533 3.36454C17.4218 3.44047 17.3756 3.50944 17.3174 3.5675L3.5674 17.3175C3.45004 17.4349 3.29087 17.5008 3.1249 17.5008C2.95893 17.5008 2.79975 17.4349 2.6824 17.3175C2.56504 17.2001 2.49911 17.041 2.49911 16.875C2.49911 16.709 2.56504 16.5499 2.6824 16.4325L16.4324 2.6825C16.4905 2.6243 16.5594 2.57812 16.6354 2.54661C16.7113 2.5151 16.7927 2.49888 16.8749 2.49888C16.9571 2.49888 17.0385 2.5151 17.1144 2.54661C17.1904 2.57812 17.2593 2.6243 17.3174 2.6825Z"
+                          fill="#212529"
+                        />
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M2.6824 2.6825C2.62419 2.74056 2.57801 2.80953 2.54651 2.88546C2.515 2.96139 2.49878 3.04279 2.49878 3.125C2.49878 3.20721 2.515 3.28861 2.54651 3.36454C2.57801 3.44047 2.62419 3.50944 2.6824 3.5675L16.4324 17.3175C16.5498 17.4349 16.7089 17.5008 16.8749 17.5008C17.0409 17.5008 17.2 17.4349 17.3174 17.3175C17.4348 17.2001 17.5007 17.041 17.5007 16.875C17.5007 16.709 17.4348 16.5499 17.3174 16.4325L3.5674 2.6825C3.50934 2.6243 3.44037 2.57812 3.36444 2.54661C3.28851 2.5151 3.20711 2.49888 3.1249 2.49888C3.04269 2.49888 2.96129 2.5151 2.88535 2.54661C2.80942 2.57812 2.74045 2.6243 2.6824 2.6825Z"
+                          fill="#212529"
+                        />
+                      </g>
+                    </g>
+                  </svg>
+
+                  <div className="text-black text-base font-bold font-['Roboto'] leading-tight">
+                    Close
+                  </div>
+                </button>
+              </div>
+            </div>
+            <div className="container max-w-7xl">
+              <div className="grid grid-cols-2 gap-4">
+                <div>
+                  <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
+                    Menu
+                  </div>
+                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
+                    1. Who We Are
+                  </div>
+                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
+                    2. How We Work
+                  </div>
+                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
+                    3. Resources
+                  </div>
+                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
+                    4. News & Updates
+                  </div>
+                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
+                    5. Contact Us
+                  </div>
+                </div>
+                <div>
+                  <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
+                    Resources
+                  </div>
+                  <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
+                    File
+                  </div>
+                  <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
+                    Tools
+                  </div>
+                  <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
+                    Reports
+                  </div>
+                </div>
+              </div>
+            </div>
+          </DialogPanel>
+        </div>
+      </Dialog>
+      {/*       {isOpen && (
         <div className="fixed inset-x-0 end-0 w-screen bg-white z-10 top-28 bottom-0 pt-10 px-6">
           <div className="container">
             <div className="grid grid-cols-2 gap-4">
@@ -87,7 +179,7 @@ const Header = () => {
             </div>
           </div>
         </div>
-      )}
+      )} */}
     </>
   );
 };
