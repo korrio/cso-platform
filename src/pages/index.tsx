@@ -126,7 +126,7 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-12 w-full">
               <div className="col-span-3"></div>
               <div className="col-span-9">
-                <img src="/map.png" className="w-full" />
+                <img src="/map.svg" className="w-full" />
               </div>
             </div>
             <div className="absolute left-0 bottom-0 pl-5">
