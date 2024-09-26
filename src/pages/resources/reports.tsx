@@ -58,7 +58,7 @@ export default function Reports() {
           </h2>
           <p className="text-black text-base font-normal font-['Roboto'] leading-[17.60px]">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
-            amet at molestie mattis.
+            amet at molestie mattis. 
           </p>
         </div>
       </div>
