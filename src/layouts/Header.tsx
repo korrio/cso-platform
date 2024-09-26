@@ -1,11 +1,7 @@
 /* eslint-disable jsx-a11y/alt-text */
 /* eslint-disable @next/next/no-img-element */
-import {
-  Description,
-  Dialog,
-  DialogPanel,
-  DialogTitle,
-} from "@headlessui/react";
+import { Dialog, DialogPanel } from "@headlessui/react";
+import Link from "next/link";
 import { useState } from "react";
 
 const Header = () => {
@@ -14,6 +10,29 @@ const Header = () => {
   const toggleMenu = () => {
     setIsOpen((prevState) => !prevState);
   };
+
+  const menuList = [
+    {
+      name: "Who We Are",
+      slug: "who-we-are",
+    },
+    {
+      name: "How We Work",
+      slug: "",
+    },
+    {
+      name: "Resources",
+      slug: "",
+    },
+    {
+      name: "News & Updates",
+      slug: "news",
+    },
+    {
+      name: "Contact Us",
+      slug: "contact",
+    },
+  ];
 
   return (
     <>
@@ -103,21 +122,15 @@ const Header = () => {
                   <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
                     Menu
                   </div>
-                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                    1. Who We Are
-                  </div>
-                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                    2. How We Work
-                  </div>
-                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                    3. Resources
-                  </div>
-                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                    4. News & Updates
-                  </div>
-                  <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                    5. Contact Us
-                  </div>
+                  {menuList.map((menu, index) => (
+                    <Link
+                      className="block text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4"
+                      href={menu.slug}
+                      key={index}
+                    >
+                      {menu.name}
+                    </Link>
+                  ))}
                 </div>
                 <div>
                   <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
