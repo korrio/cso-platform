@@ -6,6 +6,7 @@ import { useState } from "react";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
+  const [subMenu, setSubMenu] = useState<{ name: string; slug: string }[]>([]);
 
   const toggleMenu = () => {
     setIsOpen((prevState) => !prevState);
@@ -14,23 +15,47 @@ const Header = () => {
   const menuList = [
     {
       name: "Who We Are",
-      slug: "who-we-are",
+      slug: "/who-we-are",
     },
     {
       name: "How We Work",
       slug: "",
+      subMenu: [
+        {
+          name: "Where we work",
+          slug: "/where-we-work",
+        },
+        {
+          name: "Our Partners",
+          slug: "/our-partners",
+        },
+      ],
     },
     {
       name: "Resources",
       slug: "",
+      subMenu: [
+        {
+          name: "File",
+          slug: "/resources/file",
+        },
+        {
+          name: "Tool",
+          slug: "/resources/tools",
+        },
+        {
+          name: "Reports",
+          slug: "/resources/reports",
+        },
+      ],
     },
     {
       name: "News & Updates",
-      slug: "news",
+      slug: "/news",
     },
     {
       name: "Contact Us",
-      slug: "contact",
+      slug: "/contact",
     },
   ];
 
@@ -39,7 +64,9 @@ const Header = () => {
       <div className="px-5 py-6">
         <div className="container max-w-7xl flex items-center justify-between gap-2">
           <div className="w-52 h-[58px] relative">
-            <img src="/csologo.svg" alt="Company Logo" />
+            <Link href={"/"}>
+              <img src="/csologo.svg" alt="Company Logo" />
+            </Link>
           </div>
           <button
             onClick={toggleMenu}
@@ -122,9 +149,33 @@ const Header = () => {
                   <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
                     Menu
                   </div>
-                  {menuList.map((menu, index) => (
+                  {menuList.map((menu, index) =>
+                    menu.subMenu ? (
+                      <button
+                        className="block text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4"
+                        onClick={() => setSubMenu(menu.subMenu)}
+                        key={index}
+                      >
+                        {menu.name}
+                      </button>
+                    ) : (
+                      <Link
+                        className="block text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4"
+                        href={menu.slug}
+                        key={index}
+                      >
+                        {menu.name}
+                      </Link>
+                    )
+                  )}
+                </div>
+                <div>
+                  <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
+                    Resources
+                  </div>
+                  {subMenu.map((menu, index) => (
                     <Link
-                      className="block text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4"
+                      className="block text-black text-4xl font-light font-['Roboto'] leading-[43.20px]"
                       href={menu.slug}
                       key={index}
                     >
@@ -132,67 +183,11 @@ const Header = () => {
                     </Link>
                   ))}
                 </div>
-                <div>
-                  <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
-                    Resources
-                  </div>
-                  <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
-                    File
-                  </div>
-                  <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
-                    Tools
-                  </div>
-                  <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
-                    Reports
-                  </div>
-                </div>
               </div>
             </div>
           </DialogPanel>
         </div>
       </Dialog>
-      {/*       {isOpen && (
-        <div className="fixed inset-x-0 end-0 w-screen bg-white z-10 top-28 bottom-0 pt-10 px-6">
-          <div className="container">
-            <div className="grid grid-cols-2 gap-4">
-              <div>
-                <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
-                  Menu
-                </div>
-                <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                  1. Who We Are
-                </div>
-                <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                  2. How We Work
-                </div>
-                <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                  3. Resources
-                </div>
-                <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                  4. News & Updates
-                </div>
-                <div className="text-black text-5xl font-bold font-['Roboto'] leading-[57.60px] mb-4">
-                  5. Contact Us
-                </div>
-              </div>
-              <div>
-                <div className="text-[#818285] text-2xl font-extralight font-['Roboto'] leading-[28.80px] pb-8">
-                  Resources
-                </div>
-                <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
-                  File
-                </div>
-                <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
-                  Tools
-                </div>
-                <div className="text-black text-4xl font-light font-['Roboto'] leading-[43.20px]">
-                  Reports
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      )} */}
     </>
   );
 };
