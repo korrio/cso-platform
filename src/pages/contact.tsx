@@ -5,10 +5,10 @@ export default function Contact() {
     <MainLayout>
       <div className="py-6 px-5">
         <div className="container max-w-7xl">
-          <div className="text-black text-xl font-light font-['Roboto'] leading-snug">
+          <div className="text-black text-xl font-light  leading-snug">
             Contact us
           </div>
-          <h2 className="text-black text-[40px] font-medium font-['Roboto'] leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Reach Out
           </h2>
         </div>

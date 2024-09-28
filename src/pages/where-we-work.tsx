@@ -48,10 +48,10 @@ export default function WhereWeWork() {
     <MainLayout>
       <div className="py-6 px-5">
         <div className="container max-w-7xl">
-          <h2 className="text-black text-[40px] font-medium font-['Roboto'] leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Where we work
           </h2>
-          <p className="text-black text-base font-normal font-['Roboto'] leading-[17.60px]">
+          <p className="text-black text-base font-normal  leading-[17.60px]">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
             amet at molestie mattis.
           </p>
@@ -65,10 +65,10 @@ export default function WhereWeWork() {
               <div className="flex items-center" key={index}>
                 <img className="w-[90px] h-[90px]" src={work.image} alt="work"/>
                 <div>
-                  <div className="text-[#161313] text-xl font-bold font-['Roboto'] leading-7">
+                  <div className="text-[#161313] text-xl font-bold  leading-7">
                     {work.title}
                   </div>
-                  <div className="text-black text-base font-normal font-['Roboto'] leading-snug">
+                  <div className="text-black text-base font-normal  leading-snug">
                     {work.description}
                   </div>
                 </div>

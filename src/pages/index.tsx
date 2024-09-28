@@ -7,10 +7,10 @@ export default function Home() {
         <div className="h-[600px] py-16 flex items-center">
           <div className="container max-w-7xl px-5">
             <div className="h-[115px] relative">
-              <div className="text-black text-[40px] font-extralight font-['Roboto'] leading-[48px]">
+              <div className="text-black text-[40px] font-extralight  leading-[48px]">
                 CSO PLATFORM
               </div>
-              <div className="text-black text-[64px] font-bold font-['Roboto'] leading-[76.80px]">
+              <div className="text-black text-[64px] font-bold  leading-[76.80px]">
                 Supporting Malaria free community
               </div>
             </div>
@@ -24,7 +24,7 @@ export default function Home() {
                 style={{ borderBottomColor: "#ffc50c" }}
               >
                 <img className="w-4 h-4" src="/brand-bullet.svg" />
-                <div className="text-black text-xl font-thin font-['Roboto']">
+                <div className="text-black text-xl font-thin ">
                   News and Update
                 </div>
               </div>
@@ -36,18 +36,18 @@ export default function Home() {
                       src="https://via.placeholder.com/295x164"
                     />
                   </div>
-                  <div className="self-stretch h-[60px] text-black text-xl font-medium font-['Roboto']">
+                  <div className="self-stretch h-[60px] text-black text-xl font-medium ">
                     Contrary to popular belief, Lorem Ipsum is not simply random
                     text
                   </div>
-                  <div className="self-stretch text-[#818285] text-base font-normal font-['Roboto']">
+                  <div className="self-stretch text-[#818285] text-base font-normal ">
                     4 Minutes .{" "}
                   </div>
                   <div className="self-stretch justify-between items-end inline-flex">
-                    <div className="text-[#818285] text-sm font-normal font-['Roboto'] leading-[21px]">
+                    <div className="text-[#818285] text-sm font-normal  leading-[21px]">
                       June 24, 2024 .
                     </div>
-                    <div className="text-[#0277b9] text-base font-normal font-['Roboto'] underline">
+                    <div className="text-[#0277b9] text-base font-normal  underline">
                       READ MORE
                     </div>
                   </div>
@@ -60,7 +60,7 @@ export default function Home() {
                 style={{ borderBottomColor: "#0283cb" }}
               >
                 <img className="w-4 h-4" src="/brand-bullet.svg" />
-                <div className="text-black text-xl font-thin font-['Roboto']">
+                <div className="text-black text-xl font-thin ">
                   New Tools and Resources
                 </div>
               </div>
@@ -70,7 +70,7 @@ export default function Home() {
                     className="self-stretch h-[341px]"
                     src="https://via.placeholder.com/610x341"
                   />
-                  <div className="self-stretch text-[#013755] text-[32px] font-medium font-['Roboto'] leading-[38.40px]">
+                  <div className="self-stretch text-[#013755] text-[32px] font-medium  leading-[38.40px]">
                     PREVENTION OF RE-ESTABLISHMENT (POR) WORKSHOP REPORT, 27
                     September 2023, Thailand
                   </div>
@@ -83,24 +83,24 @@ export default function Home() {
                 style={{ borderBottomColor: "#60b706" }}
               >
                 <img className="w-4 h-4" src="/brand-bullet.svg" />
-                <div className="text-black text-xl font-thin font-['Roboto']">
+                <div className="text-black text-xl font-thin ">
                   New Report
                 </div>
               </div>
               <div>
                 <div className="flex-col justify-start items-start gap-3 inline-flex">
-                  <div className="text-black text-[32px] font-medium font-['Roboto']">
+                  <div className="text-black text-[32px] font-medium ">
                     Contrary to popular belief, Lorem Ipsum is not simply random
                     text
                   </div>
-                  <div className="self-stretch text-[#818285] text-base font-normal font-['Roboto'] leading-normal">
+                  <div className="self-stretch text-[#818285] text-base font-normal  leading-normal">
                     4 Minutes .{" "}
                   </div>
                   <div className="self-stretch justify-between items-end inline-flex">
-                    <div className="text-[#818285] text-sm font-normal font-['Roboto'] leading-[21px]">
+                    <div className="text-[#818285] text-sm font-normal  leading-[21px]">
                       June 24, 2024{" "}
                     </div>
-                    <div className="text-[#0277b9] text-base font-normal font-['Roboto'] underline leading-normal">
+                    <div className="text-[#0277b9] text-base font-normal  underline leading-normal">
                       READ MORE
                     </div>
                   </div>
@@ -112,11 +112,11 @@ export default function Home() {
         <div className="container max-w-7xl px-5 py-16">
           <div className="flex-col justify-start items-start gap-8 inline-flex relative">
             <div className="self-stretch flex-col justify-start items-center gap-2 flex">
-              <h2 className="text-center text-[#21272a] text-[42px] font-bold font-['Roboto'] leading-[46.20px]">
+              <h2 className="text-center text-[#21272a] text-[42px] font-bold  leading-[46.20px]">
                 Bibendum amet at molestie mattis.
               </h2>
             </div>
-            <p className="self-stretch text-center text-[#21272a] text-lg font-normal font-['Roboto'] leading-[25.20px]">
+            <p className="self-stretch text-center text-[#21272a] text-lg font-normal  leading-[25.20px]">
               Rhoncus morbi et augue nec, in id ullamcorper at sit. Condimentum
               sit nunc in eros scelerisque sed. Commodo in viverra nunc,
               ullamcorper ut. Non, amet, aliquet scelerisque nullam sagittis,
@@ -152,11 +152,11 @@ export default function Home() {
                     </div>
                     <div className="grow shrink basis-0 flex-col justify-start items-start inline-flex">
                       <div className="self-stretch justify-start items-center gap-2 inline-flex">
-                        <div className="grow shrink basis-0 text-[#21272a] text-2xl font-bold font-['Roboto']">
+                        <div className="grow shrink basis-0 text-[#21272a] text-2xl font-bold ">
                           250+
                         </div>
                       </div>
-                      <div className="text-[#697077] text-base font-normal font-['Roboto']">
+                      <div className="text-[#697077] text-base font-normal ">
                         Happy customer
                       </div>
                     </div>
@@ -183,11 +183,11 @@ export default function Home() {
                     </div>
                     <div className="grow shrink basis-0 flex-col justify-start items-start inline-flex">
                       <div className="self-stretch justify-start items-center gap-2 inline-flex">
-                        <div className="grow shrink basis-0 text-[#21272a] text-2xl font-bold font-['Roboto']">
+                        <div className="grow shrink basis-0 text-[#21272a] text-2xl font-bold ">
                           600+
                         </div>
                       </div>
-                      <div className="text-[#697077] text-base font-normal font-['Roboto']">
+                      <div className="text-[#697077] text-base font-normal ">
                         Completed projects
                       </div>
                     </div>
@@ -214,11 +214,11 @@ export default function Home() {
                     </div>
                     <div className="grow shrink basis-0 flex-col justify-start items-start inline-flex">
                       <div className="self-stretch justify-start items-center gap-2 inline-flex">
-                        <div className="grow shrink basis-0 text-[#21272a] text-2xl font-bold font-['Roboto']">
+                        <div className="grow shrink basis-0 text-[#21272a] text-2xl font-bold ">
                           1.8K+
                         </div>
                       </div>
-                      <div className="text-[#697077] text-base font-normal font-['Roboto']">
+                      <div className="text-[#697077] text-base font-normal ">
                         Available Resources
                       </div>
                     </div>
@@ -245,11 +245,11 @@ export default function Home() {
                     </div>
                     <div className="grow shrink basis-0 flex-col justify-start items-start inline-flex">
                       <div className="self-stretch justify-start items-center gap-2 inline-flex">
-                        <div className="grow shrink basis-0 text-[#21272a] text-2xl font-bold font-['Roboto']">
+                        <div className="grow shrink basis-0 text-[#21272a] text-2xl font-bold ">
                           11K+
                         </div>
                       </div>
-                      <div className="text-[#697077] text-base font-normal font-['Roboto']">
+                      <div className="text-[#697077] text-base font-normal ">
                         Subscribers
                       </div>
                     </div>
@@ -260,7 +260,7 @@ export default function Home() {
           </div>
         </div>
         <div className="container max-w-7xl px-5 py-16">
-          <div className="text-[#014870] text-[40px] font-bold font-['Roboto'] leading-[48px]">
+          <div className="text-[#014870] text-[40px] font-bold  leading-[48px]">
             Social Network
           </div>
         </div>

@@ -56,10 +56,10 @@ export default function News() {
     <MainLayout>
       <div className="py-6 px-5">
         <div className="container max-w-7xl">
-          <h2 className="text-black text-[40px] font-medium font-['Roboto'] leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             News & Updates
           </h2>
-          <p className="text-black text-base font-normal font-['Roboto'] leading-[17.60px]">
+          <p className="text-black text-base font-normal  leading-[17.60px]">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
             amet at molestie mattis.
           </p>
@@ -84,19 +84,19 @@ export default function News() {
                     
                   />
                 </div>
-                <div className="self-stretch h-[60px] text-black text-xl font-medium font-['Roboto']">
+                <div className="self-stretch h-[60px] text-black text-xl font-medium ">
                   {post.attributes.title}
                 </div>
-                <div className="self-stretch text-[#818285] text-base font-normal font-['Roboto']">
+                <div className="self-stretch text-[#818285] text-base font-normal ">
                   4 Minutes .{" "}
                 </div>
                 <div className="self-stretch justify-between items-end inline-flex">
-                  <div className="text-[#818285] text-sm font-normal font-['Roboto'] leading-[21px]">
+                  <div className="text-[#818285] text-sm font-normal  leading-[21px]">
                     June 24, 2024 .
                   </div>
                   <Link
-                    href={`/article/${post.attributes.slug}`}
-                    className="text-[#0277b9] text-base font-normal font-['Roboto'] underline"
+                    href={`/news/${post.attributes.slug}`}
+                    className="text-[#0277b9] text-base font-normal  underline"
                   >
                     READ MORE
                   </Link>

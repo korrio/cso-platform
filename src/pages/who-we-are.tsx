@@ -5,10 +5,10 @@ export default function WhoWeAre() {
     <MainLayout>
       <div className="py-6 px-5">
         <div className="container max-w-7xl">
-          <h2 className="text-black text-[40px] font-medium font-['Roboto'] leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Who We Are
           </h2>
-          <p className="text-black text-base font-normal font-['Roboto'] leading-[17.60px]">
+          <p className="text-black text-base font-normal  leading-[17.60px]">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
             amet at molestie mattis.
           </p>
@@ -33,7 +33,7 @@ export default function WhoWeAre() {
             CSO representatives in Regional Artemisinin-resistance Initiative 3
             Elimination (RAI3E) for 2021-2023 at RSC.
           </p>
-          <h3 className="text-black text-2xl font-bold font-['Roboto'] uppercase leading-relaxed">
+          <h3 className="text-black text-2xl font-bold  uppercase leading-relaxed">
             History
           </h3>
           <p>
@@ -53,10 +53,10 @@ export default function WhoWeAre() {
             system is difficult to reach the community.
           </p>
           <div className="">
-            <div className="text-center text-[#e9194b] text-4xl font-bold font-['Roboto'] uppercase leading-9 tracking-wide">
+            <div className="text-center text-[#e9194b] text-4xl font-bold  uppercase leading-9 tracking-wide">
               Leadership Team
             </div>
-            <div className="text-center text-[#014870] text-[42px] font-light font-['Roboto'] leading-[46.20px]">
+            <div className="text-center text-[#014870] text-[42px] font-light  leading-[46.20px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit.
               <br />
               Bibendum amet at molestie mattis.
@@ -65,13 +65,13 @@ export default function WhoWeAre() {
           <div className="flex-col justify-start items-start gap-12 inline-flex">
             <div className="self-stretch h-[125px] flex-col justify-start items-center gap-2 flex">
               <div className="self-stretch text-center"></div>
-              <div className="self-stretch text-[#21272a] text-[42px] font-bold font-['Roboto'] leading-[46.20px]">
+              <div className="self-stretch text-[#21272a] text-[42px] font-bold  leading-[46.20px]">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                 <br />
                 Bibendum amet at molestie mattis.
               </div>
             </div>
-            <div className="self-stretch text-center text-[#21272a] text-lg font-normal font-['Roboto'] leading-[25.20px]">
+            <div className="self-stretch text-center text-[#21272a] text-lg font-normal  leading-[25.20px]">
               Rhoncus morbi et augue nec, in id ullamcorper at sit. Condimentum
               sit nunc in eros scelerisque sed. Commodo in viverra nunc,
               ullamcorper ut. Non, amet, aliquet scelerisque nullam sagittis,
@@ -80,49 +80,49 @@ export default function WhoWeAre() {
             </div>
           </div>
           <div className="h-[336px] relative">
-            <div className="left-[4px] top-[32px] absolute text-justify text-[#0277b9] text-2xl font-medium font-['Roboto'] leading-[28.80px]">
+            <div className="left-[4px] top-[32px] absolute text-justify text-[#0277b9] text-2xl font-medium  leading-[28.80px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
               amet at molestie mattis. Lorem ipsum dolor sit amet, consectetur
               adipiscing elit. Bibendum amet at molestie mattis.
             </div>
-            <div className="left-[4px] top-[205px] absolute text-justify text-[#0277b9] text-2xl font-medium font-['Roboto'] leading-[28.80px]">
+            <div className="left-[4px] top-[205px] absolute text-justify text-[#0277b9] text-2xl font-medium  leading-[28.80px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
               amet at molestie mattis. Lorem ipsum dolor sit amet, consectetur
               adipiscing elit. Bibendum amet at molestie mattis.
             </div>
-            <div className="left-[1009px] top-[77px] absolute text-[#e9194b] text-7xl font-black font-['Roboto'] leading-[86.40px]">
+            <div className="left-[1009px] top-[77px] absolute text-[#e9194b] text-7xl font-black  leading-[86.40px]">
               ”
             </div>
-            <div className="left-[1009px] top-[250px] absolute text-[#e9194b] text-7xl font-black font-['Roboto'] leading-[86.40px]">
+            <div className="left-[1009px] top-[250px] absolute text-[#e9194b] text-7xl font-black  leading-[86.40px]">
               ”
             </div>
-            <div className="left-0 top-0 absolute text-[#e9194b] text-7xl font-black font-['Roboto'] leading-[86.40px]">
+            <div className="left-0 top-0 absolute text-[#e9194b] text-7xl font-black  leading-[86.40px]">
               “
             </div>
-            <div className="left-0 top-[173px] absolute text-[#e9194b] text-7xl font-black font-['Roboto'] leading-[86.40px]">
+            <div className="left-0 top-[173px] absolute text-[#e9194b] text-7xl font-black  leading-[86.40px]">
               “
             </div>
-            <div className="left-[917px] top-[138px] absolute text-black text-base font-semibold font-['Roboto'] leading-none tracking-wide">
+            <div className="left-[917px] top-[138px] absolute text-black text-base font-semibold  leading-none tracking-wide">
               Darrell Steward
             </div>
-            <div className="left-[917px] top-[311px] absolute text-black text-base font-semibold font-['Roboto'] leading-none tracking-wide">
+            <div className="left-[917px] top-[311px] absolute text-black text-base font-semibold  leading-none tracking-wide">
               Darrell Steward
             </div>
-            <div className="left-[890px] top-[138px] absolute text-black text-base font-normal font-['Roboto'] leading-none tracking-wide">
+            <div className="left-[890px] top-[138px] absolute text-black text-base font-normal  leading-none tracking-wide">
               By
             </div>
-            <div className="left-[890px] top-[311px] absolute text-black text-base font-normal font-['Roboto'] leading-none tracking-wide">
+            <div className="left-[890px] top-[311px] absolute text-black text-base font-normal  leading-none tracking-wide">
               By
             </div>
           </div>
           <div className="py-20 flex-col justify-start items-center gap-12 inline-flex">
             <div className="self-stretch h-[169px] flex-col justify-start items-start gap-12 flex">
               <div className="self-stretch h-[46px] flex-col justify-start items-center gap-2 flex">
-                <div className="self-stretch text-[#21272a] text-[42px] font-bold font-['Roboto'] leading-[46.20px]">
+                <div className="self-stretch text-[#21272a] text-[42px] font-bold  leading-[46.20px]">
                   Impact Statistics
                 </div>
               </div>
-              <div className="self-stretch text-center text-[#21272a] text-lg font-normal font-['Roboto'] leading-[25.20px]">
+              <div className="self-stretch text-center text-[#21272a] text-lg font-normal  leading-[25.20px]">
                 Rhoncus morbi et augue nec, in id ullamcorper at sit.
                 Condimentum sit nunc in eros scelerisque sed. Commodo in viverra
                 nunc, ullamcorper ut. Non, amet, aliquet scelerisque nullam
@@ -136,11 +136,11 @@ export default function WhoWeAre() {
                 <div className="self-stretch justify-center items-start gap-4 inline-flex">
                   <div className="grow shrink basis-0 flex-col justify-start items-start inline-flex">
                     <div className="self-stretch justify-start items-center gap-2 inline-flex">
-                      <div className="grow shrink basis-0 text-center text-[#0283cb] text-2xl font-bold font-['Roboto'] leading-relaxed">
+                      <div className="grow shrink basis-0 text-center text-[#0283cb] text-2xl font-bold  leading-relaxed">
                         250+
                       </div>
                     </div>
-                    <div className="self-stretch text-center text-[#697077] text-base font-normal font-['Roboto'] leading-snug">
+                    <div className="self-stretch text-center text-[#697077] text-base font-normal  leading-snug">
                       Happy customer
                     </div>
                   </div>
@@ -151,11 +151,11 @@ export default function WhoWeAre() {
                 <div className="self-stretch justify-center items-start gap-4 inline-flex">
                   <div className="grow shrink basis-0 flex-col justify-start items-start inline-flex">
                     <div className="self-stretch justify-start items-center gap-2 inline-flex">
-                      <div className="grow shrink basis-0 text-center text-[#ffc50c] text-2xl font-bold font-['Roboto'] leading-relaxed">
+                      <div className="grow shrink basis-0 text-center text-[#ffc50c] text-2xl font-bold  leading-relaxed">
                         600+
                       </div>
                     </div>
-                    <div className="self-stretch text-center text-[#697077] text-base font-normal font-['Roboto'] leading-snug">
+                    <div className="self-stretch text-center text-[#697077] text-base font-normal  leading-snug">
                       Completed projects
                     </div>
                   </div>
@@ -166,11 +166,11 @@ export default function WhoWeAre() {
                 <div className="self-stretch justify-center items-start gap-4 inline-flex">
                   <div className="grow shrink basis-0 flex-col justify-start items-start inline-flex">
                     <div className="self-stretch justify-start items-center gap-2 inline-flex">
-                      <div className="grow shrink basis-0 text-center text-[#60b706] text-2xl font-bold font-['Roboto'] leading-relaxed">
+                      <div className="grow shrink basis-0 text-center text-[#60b706] text-2xl font-bold  leading-relaxed">
                         1.8K+
                       </div>
                     </div>
-                    <div className="self-stretch text-center text-[#697077] text-base font-normal font-['Roboto'] leading-snug">
+                    <div className="self-stretch text-center text-[#697077] text-base font-normal  leading-snug">
                       Available Resources
                     </div>
                   </div>
@@ -181,11 +181,11 @@ export default function WhoWeAre() {
                 <div className="self-stretch justify-center items-start gap-4 inline-flex">
                   <div className="grow shrink basis-0 flex-col justify-start items-start inline-flex">
                     <div className="self-stretch justify-start items-center gap-2 inline-flex">
-                      <div className="grow shrink basis-0 text-center text-[#e9194b] text-2xl font-bold font-['Roboto'] leading-relaxed">
+                      <div className="grow shrink basis-0 text-center text-[#e9194b] text-2xl font-bold  leading-relaxed">
                         11K+
                       </div>
                     </div>
-                    <div className="self-stretch text-center text-[#697077] text-base font-normal font-['Roboto'] leading-snug">
+                    <div className="self-stretch text-center text-[#697077] text-base font-normal  leading-snug">
                       Subscribers
                     </div>
                   </div>
