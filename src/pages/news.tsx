@@ -1,54 +1,57 @@
 import MainLayout from "@/layouts/MainLayout";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import Image from "next/image";
+
+interface Media {
+  id: number;
+  attributes: {
+    url: string;
+  };
+}
+
+interface ArticleAttributes {
+  title: string;
+  slug: string;
+  createdAt: string;
+  updatedAt: string;
+  publishedAt: string;
+  locale: string;
+  ckeditor_content: string;
+  image: {
+    data: Media;
+  };
+}
+
+// Interface for each article object
+interface Article {
+  id: number;
+  attributes: ArticleAttributes;
+}
 
 export default function News() {
-  interface FileItem {
-    filename: string;
-    fileType: string;
-    url: string;
-  }
+  const [posts, setPosts] = useState<Article[]>([]);
 
-  const fileList: FileItem[] = [
-    {
-      filename: "File name no.001 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.002 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.003 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.004 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.001 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.002 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.003 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.004 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-  ];
+  useEffect(() => {
+    const getDetails = async () => {
+      const res = await fetch(
+        `https://api.cso-platform.org/api/articles?fields[0]=title&fields[1]=slug&&fields[2]=publishedAt&populate[image][fields][1]=url&pagination[limit]=12`,
+        {
+          method: "GET",
+        }
+      );
+      const data = await res.json();
+      setPosts(data.data);
+      console.log("data", data);
+      // const filteredContent = data.filter(function (item: any) {
+      //     return item.status === "watched";
+      // });
+      // setContent(filteredContent)
+      //setIsLoading(false)
+    };
+    getDetails();
+  }, []);
+
   return (
     <MainLayout>
       <div className="py-6 px-5">
@@ -64,21 +67,25 @@ export default function News() {
       </div>
       <div className="py-6">
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {fileList.map((file, index) => (
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+            {posts.map((post, index) => (
               <div
                 className="flex-col justify-start items-start gap-3 inline-flex"
                 key={index}
               >
                 <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
-                  <img
+                  <Image
+                    src={`https://api.cso-platform.org${post.attributes.image.data.attributes.url}`}
                     className="self-stretch h-[164px]"
-                    src="https://via.placeholder.com/295x164"
+                    width={302}
+                    height={164}
+                    alt="Picture of the author"
+                    style={{objectFit: "cover"}}
+                    
                   />
                 </div>
                 <div className="self-stretch h-[60px] text-black text-xl font-medium font-['Roboto']">
-                  Contrary to popular belief, Lorem Ipsum is not simply random
-                  text
+                  {post.attributes.title}
                 </div>
                 <div className="self-stretch text-[#818285] text-base font-normal font-['Roboto']">
                   4 Minutes .{" "}
@@ -87,9 +94,12 @@ export default function News() {
                   <div className="text-[#818285] text-sm font-normal font-['Roboto'] leading-[21px]">
                     June 24, 2024 .
                   </div>
-                  <div className="text-[#0277b9] text-base font-normal font-['Roboto'] underline">
+                  <Link
+                    href={`/article/${post.attributes.slug}`}
+                    className="text-[#0277b9] text-base font-normal font-['Roboto'] underline"
+                  >
                     READ MORE
-                  </div>
+                  </Link>
                 </div>
               </div>
             ))}
