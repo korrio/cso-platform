@@ -1,6 +1,23 @@
 import MainLayout from "@/layouts/MainLayout";
 import { GetServerSideProps } from "next";
+
 import Image from "next/image";
+import {
+  EmailShareButton,
+  FacebookShareButton,
+  TwitterShareButton,
+  EmailIcon,
+  FacebookIcon,
+  XIcon,
+} from "react-share";
+
+interface Category {
+  id: number;
+  attributes: {
+    name: string;
+    slug: string;
+  };
+}
 
 interface Media {
   id: number;
@@ -13,8 +30,12 @@ interface PageData {
   attributes: {
     title: string;
     ckeditor_content: string;
+    slug: string;
     image: {
       data: Media;
+    };
+    category: {
+      data: Category;
     };
   };
 }
@@ -24,15 +45,44 @@ interface NewsDetailProps {
 }
 
 const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
+  const SITE_URL = `https://www.cso-platform.org`;
+  const NEWS_FULL_URL = `${SITE_URL}/${pageData.attributes.slug}`;
+
   return (
     <MainLayout>
       <div className="container max-w-7xl px-5">
-        <div className="text-black text-4xl font-normal leading-[43.20px]">
+        <div className="text-black text-4xl font-normal leading-[43.20px] mb-4">
           {pageData.attributes.title}
         </div>
         <div className="h-6 justify-start items-center gap-4 inline-flex">
-          <div className="text-[#818285] text-base font-normal leading-tight">
+          <div className="text-[#818285] text-base font-normal leading-tight flex items-center">
             Share on :
+            <div className="flex">
+              <EmailShareButton url={NEWS_FULL_URL}>
+                <EmailIcon
+                  size={32}
+                  round={true}
+                  bgStyle={{ fill: "transparent" }}
+                  iconFillColor="#000000"
+                />
+              </EmailShareButton>
+              <FacebookShareButton url={NEWS_FULL_URL}>
+                <FacebookIcon
+                  size={32}
+                  round={true}
+                  bgStyle={{ fill: "transparent" }}
+                  iconFillColor="#000000"
+                />
+              </FacebookShareButton>
+              <TwitterShareButton url={NEWS_FULL_URL}>
+                <XIcon
+                  size={32}
+                  round={true}
+                  bgStyle={{ fill: "transparent" }}
+                  iconFillColor="#000000"
+                />
+              </TwitterShareButton>
+            </div>
           </div>
           <div className="justify-start items-center gap-2 flex">
             <div className="w-6 h-6 relative" />
@@ -44,7 +94,7 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
         </div>
         <div className="w-full max-h-[600px] sm:max-h-[400px] lg:max-h-[600px] overflow-hidden pt-10">
           <Image
-            src={`https://api.cso-platform.org${pageData.attributes.image.data.attributes.url}`}
+            src={`${process.env.NEXT_PUBLIC_API_URL}${pageData.attributes.image.data.attributes.url}`}
             alt="Full Width Image"
             layout="responsive"
             width={1920}
@@ -53,11 +103,17 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
           />
         </div>
         <div
-          className="py-10 text-black text-xl font-light leading-[34px]"
+          className="py-10 text-black ck-content text-xl font-light leading-[34px]"
           dangerouslySetInnerHTML={{
-            __html: pageData.attributes.ckeditor_content,
+            __html: pageData.attributes.ckeditor_content.replaceAll(
+                '"/uploads',
+                `"${process.env.NEXT_PUBLIC_API_URL}/uploads`
+              ),
           }}
         ></div>
+        <div className="text-black text-[40px] font-medium leading-[44px]">
+          Related {pageData.attributes.category.data.attributes.name}
+        </div>
       </div>
     </MainLayout>
   );
@@ -65,7 +121,7 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
 
 export const getServerSideProps: GetServerSideProps = async (context) => {
   const res = await fetch(
-    `https://api.cso-platform.org/api/articles?filters[slug]=${context.params?.slug}&populate[image][fields][0]=url`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[slug]=${context.params?.slug}&populate[image][fields][0]=url&populate[category][fields]=name,slug`
   );
   const json = await res.json();
 

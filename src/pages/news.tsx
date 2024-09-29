@@ -35,7 +35,7 @@ export default function News() {
   useEffect(() => {
     const getDetails = async () => {
       const res = await fetch(
-        `https://api.cso-platform.org/api/articles?fields[0]=title&fields[1]=slug&&fields[2]=publishedAt&populate[image][fields][1]=url&pagination[limit]=12`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/articles?fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=12`,
         {
           method: "GET",
         }
@@ -75,7 +75,7 @@ export default function News() {
               >
                 <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
                   <Image
-                    src={`https://api.cso-platform.org${post.attributes.image.data.attributes.url}`}
+                    src={`${process.env.NEXT_PUBLIC_API_URL}${post.attributes.image.data.attributes.url}`}
                     className="self-stretch h-[164px] w-full"
                     width={302}
                     height={164}
