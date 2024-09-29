@@ -65,7 +65,7 @@ export default function News() {
           </p>
         </div>
       </div>
-      <div className="py-6">
+      <div className="py-6 px-5">
         <div className="container max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {posts.map((post, index) => (
@@ -76,7 +76,7 @@ export default function News() {
                 <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
                   <Image
                     src={`https://api.cso-platform.org${post.attributes.image.data.attributes.url}`}
-                    className="self-stretch h-[164px]"
+                    className="self-stretch h-[164px] w-full"
                     width={302}
                     height={164}
                     alt="Picture of the author"
@@ -84,7 +84,7 @@ export default function News() {
                     
                   />
                 </div>
-                <div className="self-stretch h-[60px] text-black text-xl font-medium ">
+                <div className="self-stretch h-[60px] text-black text-xl font-medium line-clamp-2">
                   {post.attributes.title}
                 </div>
                 <div className="self-stretch text-[#818285] text-base font-normal ">

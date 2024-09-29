@@ -13,7 +13,7 @@ export default function Contact() {
           </h2>
         </div>
       </div>
-      <div className="py-6">
+      <div className="px-5 py-6">
         <div
           className="relative overflow-hidden"
           style={{

@@ -30,6 +30,18 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
         <div className="text-black text-4xl font-normal leading-[43.20px]">
           {pageData.attributes.title}
         </div>
+        <div className="h-6 justify-start items-center gap-4 inline-flex">
+          <div className="text-[#818285] text-base font-normal leading-tight">
+            Share on :
+          </div>
+          <div className="justify-start items-center gap-2 flex">
+            <div className="w-6 h-6 relative" />
+            <div className="w-[15.65px] h-4 relative">
+              <div className="w-[15.65px] h-4 left-0 top-0 absolute"></div>
+            </div>
+            <div className="w-6 h-6 relative" />
+          </div>
+        </div>
         <div className="w-full max-h-[600px] sm:max-h-[400px] lg:max-h-[600px] overflow-hidden pt-10">
           <Image
             src={`https://api.cso-platform.org${pageData.attributes.image.data.attributes.url}`}
@@ -41,7 +53,7 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
           />
         </div>
         <div
-            className="py-10"
+          className="py-10 text-black text-xl font-light leading-[34px]"
           dangerouslySetInnerHTML={{
             __html: pageData.attributes.ckeditor_content,
           }}

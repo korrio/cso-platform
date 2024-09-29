@@ -7,6 +7,7 @@ import { useState } from "react";
 const Header = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
   const [subMenu, setSubMenu] = useState<{ name: string; slug: string }[]>([]);
+  const [titleSubMenu, setTitleSubMenu] = useState<string>('');
 
   const toggleMenu = () => {
     setIsOpen((prevState) => !prevState);
@@ -143,8 +144,9 @@ const Header = () => {
                 </button>
               </div>
             </div>
+            <div className="px-5">
             <div className="container max-w-7xl">
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <div className="text-[#818285] text-2xl font-extralight  leading-[28.80px] pb-8">
                     Menu
@@ -153,7 +155,11 @@ const Header = () => {
                     menu.subMenu ? (
                       <button
                         className="block text-black text-5xl font-bold  leading-[57.60px] mb-4"
-                        onClick={() => setSubMenu(menu.subMenu)}
+                        onClick={() => { 
+                          setSubMenu(menu.subMenu)
+                          setTitleSubMenu(menu.name)
+                        }
+                        }
                         key={index}
                       >
                         {menu.name}
@@ -171,7 +177,7 @@ const Header = () => {
                 </div>
                 <div>
                   <div className="text-[#818285] text-2xl font-extralight  leading-[28.80px] pb-8">
-                    Resources
+                    {titleSubMenu}
                   </div>
                   {subMenu.map((menu, index) => (
                     <Link
@@ -184,6 +190,7 @@ const Header = () => {
                   ))}
                 </div>
               </div>
+            </div>
             </div>
           </DialogPanel>
         </div>

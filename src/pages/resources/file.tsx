@@ -62,8 +62,8 @@ export default function File() {
           </p>
         </div>
       </div>
-      <div className="py-6">
-        <div className="container max-w-7xl px-5">
+      <div className="px-5 py-6">
+        <div className="container max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {fileList.map((file, index) => (
               <div className="h-10 px-2 py-3 bg-[#ffc50c]/25 rounded" key={index}>

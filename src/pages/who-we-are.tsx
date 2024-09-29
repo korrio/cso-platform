@@ -14,7 +14,7 @@ export default function WhoWeAre() {
           </p>
         </div>
       </div>
-      <div className="py-6">
+      <div className="px-5 py-6">
         <div className="container max-w-7xl">
           <p>
             The Malaria Free Mekong is a network platform of civil society
