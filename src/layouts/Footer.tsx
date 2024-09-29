@@ -1,6 +1,6 @@
 /* eslint-disable jsx-a11y/alt-text */
 /* eslint-disable @next/next/no-img-element */
-const Header = () => {
+const Footer = () => {
   return (
     <div>
     <div className="py-20">
@@ -45,4 +45,4 @@ const Header = () => {
   );
 };
 
-export default Header;
+export default Footer;

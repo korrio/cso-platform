@@ -1,3 +1,4 @@
+import NewsByCategory from "@/components/news/NewsByCategory";
 import MainLayout from "@/layouts/MainLayout";
 
 export default function Home() {
@@ -28,31 +29,7 @@ export default function Home() {
                   News and Update
                 </div>
               </div>
-              <div>
-                <div className="flex-col justify-start items-start gap-3 inline-flex">
-                  <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
-                    <img
-                      className="self-stretch h-[164px]"
-                      src="https://via.placeholder.com/295x164"
-                    />
-                  </div>
-                  <div className="self-stretch h-[60px] text-black text-xl font-medium ">
-                    Contrary to popular belief, Lorem Ipsum is not simply random
-                    text
-                  </div>
-                  <div className="self-stretch text-[#818285] text-base font-normal ">
-                    4 Minutes .{" "}
-                  </div>
-                  <div className="self-stretch justify-between items-end inline-flex">
-                    <div className="text-[#818285] text-sm font-normal  leading-[21px]">
-                      June 24, 2024 .
-                    </div>
-                    <div className="text-[#0277b9] text-base font-normal  underline">
-                      READ MORE
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <NewsByCategory category={"news-and-update"} limit={3} />
             </div>
             <div className="xl:col-span-2">
               <div
@@ -64,18 +41,7 @@ export default function Home() {
                   New Tools and Resources
                 </div>
               </div>
-              <div>
-                <div className="pb-10 border-b border-[#ededed] flex-col justify-start items-start gap-3 inline-flex">
-                  <img
-                    className="self-stretch h-[341px]"
-                    src="https://via.placeholder.com/610x341"
-                  />
-                  <div className="self-stretch text-[#013755] text-[32px] font-medium  leading-[38.40px]">
-                    PREVENTION OF RE-ESTABLISHMENT (POR) WORKSHOP REPORT, 27
-                    September 2023, Thailand
-                  </div>
-                </div>
-              </div>
+              <NewsByCategory category={"new-tools-and-resources"} limit={2} type="large-image" />
             </div>
             <div>
               <div
@@ -83,29 +49,9 @@ export default function Home() {
                 style={{ borderBottomColor: "#60b706" }}
               >
                 <img className="w-4 h-4" src="/brand-bullet.svg" />
-                <div className="text-black text-xl font-thin ">
-                  New Report
-                </div>
+                <div className="text-black text-xl font-thin ">New Report</div>
               </div>
-              <div>
-                <div className="flex-col justify-start items-start gap-3 inline-flex">
-                  <div className="text-black text-[32px] font-medium ">
-                    Contrary to popular belief, Lorem Ipsum is not simply random
-                    text
-                  </div>
-                  <div className="self-stretch text-[#818285] text-base font-normal  leading-normal">
-                    4 Minutes .{" "}
-                  </div>
-                  <div className="self-stretch justify-between items-end inline-flex">
-                    <div className="text-[#818285] text-sm font-normal  leading-[21px]">
-                      June 24, 2024{" "}
-                    </div>
-                    <div className="text-[#0277b9] text-base font-normal  underline leading-normal">
-                      READ MORE
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <NewsByCategory category={"new-report"} limit={4} type="no-image"/>
             </div>
           </div>
         </div>

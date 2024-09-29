@@ -2,6 +2,7 @@ import MainLayout from "@/layouts/MainLayout";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import NewsCardDefault from "@/components/news/NewsCardDefault";
 
 interface Media {
   id: number;
@@ -69,39 +70,12 @@ export default function News() {
         <div className="container max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {posts.map((post, index) => (
-              <div
-                className="flex-col justify-start items-start gap-3 inline-flex"
+              <NewsCardDefault
                 key={index}
-              >
-                <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
-                  <Image
-                    src={`${process.env.NEXT_PUBLIC_API_URL}${post.attributes.image.data.attributes.url}`}
-                    className="self-stretch h-[164px] w-full"
-                    width={302}
-                    height={164}
-                    alt="Picture of the author"
-                    style={{objectFit: "cover"}}
-                    
-                  />
-                </div>
-                <div className="self-stretch h-[60px] text-black text-xl font-medium line-clamp-2">
-                  {post.attributes.title}
-                </div>
-                <div className="self-stretch text-[#818285] text-base font-normal ">
-                  4 Minutes .{" "}
-                </div>
-                <div className="self-stretch justify-between items-end inline-flex">
-                  <div className="text-[#818285] text-sm font-normal  leading-[21px]">
-                    June 24, 2024 .
-                  </div>
-                  <Link
-                    href={`/news/${post.attributes.slug}`}
-                    className="text-[#0277b9] text-base font-normal  underline"
-                  >
-                    READ MORE
-                  </Link>
-                </div>
-              </div>
+                title={post.attributes.title}
+                url={post.attributes.slug}
+                imageUrl={post.attributes.image.data.attributes.url}
+              />
             ))}
           </div>
         </div>
