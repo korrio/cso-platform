@@ -71,7 +71,6 @@ const NewsByCategory: React.FC<Props> = ({ category, limit, type = "default" }) 
               <NewsCardLargeImage
                 key={index}
                 title={title}
-                url={slug}
                 imageUrl={image.data.attributes.url}
               />
             );
