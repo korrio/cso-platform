@@ -1,7 +1,5 @@
 import MainLayout from "@/layouts/MainLayout";
-import Link from "next/link";
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import NewsCardDefault from "@/components/news/NewsCardDefault";
 
 interface Media {
