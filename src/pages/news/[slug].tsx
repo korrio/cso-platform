@@ -1,7 +1,14 @@
+import NewsCardDefault from "@/components/news/NewsCardDefault";
 import MainLayout from "@/layouts/MainLayout";
 import { GetServerSideProps } from "next";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation } from 'swiper/modules';
+
+import "swiper/css";
+import 'swiper/css/navigation';
 
 import Image from "next/image";
+import { useEffect, useState } from "react";
 import {
   EmailShareButton,
   FacebookShareButton,
@@ -44,9 +51,48 @@ interface NewsDetailProps {
   pageData: PageData;
 }
 
+interface ArticleAttributes {
+  title: string;
+  slug: string;
+  createdAt: string;
+  updatedAt: string;
+  publishedAt: string;
+  locale: string;
+  ckeditor_content: string;
+  image: {
+    data: Media; // Image can be null if not available
+  };
+}
+
+// Interface for each article object
+interface Article {
+  id: number;
+  attributes: ArticleAttributes;
+}
+
 const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
   const SITE_URL = `https://www.cso-platform.org`;
   const NEWS_FULL_URL = `${SITE_URL}/${pageData.attributes.slug}`;
+  const categorySlug = pageData.attributes.category.data.attributes.slug;
+  const limit = 4;
+
+  const [isLoading, setIsLoading] = useState<boolean>(true);
+  const [posts, setPosts] = useState<Article[]>([]);
+
+  useEffect(() => {
+    const getDetails = async () => {
+      const res = await fetch(
+        `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[category][slug][$eq]=${categorySlug}&fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=${limit}`,
+        {
+          method: "GET",
+        }
+      );
+      const data = await res.json();
+      setPosts(data.data);
+      setIsLoading(false);
+    };
+    getDetails();
+  }, [categorySlug, limit]);
 
   return (
     <MainLayout>
@@ -106,13 +152,44 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
           className="py-10 text-black ck-content text-xl font-light leading-[34px]"
           dangerouslySetInnerHTML={{
             __html: pageData.attributes.ckeditor_content.replaceAll(
-                '"/uploads',
-                `"${process.env.NEXT_PUBLIC_API_URL}/uploads`
-              ),
+              '"/uploads',
+              `"${process.env.NEXT_PUBLIC_API_URL}/uploads`
+            ),
           }}
         ></div>
-        <div className="text-black text-[40px] font-medium leading-[44px]">
+        <div className="text-black text-[40px] font-medium leading-[44px] pb-11">
           Related {pageData.attributes.category.data.attributes.name}
+        </div>
+        <div className="pb-8">
+            <Swiper
+              spaceBetween={32}
+              slidesPerView={1}
+              breakpoints={{
+                640: {
+                  slidesPerView: 2,
+                },
+                1024: {
+                  slidesPerView: 3,
+                },
+              }}
+              modules={[Navigation]}
+              navigation
+              onSlideChange={() => console.log("slide change")}
+              onSwiper={(swiper) => console.log(swiper)}
+            >
+              {posts.map((post, index) => {
+                const { title, slug, image } = post.attributes;
+                return (
+                  <SwiperSlide key={index}>
+                    <NewsCardDefault
+                      title={title}
+                      url={slug}
+                      imageUrl={image.data.attributes.url}
+                    />
+                  </SwiperSlide>
+                );
+              })}
+            </Swiper>
         </div>
       </div>
     </MainLayout>
