@@ -29,6 +29,7 @@ interface Article {
 }
 
 export default function News() {
+  const [isLoading, setIsLoading] = useState<boolean>(true);
   const [posts, setPosts] = useState<Article[]>([]);
 
   useEffect(() => {
@@ -46,7 +47,7 @@ export default function News() {
       //     return item.status === "watched";
       // });
       // setContent(filteredContent)
-      //setIsLoading(false)
+      setIsLoading(false)
     };
     getDetails();
   }, []);
@@ -66,16 +67,18 @@ export default function News() {
       </div>
       <div className="py-6 px-5">
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-            {posts.map((post, index) => (
-              <NewsCardDefault
-                key={index}
-                title={post.attributes.title}
-                url={post.attributes.slug}
-                imageUrl={post.attributes.image.data.attributes.url}
-              />
-            ))}
-          </div>
+            {isLoading ? (<>loading</>) : (
+              <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+              {posts.map((post, index) => (
+                <NewsCardDefault
+                  key={index}
+                  title={post.attributes.title}
+                  url={post.attributes.slug}
+                  imageUrl={post.attributes.image.data.attributes.url}
+                />
+              ))}
+              </div>
+            )}
         </div>
       </div>
     </MainLayout>

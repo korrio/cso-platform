@@ -160,37 +160,39 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
         <div className="text-black text-[40px] font-medium leading-[44px] pb-11">
           Related {pageData.attributes.category.data.attributes.name}
         </div>
-        <div className="pb-8">
-            <Swiper
-              spaceBetween={32}
-              slidesPerView={1}
-              breakpoints={{
-                640: {
-                  slidesPerView: 2,
-                },
-                1024: {
-                  slidesPerView: 3,
-                },
-              }}
-              modules={[Navigation]}
-              navigation
-              onSlideChange={() => console.log("slide change")}
-              onSwiper={(swiper) => console.log(swiper)}
-            >
-              {posts.map((post, index) => {
-                const { title, slug, image } = post.attributes;
-                return (
-                  <SwiperSlide key={index}>
-                    <NewsCardDefault
-                      title={title}
-                      url={slug}
-                      imageUrl={image.data.attributes.url}
-                    />
-                  </SwiperSlide>
-                );
-              })}
-            </Swiper>
-        </div>
+        {isLoading ? (<>loading</>) : (
+                  <div className="pb-8">
+                  <Swiper
+                    spaceBetween={32}
+                    slidesPerView={1}
+                    breakpoints={{
+                      640: {
+                        slidesPerView: 2,
+                      },
+                      1024: {
+                        slidesPerView: 3,
+                      },
+                    }}
+                    modules={[Navigation]}
+                    navigation
+                    onSlideChange={() => console.log("slide change")}
+                    onSwiper={(swiper) => console.log(swiper)}
+                  >
+                    {posts.map((post, index) => {
+                      const { title, slug, image } = post.attributes;
+                      return (
+                        <SwiperSlide key={index}>
+                          <NewsCardDefault
+                            title={title}
+                            url={slug}
+                            imageUrl={image.data.attributes.url}
+                          />
+                        </SwiperSlide>
+                      );
+                    })}
+                  </Swiper>
+              </div>
+        ) }
       </div>
     </MainLayout>
   );
