@@ -105,7 +105,7 @@ const Header = () => {
         className="relative z-50"
       >
         <div className="fixed inset-0 flex w-screen items-center justify-center">
-          <DialogPanel className="w-full space-y-4 border bg-white pb-12 min-h-full">
+          <DialogPanel className="w-full space-y-4 border bg-white pb-12 h-full min-h-full">
             <div className="px-5 py-6">
               <div className="container max-w-7xl flex items-center justify-between gap-2">
                 <div className="w-52 h-[58px] relative"></div>
@@ -144,7 +144,7 @@ const Header = () => {
                 </button>
               </div>
             </div>
-            <div className="px-5">
+            <div className="px-5 overflow-y-auto">
             <div className="container max-w-7xl">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
@@ -154,7 +154,7 @@ const Header = () => {
                   {menuList.map((menu, index) =>
                     menu.subMenu ? (
                       <button
-                        className="block text-black text-5xl font-bold  leading-[57.60px] mb-4"
+                        className="block text-black text-2xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
                         onClick={() => { 
                           setSubMenu(menu.subMenu)
                           setTitleSubMenu(menu.name)
@@ -166,7 +166,7 @@ const Header = () => {
                       </button>
                     ) : (
                       <Link
-                        className="block text-black text-5xl font-bold  leading-[57.60px] mb-4"
+                        className="block text-black text-2xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
                         href={menu.slug}
                         key={index}
                       >
@@ -181,7 +181,7 @@ const Header = () => {
                   </div>
                   {subMenu.map((menu, index) => (
                     <Link
-                      className="block text-black text-4xl font-light  leading-[43.20px]"
+                      className="block text-black text-2xl lg:text-4xl font-light lg:leading-[43.20px]"
                       href={menu.slug}
                       key={index}
                     >
