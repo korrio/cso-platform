@@ -29,7 +29,9 @@ export default function Home() {
                   News and Update
                 </div>
               </div>
-              <NewsByCategory category={"news-and-update"} limit={3} />
+              <div className="flex flex-col gap-8">
+                <NewsByCategory category={"news-and-update"} limit={3} />
+              </div>
             </div>
             <div className="xl:col-span-2">
               <div
@@ -41,7 +43,11 @@ export default function Home() {
                   New Tools and Resources
                 </div>
               </div>
-              <NewsByCategory category={"new-tools-and-resources"} limit={2} type="large-image" />
+              <NewsByCategory
+                category={"new-tools-and-resources"}
+                limit={2}
+                type="large-image"
+              />
             </div>
             <div>
               <div
@@ -51,7 +57,13 @@ export default function Home() {
                 <img className="w-4 h-4" src="/brand-bullet.svg" />
                 <div className="text-black text-xl font-thin ">New Report</div>
               </div>
-              <NewsByCategory category={"new-report"} limit={4} type="no-image"/>
+              <div className="flex flex-col gap-8">
+                <NewsByCategory
+                  category={"new-report"}
+                  limit={4}
+                  type="no-image"
+                />
+              </div>
             </div>
           </div>
         </div>

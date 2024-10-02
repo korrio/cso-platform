@@ -7,7 +7,10 @@ interface Props {
 
 const NewsCardNoImage: React.FC<Props> = ({ title, url }) => {
   return (
-    <div className="flex-col justify-start items-start gap-3 inline-flex w-full">
+    <Link 
+      href={`/news/${url}`}
+      className="flex-col justify-start items-start gap-3 inline-flex w-full"
+    >
       <div className="text-black text-[32px] font-medium ">{title}</div>
       <div className="self-stretch text-[#818285] text-base font-normal  leading-normal">
         4 Minutes .{" "}
@@ -16,14 +19,13 @@ const NewsCardNoImage: React.FC<Props> = ({ title, url }) => {
         <div className="text-[#818285] text-sm font-normal  leading-[21px]">
           June 24, 2024{" "}
         </div>
-        <Link
-          href={`/news/${url}`}
+        <div
           className="text-[#0277b9] text-base font-normal  underline leading-normal"
         >
           READ MORE
-        </Link>
+        </div>
       </div>
-    </div>
+    </Link>
   );
 };
 
