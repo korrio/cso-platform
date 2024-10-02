@@ -38,10 +38,10 @@ const Footer = () => {
         </div>
       </div>
       <div className="pt-16 pb-8">
-        <div className="container max-w-7xl flex flex-col">
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
-            <div>
-              <div className="w-[151px] h-[42px] relative">
+        <div className="container max-w-7xl flex flex-col px-5">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-12">
+            <div className="col-span-3">
+              <div className="w-[151px] relative pb-3">
                 <Link href={"/"}>
                   <img src="/csologo.svg" alt="Company Logo" />
                 </Link>
@@ -53,11 +53,11 @@ const Footer = () => {
                 info@malariafreemekong.org
               </div>
             </div>
-            <div>
-              <div className="text-black text-xs font-black leading-[14.40px]">
+            <div className="col-span-5">
+              <div className="text-black text-xs font-black leading-[14.40px] pb-2">
                 Sitemap
               </div>
-              <div className="flex gap-4">
+              <div className="flex gap-4 flex-col md:flex-row">
                 <div>
                   <div className="text-black text-xs font-normal underline leading-[14.40px]">
                     Who We Are
@@ -81,8 +81,12 @@ const Footer = () => {
                   <div className="text-black text-[10px] font-light underline leading-[10px]">
                     File
                   </div>
-                  <div className="text-black text-[10px] font-light underline leading-[10px]">Tools</div>
-                  <div className="text-black text-[10px] font-light underline leading-[10px]">Reports</div>
+                  <div className="text-black text-[10px] font-light underline leading-[10px]">
+                    Tools
+                  </div>
+                  <div className="text-black text-[10px] font-light underline leading-[10px]">
+                    Reports
+                  </div>
                 </div>
                 <div>
                   <div className="text-black text-xs font-normal underline leading-[14.40px]">
@@ -98,19 +102,21 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        <div className="container max-w-7xl flex items-center justify-between">
-          <div className="flex items-center gap-4">
+        <div className="container max-w-7xl flex items-center justify-between px-5 pt-8 flex-col md:flex-row">
+          <div className="flex items-center gap-4 flex-col md:flex-row">
             <div className="text-[#121212] text-sm font-normal leading-tight">
               @ 2024 Health & Inclusiveness. All rights reserved.
             </div>
-            <div className="text-[#818285] text-xs font-light underline leading-[14.40px]">
-              Privacy Notice
-            </div>
-            <div className="text-[#818285] text-xs font-light underline leading-[14.40px]">
-              Cookie Setting
+            <div className="flex flex-row gap-3">
+              <div className="text-[#818285] text-xs font-light underline leading-[14.40px]">
+                Privacy Notice
+              </div>
+              <div className="text-[#818285] text-xs font-light underline leading-[14.40px]">
+                Cookie Setting
+              </div>
             </div>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 pt-4 md:pt-0">
             <div>
               <svg
                 width="25"

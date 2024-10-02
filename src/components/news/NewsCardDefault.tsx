@@ -11,7 +11,7 @@ interface Props {
 
 const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl }) => {
   return (
-    <div className="flex-col justify-start items-start gap-3 inline-flex">
+    <div className="flex-col justify-start items-start gap-3 inline-flex w-full">
       <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
         <div className="w-full h-[164px] overflow-hidden">
           <Image

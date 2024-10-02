@@ -36,7 +36,7 @@ export default function WhoWeAre() {
           <h3 className="text-black text-2xl font-bold  uppercase leading-relaxed">
             History
           </h3>
-          <p>
+          <p className="mb-20">
             CSOs play a crucial role in malaria control and elimination in the
             GMS, especially in providing services to remote and hard-to-reach
             communities where governments have limited access and capacity to
@@ -52,7 +52,7 @@ export default function WhoWeAre() {
             access to services in remote and conflict areas where government
             system is difficult to reach the community.
           </p>
-          <div className="">
+          <div className="mb-20">
             <div className="text-center text-[#e9194b] text-4xl font-bold  uppercase leading-9 tracking-wide">
               Leadership Team
             </div>
@@ -63,7 +63,7 @@ export default function WhoWeAre() {
             </div>
           </div>
           <div className="flex-col justify-start items-start gap-12 inline-flex">
-            <div className="self-stretch h-[125px] flex-col justify-start items-center gap-2 flex">
+            <div className="self-stretch flex-col justify-start items-center gap-2 flex">
               <div className="self-stretch text-center"></div>
               <div className="self-stretch text-[#21272a] text-[42px] font-bold  leading-[46.20px]">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
@@ -71,7 +71,7 @@ export default function WhoWeAre() {
                 Bibendum amet at molestie mattis.
               </div>
             </div>
-            <div className="self-stretch text-center text-[#21272a] text-lg font-normal  leading-[25.20px]">
+            <div className="self-stretch text-center text-[#21272a] text-lg font-normal  leading-[25.20px] mb-24">
               Rhoncus morbi et augue nec, in id ullamcorper at sit. Condimentum
               sit nunc in eros scelerisque sed. Commodo in viverra nunc,
               ullamcorper ut. Non, amet, aliquet scelerisque nullam sagittis,
@@ -79,45 +79,45 @@ export default function WhoWeAre() {
               eleifend ultricies purus iaculis.
             </div>
           </div>
-          <div className="h-[336px] relative">
-            <div className="left-[4px] top-[32px] absolute text-justify text-[#0277b9] text-2xl font-medium  leading-[28.80px]">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
-              amet at molestie mattis. Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit. Bibendum amet at molestie mattis.
+          <div className="relative">
+            <div className="mb-12">
+              <div className="text-[#e9194b] text-7xl font-black">“</div>
+              <div className="text-justify text-[#0277b9] text-2xl font-medium  leading-[28.80px] -mt-12">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Bibendum amet at molestie mattis. Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit. Bibendum amet at molestie mattis.
+              </div>
+              <div className="text-[#e9194b] text-7xl font-black text-right">”</div>
+              <div className="flex justify-end">
+                <div className=" text-black text-base font-normal  leading-none tracking-wide mr-2">
+                  By
+                </div>
+                <div className="text-black text-base font-semibold  leading-none tracking-wide">
+                  Darrell Steward
+                </div>
+              </div>
             </div>
-            <div className="left-[4px] top-[205px] absolute text-justify text-[#0277b9] text-2xl font-medium  leading-[28.80px]">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
-              amet at molestie mattis. Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit. Bibendum amet at molestie mattis.
-            </div>
-            <div className="left-[1009px] top-[77px] absolute text-[#e9194b] text-7xl font-black  leading-[86.40px]">
-              ”
-            </div>
-            <div className="left-[1009px] top-[250px] absolute text-[#e9194b] text-7xl font-black  leading-[86.40px]">
-              ”
-            </div>
-            <div className="left-0 top-0 absolute text-[#e9194b] text-7xl font-black  leading-[86.40px]">
-              “
-            </div>
-            <div className="left-0 top-[173px] absolute text-[#e9194b] text-7xl font-black  leading-[86.40px]">
-              “
-            </div>
-            <div className="left-[917px] top-[138px] absolute text-black text-base font-semibold  leading-none tracking-wide">
-              Darrell Steward
-            </div>
-            <div className="left-[917px] top-[311px] absolute text-black text-base font-semibold  leading-none tracking-wide">
-              Darrell Steward
-            </div>
-            <div className="left-[890px] top-[138px] absolute text-black text-base font-normal  leading-none tracking-wide">
-              By
-            </div>
-            <div className="left-[890px] top-[311px] absolute text-black text-base font-normal  leading-none tracking-wide">
-              By
+            <div className="mb-12">
+              <div className="text-[#e9194b] text-7xl font-black">“</div>
+              <div className="text-justify text-[#0277b9] text-2xl font-medium  leading-[28.80px] -mt-12">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Bibendum amet at molestie mattis. Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit. Bibendum amet at molestie mattis.
+              </div>
+              <div className="text-[#e9194b] text-7xl font-black text-right">”</div>
+              <div className="flex justify-end">
+                <div className=" text-black text-base font-normal  leading-none tracking-wide mr-2">
+                  By
+                </div>
+                <div className="text-black text-base font-semibold  leading-none tracking-wide">
+                  Darrell Steward
+                </div>
+              </div>
             </div>
           </div>
           <div className="py-20 flex-col justify-start items-center gap-12 inline-flex">
-            <div className="self-stretch h-[169px] flex-col justify-start items-start gap-12 flex">
-              <div className="self-stretch h-[46px] flex-col justify-start items-center gap-2 flex">
+            <div className="self-stretch flex-col justify-start items-start gap-12 flex">
+              <div className="self-stretch flex-col justify-start items-center gap-2 flex">
                 <div className="self-stretch text-[#21272a] text-[42px] font-bold  leading-[46.20px]">
                   Impact Statistics
                 </div>
@@ -130,7 +130,7 @@ export default function WhoWeAre() {
                 mi. Mollis leo eleifend ultricies purus iaculis.
               </div>
             </div>
-            <div className="self-stretch justify-start items-start gap-6 inline-flex">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 w-full">
               <div className="grow shrink basis-0 p-4 bg-white border border-[#dde1e6] flex-col justify-start items-center gap-4 inline-flex">
                 <div className="w-12 h-12 relative" />
                 <div className="self-stretch justify-center items-start gap-4 inline-flex">
