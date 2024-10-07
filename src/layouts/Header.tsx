@@ -7,7 +7,7 @@ import { useState } from "react";
 const Header = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
   const [subMenu, setSubMenu] = useState<{ name: string; slug: string }[]>([]);
-  const [titleSubMenu, setTitleSubMenu] = useState<string>('');
+  const [titleSubMenu, setTitleSubMenu] = useState<string>("");
 
   const toggleMenu = () => {
     setIsOpen((prevState) => !prevState);
@@ -15,37 +15,63 @@ const Header = () => {
 
   const menuList = [
     {
-      name: "Who We Are",
-      slug: "/who-we-are",
-    },
-    {
-      name: "How We Work",
+      name: "About us",
       slug: "",
       subMenu: [
         {
-          name: "Where we work",
+          name: "Goal & Objectives",
           slug: "/where-we-work",
         },
         {
-          name: "Our Partners",
+          name: "Governance",
+          slug: "/our-partners",
+        },
+        {
+          name: "Networking",
           slug: "/our-partners",
         },
       ],
     },
     {
-      name: "Resources",
+      name: "Our work",
       slug: "",
       subMenu: [
         {
-          name: "File",
-          slug: "/resources/file",
+          name: "Malaria and other infectious disease ",
+          slug: "/works/malaria-and-other-infectious-disease",
         },
+        {
+          name: "One health and climate change",
+          slug: "/works/one-health-and-climate-change",
+        },
+        {
+          name: "Gender Equity Disability and Social Inclusiveness (GEDSI)",
+          slug: "/works/gender-equity-disability-and-social-inclusiveness-gedsi",
+        },
+        {
+          name: "Community Led Monitoring (CLM)",
+          slug: "/works/community-led-monitoring-clm",
+        },
+        {
+          name: "Prevention of Sexual Exploitation, Abuse, and Harassment (PSEAH)",
+          slug: "/works/prevention-of-sexual-exploitation-abuse-and-harassment-pseah",
+        },
+      ],
+    },
+    {
+      name: "Resources & Tools",
+      slug: "",
+      subMenu: [
         {
           name: "Tool",
           slug: "/resources/tools",
         },
         {
           name: "Reports",
+          slug: "/resources/reports",
+        },
+        {
+          name: "Community Stories",
           slug: "/resources/reports",
         },
       ],
@@ -55,7 +81,7 @@ const Header = () => {
       slug: "/news",
     },
     {
-      name: "Contact Us",
+      name: "Contacts",
       slug: "/contact",
     },
   ];
@@ -108,7 +134,11 @@ const Header = () => {
           <DialogPanel className="w-full space-y-4 border bg-white pb-12 h-full min-h-full">
             <div className="px-5 py-6">
               <div className="container max-w-7xl flex items-center justify-between gap-2">
-                <div className="w-52 h-[58px] relative"></div>
+                <div className="w-52 h-[58px] relative">
+                  <Link href={"/"}>
+                    <img src="/csologo.svg" alt="Company Logo" />
+                  </Link>
+                </div>
                 <button
                   onClick={toggleMenu}
                   className="justify-start items-center gap-2 flex"
@@ -145,52 +175,51 @@ const Header = () => {
               </div>
             </div>
             <div className="px-5 overflow-y-auto">
-            <div className="container max-w-7xl">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div>
-                  <div className="text-[#818285] text-2xl font-extralight  leading-[28.80px] pb-8">
-                    Menu
+              <div className="container max-w-7xl">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <div className="text-[#818285] text-2xl font-extralight  leading-[28.80px] pb-8">
+                      Menu
+                    </div>
+                    {menuList.map((menu, index) =>
+                      menu.subMenu ? (
+                        <button
+                          className="block text-black text-2xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
+                          onClick={() => {
+                            setSubMenu(menu.subMenu);
+                            setTitleSubMenu(menu.name);
+                          }}
+                          key={index}
+                        >
+                          {index + 1}. {menu.name}
+                        </button>
+                      ) : (
+                        <Link
+                          className="block text-black text-2xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
+                          href={menu.slug}
+                          key={index}
+                        >
+                          {index + 1}. {menu.name}
+                        </Link>
+                      )
+                    )}
                   </div>
-                  {menuList.map((menu, index) =>
-                    menu.subMenu ? (
-                      <button
-                        className="block text-black text-2xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
-                        onClick={() => { 
-                          setSubMenu(menu.subMenu)
-                          setTitleSubMenu(menu.name)
-                        }
-                        }
-                        key={index}
-                      >
-                        {menu.name}
-                      </button>
-                    ) : (
+                  <div>
+                    <div className="text-[#818285] text-2xl font-extralight  leading-[28.80px] pb-8">
+                      {titleSubMenu}
+                    </div>
+                    {subMenu.map((menu, index) => (
                       <Link
-                        className="block text-black text-2xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
+                        className="block text-black text-2xl lg:text-4xl font-light lg:leading-[43.20px] mb-3"
                         href={menu.slug}
                         key={index}
                       >
                         {menu.name}
                       </Link>
-                    )
-                  )}
-                </div>
-                <div>
-                  <div className="text-[#818285] text-2xl font-extralight  leading-[28.80px] pb-8">
-                    {titleSubMenu}
+                    ))}
                   </div>
-                  {subMenu.map((menu, index) => (
-                    <Link
-                      className="block text-black text-2xl lg:text-4xl font-light lg:leading-[43.20px]"
-                      href={menu.slug}
-                      key={index}
-                    >
-                      {menu.name}
-                    </Link>
-                  ))}
                 </div>
               </div>
-            </div>
             </div>
           </DialogPanel>
         </div>
