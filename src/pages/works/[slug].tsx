@@ -1,14 +1,10 @@
-import NewsCardDefault from "@/components/news/NewsCardDefault";
 import MainLayout from "@/layouts/MainLayout";
 import { GetServerSideProps } from "next";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/navigation";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
 import {
   EmailShareButton,
   FacebookShareButton,
