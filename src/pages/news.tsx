@@ -35,7 +35,7 @@ export default function News() {
   useEffect(() => {
     const getDetails = async () => {
       const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}/api/articles?fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=12`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[category][slug][$eq]=new-report&filters[category][slug][$eq]=new-tools-and-resources&filters[category][slug][$eq]=news-and-update&fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=12`,
         {
           method: "GET",
         }
@@ -74,7 +74,9 @@ export default function News() {
                   key={index}
                   title={post.attributes.title}
                   url={post.attributes.slug}
-                  imageUrl={post.attributes.image.data.attributes.url}
+                  imageUrl={
+                    post.attributes.image.data !== null ? post.attributes.image.data.attributes.url : '/600x400/000000/FFFFFF/png'
+                  }
                 />
               ))}
               </div>

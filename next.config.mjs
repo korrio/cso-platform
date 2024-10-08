@@ -8,6 +8,11 @@ const nextConfig = {
         hostname: 'api.cso-platform.org',
         port: '',
       },
+      {
+        protocol: 'https',
+        hostname: 'placehold.co',
+        port: '',
+      },
     ],
   },
 };
