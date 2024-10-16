@@ -28,7 +28,7 @@ const Header = () => {
         },
         {
           name: "Networking",
-          slug: "/our-partners",
+          slug: "/networking",
         },
       ],
     },
