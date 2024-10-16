@@ -16,15 +16,15 @@ const Header = () => {
   const menuList = [
     {
       name: "About us",
-      slug: "",
+      slug: "/about-us",
       subMenu: [
         {
           name: "Goal & Objectives",
-          slug: "/where-we-work",
+          slug: "/goal-objectives",
         },
         {
           name: "Governance",
-          slug: "/our-partners",
+          slug: "/governance",
         },
         {
           name: "Networking",
@@ -174,17 +174,17 @@ const Header = () => {
                 </button>
               </div>
             </div>
-            <div className="px-5 overflow-y-auto">
+            <div className="px-5 overflow-auto">
               <div className="container max-w-7xl">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
-                    <div className="text-[#818285] text-2xl font-extralight  leading-[28.80px] pb-8">
+                    <div className="text-[#818285] text-xl lg:text-2xl pb-4 font-extralight  leading-[28.80px] lg:pb-8">
                       Menu
                     </div>
                     {menuList.map((menu, index) =>
                       menu.subMenu ? (
                         <button
-                          className="block text-black text-2xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
+                          className="block text-black text-xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
                           onClick={() => {
                             setSubMenu(menu.subMenu);
                             setTitleSubMenu(menu.name);
@@ -195,7 +195,7 @@ const Header = () => {
                         </button>
                       ) : (
                         <Link
-                          className="block text-black text-2xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
+                          className="block text-black text-xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
                           href={menu.slug}
                           key={index}
                         >
@@ -205,12 +205,12 @@ const Header = () => {
                     )}
                   </div>
                   <div>
-                    <div className="text-[#818285] text-2xl font-extralight  leading-[28.80px] pb-8">
+                    <div className="text-[#818285] text-lg lg:text-2xl pb-4 font-extralight  leading-[28.80px] lg:pb-8">
                       {titleSubMenu}
                     </div>
                     {subMenu.map((menu, index) => (
                       <Link
-                        className="block text-black text-2xl lg:text-4xl font-light lg:leading-[43.20px] mb-3"
+                        className="block text-black text-base mb-3 lg:text-3xl font-light lg:mb-5"
                         href={menu.slug}
                         key={index}
                       >
