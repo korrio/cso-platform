@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import MainLayout from "@/layouts/MainLayout";
 
 export default function Governance() {
