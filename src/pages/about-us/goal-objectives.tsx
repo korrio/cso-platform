@@ -1,3 +1,4 @@
+import TabAboutUs from "@/components/aboutus/TabAboutUs";
 import MainLayout from "@/layouts/MainLayout";
 import { useState } from "react";
 interface BoxData {
@@ -43,7 +44,8 @@ export default function GoalObjective() {
   return (
     <MainLayout>
       <div className="py-6 px-5">
-        <div className="container max-w-7xl">
+        <TabAboutUs />
+        <div className="container max-w-7xl pt-8">
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Goal
           </h2>
@@ -63,7 +65,7 @@ export default function GoalObjective() {
       </div>
       <div className="py-6 px-5">
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {boxesData.map((box, index) => (
               <div
                 key={index}
@@ -81,7 +83,7 @@ export default function GoalObjective() {
                       flippedIndex === index ? "opacity-0" : "opacity-100"
                     )}
                   >
-                    <p className="text-white font-bold text-center">
+                    <p className="text-white font-bold text-2xl text-center">
                       {box.title}
                     </p>
                   </div>

@@ -1,11 +1,13 @@
 /* eslint-disable @next/next/no-img-element */
+import TabAboutUs from "@/components/aboutus/TabAboutUs";
 import MainLayout from "@/layouts/MainLayout";
 
 export default function Governance() {
   return (
     <MainLayout>
       <div className="py-6 px-5">
-        <div className="container max-w-7xl">
+        <TabAboutUs />
+        <div className="container max-w-7xl pt-8">
           <h2 className="text-black text-[40px] font-medium leading-[44px] mb-2">
             Governance
           </h2>
@@ -24,7 +26,7 @@ export default function Governance() {
             {staffData.advisors.map((staff, index) => (
               <div key={index} className="bg-white rounded-lg shadow-md p-4">
                 <img
-                  src={staff.image || "https://placehold.co/400x400?text=Staff+Image"}
+                  src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
                   className="w-full h-48 object-cover rounded-md mb-4"
                 />
@@ -48,7 +50,7 @@ export default function Governance() {
             {staffData.rscRepresentatives.map((staff, index) => (
               <div key={index} className="bg-white rounded-lg shadow-md p-4">
                 <img
-                  src={staff.image || "https://placehold.co/400x400?text=Staff+Image"}
+                  src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
                   className="w-full h-48 object-cover rounded-md mb-4"
                 />
@@ -72,7 +74,7 @@ export default function Governance() {
             {staffData.rscAlternateRepresentatives.map((staff, index) => (
               <div key={index} className="bg-white rounded-lg shadow-md p-4">
                 <img
-                  src={staff.image || "https://placehold.co/400x400?text=Staff+Image"}
+                  src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
                   className="w-full h-48 object-cover rounded-md mb-4"
                 />
@@ -96,7 +98,7 @@ export default function Governance() {
             {staffData.steeringCommitteeMembers.map((staff, index) => (
               <div key={index} className="bg-white rounded-lg shadow-md p-4">
                 <img
-                  src={staff.image || "https://placehold.co/400x400?text=Staff+Image"}
+                  src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
                   className="w-full h-48 object-cover rounded-md mb-4"
                 />
@@ -116,7 +118,7 @@ const staffData = {
     {
       name: "Mr. Louis Da Gama",
       position: "Advisor",
-      image: null,
+      image: '/people/LouisDaGama.jpg',
     },
     {
       name: "Ms. Linna Khorn",
@@ -128,19 +130,19 @@ const staffData = {
     {
       name: "Mr. Vora Tim",
       country: "Cambodia",
-      image: null, // Placeholder will be used
+      image: '/people/VoraTim.jpg', // Placeholder will be used
     },
     {
       name: "Prof. Maxine Whittaker",
       country: "Australia",
-      image: null, // Placeholder will be used
+      image: '/people/MaxineWhittaker.jpg', // Placeholder will be used
     },
   ],
   rscAlternateRepresentatives: [
     {
       name: "Mr. Bunmeng Chhun",
       country: "Cambodia",
-      image: null, // Placeholder will be used
+      image: '/people/BunmengChhun.jpg', // Placeholder will be used
     },
     {
       name: "Ms. Moh Moh Lwin",
@@ -152,27 +154,27 @@ const staffData = {
     {
       name: "Mr. Bunmeng Chhun",
       country: "Cambodia - CHAI, Focal Point",
-      image: null, // Placeholder will be used
+      image: '/people/BunmengChhun.jpg', // Placeholder will be used
     },
     {
       name: "Mr. Yom Meu",
       country: "Cambodia - MC",
-      image: null, // Placeholder will be used
+      image: '/people/YomMeu.jpg', // Placeholder will be used
     },
     {
       name: "Ms. Pysal Eart",
       country: "Cambodia - PSI",
-      image: null, // Placeholder will be used
+      image: '/people/PysalEart.jpg', // Placeholder will be used
     },
     {
       name: "Mr. Viengakhone Souriyo",
       country: "Lao PDR - CHIAS, Focal Point",
-      image: null, // Placeholder will be used
+      image: '/people/ViengakhoneSouriyo.jpg', // Placeholder will be used
     },
     {
       name: "Mr. Santi Douangpraseuth",
       country: "Lao PDR - PEDA",
-      image: null, // Placeholder will be used
+      image: '/people/SantiDouangpraseuth.jpg', // Placeholder will be used
     },
     {
       name: "Mr. Thet Lynn",
@@ -192,12 +194,12 @@ const staffData = {
     {
       name: "Mr. Sai Nay Min Shein",
       country: "Myanmar - SC",
-      image: null, // Placeholder will be used
+      image: '/people/SaiNayMinShein.jpg', // Placeholder will be used
     },
     {
       name: "Mr. Wasurat Homsud",
       country: "Thailand - RTF, Focal Point",
-      image: null, // Placeholder will be used
+      image: '/people/WasuratHomsud.jpg', // Placeholder will be used
     },
     {
       name: "Ms. Amaralak Khamhong",

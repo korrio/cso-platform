@@ -1,3 +1,4 @@
+import TabAboutUs from "@/components/aboutus/TabAboutUs";
 import MainLayout from "@/layouts/MainLayout";
 
 export default function AboutUs() {
@@ -5,7 +6,8 @@ export default function AboutUs() {
   return (
     <MainLayout>
       <div className="py-6 px-5">
-        <div className="container max-w-7xl">
+        <TabAboutUs />
+        <div className="container max-w-7xl pt-8">
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             About us
           </h2>

@@ -17,20 +17,6 @@ const Header = () => {
     {
       name: "About us",
       slug: "/about-us",
-      subMenu: [
-        {
-          name: "Goal & Objectives",
-          slug: "/goal-objectives",
-        },
-        {
-          name: "Governance",
-          slug: "/governance",
-        },
-        {
-          name: "Networking",
-          slug: "/networking",
-        },
-      ],
     },
     {
       name: "Our work",
