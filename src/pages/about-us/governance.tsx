@@ -30,7 +30,7 @@ export default function Governance() {
                   alt={staff.name}
                   className="w-full h-48 object-cover rounded-md mb-4"
                 />
-                <h4 className="text-xl font-semibold mb-2">{staff.name}</h4>
+                <h4 className="text-base md:text-xl font-semibold mb-2">{staff.name}</h4>
                 <p className="text-gray-600">{staff.position}</p>
               </div>
             ))}
@@ -54,7 +54,7 @@ export default function Governance() {
                   alt={staff.name}
                   className="w-full h-48 object-cover rounded-md mb-4"
                 />
-                <h4 className="text-xl font-semibold mb-2">{staff.name}</h4>
+                <h4 className="text-base md:text-xl font-semibold mb-2">{staff.name}</h4>
                 <p className="text-gray-600">{staff.country}</p>
               </div>
             ))}
@@ -78,7 +78,7 @@ export default function Governance() {
                   alt={staff.name}
                   className="w-full h-48 object-cover rounded-md mb-4"
                 />
-                <h4 className="text-xl font-semibold mb-2">{staff.name}</h4>
+                <h4 className="text-base md:text-xl font-semibold mb-2">{staff.name}</h4>
                 <p className="text-gray-600">{staff.country}</p>
               </div>
             ))}
@@ -102,7 +102,7 @@ export default function Governance() {
                   alt={staff.name}
                   className="w-full h-48 object-cover rounded-md mb-4"
                 />
-                <h4 className="text-xl font-semibold mb-2">{staff.name}</h4>
+                <h4 className="text-base md:text-xl font-semibold mb-2">{staff.name}</h4>
                 <p className="text-gray-600">{staff.country}</p>
               </div>
             ))}
