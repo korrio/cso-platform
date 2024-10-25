@@ -22,9 +22,9 @@ export default function Governance() {
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
             {staffData.advisors.map((staff, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md p-4">
+              <div key={index} className="bg-white rounded-lg shadow-md p-2 md:p-4">
                 <img
                   src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
@@ -46,9 +46,9 @@ export default function Governance() {
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
             {staffData.rscRepresentatives.map((staff, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md p-4">
+              <div key={index} className="bg-white rounded-lg shadow-md p-2 md:p-4">
                 <img
                   src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
@@ -70,9 +70,9 @@ export default function Governance() {
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
             {staffData.rscAlternateRepresentatives.map((staff, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md p-4">
+              <div key={index} className="bg-white rounded-lg shadow-md p-2 md:p-4">
                 <img
                   src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
@@ -94,9 +94,9 @@ export default function Governance() {
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
             {staffData.steeringCommitteeMembers.map((staff, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md p-4">
+              <div key={index} className="bg-white rounded-lg shadow-md p-2 md:p-4">
                 <img
                   src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
