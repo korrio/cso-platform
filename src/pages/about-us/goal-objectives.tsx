@@ -26,7 +26,7 @@ export default function GoalObjective() {
     },
     {
       title: "Engagement",
-      description: "To strengthen the capacity of community-led and community-based organizations and networks to support deliver quality integrated community-led health services through stronger partnerships among communities, CSOs, and key stakeholders",
+      description: "To strengthen the capacity of community-led and community-based organizations and networks to support deliver quality integrated community-led health services through stronger partnerships among communities, CSOs, and key stakeholders.",
       color: "bg-yellow-400",
     },
   ];

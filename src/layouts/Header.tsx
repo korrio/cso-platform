@@ -23,15 +23,19 @@ const Header = () => {
       slug: "",
       subMenu: [
         {
-          name: "Malaria and other infectious disease ",
+          name: "Malaria and other infectious diseases",
           slug: "/works/malaria-and-other-infectious-disease",
         },
         {
-          name: "One health and climate change",
+          name: "Migration and Health",
+          slug: "/works/migration-and-health",
+        },
+        {
+          name: "Climate Change and One health",
           slug: "/works/one-health-and-climate-change",
         },
         {
-          name: "Gender Equity Disability and Social Inclusiveness (GEDSI)",
+          name: "Gender Equity, Disability, and Social Inclusion (GEDSI)",
           slug: "/works/gender-equity-disability-and-social-inclusiveness-gedsi",
         },
         {
