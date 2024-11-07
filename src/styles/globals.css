@@ -5,3 +5,12 @@
 body {
   @apply font-roboto;
 }
+
+.ck-content ol, .ck-content ul{
+  margin-left: 24px;
+  margin-bottom: 16px;
+}
+
+.ck-content p{
+  margin-bottom: 16px;
+}

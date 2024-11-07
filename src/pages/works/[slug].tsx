@@ -3,6 +3,7 @@ import { GetServerSideProps } from "next";
 
 import "swiper/css";
 import "swiper/css/navigation";
+import 'ckeditor5/ckeditor5-content.css';
 
 import Image from "next/image";
 import {
