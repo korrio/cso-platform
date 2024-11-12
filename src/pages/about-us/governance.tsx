@@ -5,33 +5,28 @@ import MainLayout from "@/layouts/MainLayout";
 export default function Governance() {
   return (
     <MainLayout>
-      <div className="py-6 px-5">
+      <div className="px-5">
         <TabAboutUs />
-        <div className="container max-w-7xl pt-8">
-          <h2 className="text-black text-[40px] font-medium leading-[44px] mb-2">
-            Governance
-          </h2>
-        </div>
       </div>
 
       {/* Advisors Section */}
-      <div className="py-6 px-5">
+      <div className="px-5 mb-20 pt-11">
         <div className="container max-w-7xl">
-          <h2 className="text-black text-lg font-medium leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
             Advisors
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
             {staffData.advisors.map((staff, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md p-2 md:p-4">
+              <div key={index} className="bg-white">
                 <img
                   src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
-                  className="w-full h-48 object-cover rounded-md mb-4"
+                  className="w-full h-[367px] object-cover rounded-md mb-4"
                 />
-                <h4 className="text-base md:text-xl font-semibold mb-2">{staff.name}</h4>
-                <p className="text-gray-600">{staff.position}</p>
+                <h4 className="text-center text-[#21272a] text-lg font-normal leading-[25.20px]">{staff.name}</h4>
+                <p className="text-center text-[#697077] text-lg font-normal leading-[25.20px]">{staff.position}</p>
               </div>
             ))}
           </div>
@@ -39,23 +34,23 @@ export default function Governance() {
       </div>
 
       {/* RSC Representatives Section */}
-      <div className="py-6 px-5">
+      <div className="px-5 mb-20">
         <div className="container max-w-7xl">
-          <h2 className="text-black text-lg font-medium leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
             RSC Representatives
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
             {staffData.rscRepresentatives.map((staff, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md p-2 md:p-4">
+              <div key={index} className="bg-white">
                 <img
                   src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
-                  className="w-full h-48 object-cover rounded-md mb-4"
+                  className="w-full h-[367px] object-cover rounded-md mb-4"
                 />
-                <h4 className="text-base md:text-xl font-semibold mb-2">{staff.name}</h4>
-                <p className="text-gray-600">{staff.country}</p>
+                <h4 className="text-center text-[#21272a] text-lg font-normal leading-[25.20px]">{staff.name}</h4>
+                <p className="text-center text-[#697077] text-lg font-normal leading-[25.20px]">{staff.country}</p>
               </div>
             ))}
           </div>
@@ -63,23 +58,23 @@ export default function Governance() {
       </div>
 
       {/* RSC Alternate Representatives Section */}
-      <div className="py-6 px-5">
+      <div className="px-5 mb-20">
         <div className="container max-w-7xl">
-          <h2 className="text-black text-lg font-medium leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
             RSC Alternate Representatives
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
             {staffData.rscAlternateRepresentatives.map((staff, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md p-2 md:p-4">
+              <div key={index} className="bg-white">
                 <img
                   src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
-                  className="w-full h-48 object-cover rounded-md mb-4"
+                  className="w-full h-[367px] object-cover rounded-md mb-4"
                 />
-                <h4 className="text-base md:text-xl font-semibold mb-2">{staff.name}</h4>
-                <p className="text-gray-600">{staff.country}</p>
+                <h4 className="text-center text-[#21272a] text-lg font-normal leading-[25.20px]">{staff.name}</h4>
+                <p className="text-center text-[#697077] text-lg font-normal leading-[25.20px]">{staff.country}</p>
               </div>
             ))}
           </div>
@@ -87,23 +82,23 @@ export default function Governance() {
       </div>
 
       {/* Steering Committee Members Section */}
-      <div className="py-6 px-5">
+      <div className="px-5 mb-20">
         <div className="container max-w-7xl">
-          <h2 className="text-black text-lg font-medium leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
             Steering Committee Members
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
             {staffData.steeringCommitteeMembers.map((staff, index) => (
-              <div key={index} className="bg-white rounded-lg shadow-md p-2 md:p-4">
+              <div key={index} className="bg-white">
                 <img
                   src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
                   alt={staff.name}
-                  className="w-full h-48 object-cover rounded-md mb-4"
+                  className="w-full h-[367px] object-cover rounded-md mb-4"
                 />
-                <h4 className="text-base md:text-xl font-semibold mb-2">{staff.name}</h4>
-                <p className="text-gray-600">{staff.country}</p>
+                <h4 className="text-center text-[#21272a] text-lg font-normal leading-[25.20px]">{staff.name}</h4>
+                <p className="text-center text-[#697077] text-lg font-normal leading-[25.20px]">{staff.country}</p>
               </div>
             ))}
           </div>

@@ -14,6 +14,7 @@ import {
   FacebookIcon,
   XIcon,
 } from "react-share";
+import TabWorks from "@/components/works/TabWorks";
 
 interface Category {
   id: number;
@@ -55,6 +56,9 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
   return (
     <MainLayout>
       <div className="container max-w-7xl px-5">
+        <div className="mb-8">
+          <TabWorks />
+        </div>
         <div className="text-black text-4xl font-normal leading-[43.20px] mb-4">
           {pageData.attributes.title}
         </div>

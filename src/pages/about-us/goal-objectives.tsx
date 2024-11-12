@@ -12,22 +12,22 @@ export default function GoalObjective() {
     {
       title: "Elimination",
       description: "To advocate for continued resourcing and technically sound approaches for the achievement and maintenance of malaria-free GMS in the context of health for all.",
-      color: "bg-green-400",
+      color: "bg-[#60b706]",
     },
     {
       title: "Equity",
       description: "To support improved inclusiveness of equitable access to health services by removing barriers identified by communities",
-      color: "bg-blue-400",
+      color: "bg-[#0283cb]",
     },
     {
       title: "Effectiveness",
       description: "To share knowledge of the best practices and challenges to advocate for equality, accessibility, and sustain health outcomes for all and support coordination of CSO work.",
-      color: "bg-red-400",
+      color: "bg-[#e9194b]",
     },
     {
       title: "Engagement",
       description: "To strengthen the capacity of community-led and community-based organizations and networks to support deliver quality integrated community-led health services through stronger partnerships among communities, CSOs, and key stakeholders.",
-      color: "bg-yellow-400",
+      color: "bg-[#ffc50c]",
     },
   ];
 
@@ -43,34 +43,34 @@ export default function GoalObjective() {
 
   return (
     <MainLayout>
-      <div className="py-6 px-5">
+      <div className="px-5">
         <TabAboutUs />
-        <div className="container max-w-7xl pt-8">
+        <div className="container max-w-7xl py-11">
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Goal
           </h2>
-          <p className="py-10 text-black ck-content text-xl font-light leading-[34px]">
+          <p className="text-black text-4xl font-extralight leading-[44px]">
             Support communities to have equitable access to quality health
             services and to live and work in healthy and malaria-free
             environments.
           </p>
         </div>
       </div>
-      <div className="py-6 px-5">
-        <div className="container max-w-7xl">
+      <div className="px-5">
+        <div className="container max-w-7xl py-11">
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Objectives
           </h2>
         </div>
       </div>
-      <div className="py-6 px-5">
+      <div className="px-5">
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
             {boxesData.map((box, index) => (
               <div
                 key={index}
                 className={classNames(
-                  "w-full h-64 rounded-md shadow-lg transform transition-transform cursor-pointer",
+                  "w-full h-96 rounded-lg shadow-lg transform transition-transform cursor-pointer",
                   box.color,
                   flippedIndex === index && "rotate-y-180"
                 )}
@@ -79,21 +79,14 @@ export default function GoalObjective() {
                 <div className="relative w-full h-full">
                   <div
                     className={classNames(
-                      "absolute w-full h-full flex items-center justify-center transition-opacity duration-500",
+                      "absolute w-full h-full flex flex-col transition-opacity duration-500 px-3 py-6",
                       flippedIndex === index ? "opacity-0" : "opacity-100"
                     )}
                   >
-                    <p className="text-white font-bold text-2xl text-center">
+                    <p className="text-white font-bold text-[40px] leading-[44px] mb-3">
                       {box.title}
                     </p>
-                  </div>
-                  <div
-                    className={classNames(
-                      "absolute w-full h-full flex items-center justify-center transition-opacity duration-500 p-8",
-                      flippedIndex === index ? "opacity-100" : "opacity-0"
-                    )}
-                  >
-                    <p className="text-white text-center">{box.description}</p>
+                    <p className="text-white text-xl font-normal leading-snug">{box.description}</p>
                   </div>
                 </div>
               </div>

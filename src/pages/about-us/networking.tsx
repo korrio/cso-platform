@@ -87,18 +87,14 @@ export default function Networking() {
   ];
   return (
     <MainLayout>
-      <div className="py-6 px-5">
+      <div className="px-5">
       <TabAboutUs />
         <div className="container max-w-7xl pt-8">
-          <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
+          <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
             Partners and Networking
           </h2>
-          <p className="text-black text-base font-normal  leading-[17.60px]">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
-            amet at molestie mattis.
-          </p>
         </div>
-        <div className="container max-w-7xl py-24">
+        <div className="container max-w-7xl">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
             {workList.map((work, index) => (
               <div className="flex items-center" key={index}>

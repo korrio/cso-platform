@@ -28,13 +28,13 @@ const TabAboutUs = () => {
 
   return (
     <div className="container max-w-7xl">
-      <div className="flex-col md:flex-row items-start md:gap-3 flex justify-center w-full border-b">
+      <div className="flex-col md:flex-row items-start md:gap-3 flex justify-center w-full border-b border-[#e9194b]">
         {menuList.map((item, index) => (
           <Link
             key={index}
             href={item.slug}
-            className={`flex justify-start items-start p-4 w-full md:w-auto ${
-              pathname === item.slug ? "font-bold" : ""
+            className={`flex justify-start items-start p-4 w-full md:w-auto text-black text-base ${
+              pathname === item.slug ? "font-bold text-[#E9194B] border-b-2 border-[#e9194b]" : "font-extralight"
             }`} // Add 'font-bold' if the path matches
           >
             {item.name}
