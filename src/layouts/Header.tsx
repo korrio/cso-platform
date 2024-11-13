@@ -2,16 +2,29 @@
 /* eslint-disable @next/next/no-img-element */
 import { Dialog, DialogPanel } from "@headlessui/react";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useRouter } from "next/router";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
   const [subMenu, setSubMenu] = useState<{ name: string; slug: string }[]>([]);
   const [titleSubMenu, setTitleSubMenu] = useState<string>("");
+  const router = useRouter();
 
   const toggleMenu = () => {
     setIsOpen((prevState) => !prevState);
   };
+
+    // Automatically close the menu when the route changes
+    useEffect(() => {
+      const handleRouteChange = () => setIsOpen(false);
+      router.events.on("routeChangeComplete", handleRouteChange);
+  
+      // Cleanup listener on component unmount
+      return () => {
+        router.events.off("routeChangeComplete", handleRouteChange);
+      };
+    }, [router]);
 
   const menuList = [
     {

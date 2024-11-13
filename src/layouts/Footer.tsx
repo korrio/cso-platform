@@ -54,51 +54,6 @@ const Footer = () => {
               </div>
             </div>
             <div className="col-span-5">
-              <div className="text-black text-xs font-black leading-[14.40px] pb-2">
-                Sitemap
-              </div>
-              <div className="flex gap-4 flex-col md:flex-row">
-                <div>
-                  <div className="text-black text-xs font-normal underline leading-[14.40px]">
-                    Who We Are
-                  </div>
-                </div>
-                <div className="flex flex-col gap-2">
-                  <div className="text-black text-xs font-normal underline leading-[14.40px]">
-                    How We Work
-                  </div>
-                  <div className="text-black text-[10px] font-light underline leading-[10px]">
-                    Where we work
-                  </div>
-                  <div className="text-black text-[10px] font-light underline leading-[10px]">
-                    Our Partners
-                  </div>
-                </div>
-                <div className="flex flex-col gap-2">
-                  <div className="text-black text-xs font-normal underline leading-[14.40px]">
-                    Resources
-                  </div>
-                  <div className="text-black text-[10px] font-light underline leading-[10px]">
-                    File
-                  </div>
-                  <div className="text-black text-[10px] font-light underline leading-[10px]">
-                    Tools
-                  </div>
-                  <div className="text-black text-[10px] font-light underline leading-[10px]">
-                    Reports
-                  </div>
-                </div>
-                <div>
-                  <div className="text-black text-xs font-normal underline leading-[14.40px]">
-                    News & Updates
-                  </div>
-                </div>
-                <div>
-                  <div className="text-black text-xs font-normal underline leading-[14.40px]">
-                    Contact Us
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
         </div>
