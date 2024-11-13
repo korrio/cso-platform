@@ -5,9 +5,9 @@ export default function Home() {
   return (
     <MainLayout>
       <div className="bg-[url('/BGTableTop.jpg')] bg-no-repeat bg-top">
-        <div className="h-[600px] py-16 flex items-center">
-          <div className="container max-w-7xl px-5">
-            <div className="h-[115px] relative">
+        <div className="pt-16 pb-32 flex items-center">
+          <div className="container max-w-[1042px] px-5 lg:px-0">
+            <div className="relative">
               <div className="text-black text-[40px] font-extralight  leading-[48px]">
                 CSO PLATFORM
               </div>
