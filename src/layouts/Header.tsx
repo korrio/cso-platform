@@ -121,7 +121,7 @@ const Header = () => {
         className="relative z-50"
       >
         <div className="fixed inset-0 flex w-screen items-center justify-center">
-          <DialogPanel className="w-full space-y-4 border bg-white pb-12 h-full min-h-full">
+          <DialogPanel className="w-full space-y-4 border bg-white pb-12 h-full min-h-full bg-[url('/menu-resources-bg.png')] bg-no-repeat bg-top">
             <div className="px-5 py-6">
               <div className="container max-w-7xl flex items-center justify-between gap-2">
                 <div className="w-52 h-[58px] relative">

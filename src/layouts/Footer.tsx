@@ -5,7 +5,7 @@ import Link from "next/link";
 /* eslint-disable @next/next/no-img-element */
 const Footer = () => {
   return (
-    <div>
+    <div className="bg-[url('/footer-bg.png')] bg-no-repeat bg-bottom">
       <div className="py-20">
         <div className="container max-w-7xl px-5">
           <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
