@@ -5,7 +5,7 @@ import { useRouter } from "next/router";
 
 const TabWorks = () => {
   const router = useRouter();
-  const { pathname } = router; // Get the current path
+  const { asPath } = router; // Get the current path
 
   const menuList = [
     {
@@ -36,13 +36,13 @@ const TabWorks = () => {
 
   return (
     <div className="container max-w-7xl">
-      <div className="flex-col md:flex-row items-start md:gap-3 flex justify-center w-full border-b">
+      <div className="flex-col items-start md:gap-3 flex justify-center w-full">
         {menuList.map((item, index) => (
           <Link
             key={index}
             href={item.slug}
-            className={`flex justify-start items-start p-4 w-full md:w-auto ${
-              pathname === item.slug ? "font-bold" : ""
+            className={`py-2 w-full border-b text-base leading-[17.60px] ${
+              asPath === item.slug ? "text-[#e9194b] font-bold border-[#e9194b]" : "text-black font-extralight border-[#ffc50c]"
             }`} // Add 'font-bold' if the path matches
           >
             {item.name}
