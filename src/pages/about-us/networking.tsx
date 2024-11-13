@@ -95,15 +95,15 @@ export default function Networking() {
           </h2>
         </div>
         <div className="container max-w-7xl">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
             {workList.map((work, index) => (
-              <div className="flex items-center" key={index}>
+              <div className="flex flex-col items-center" key={index}>
                 <img className="w-[90px] h-[90px]" src={work.image} alt="work"/>
                 <div>
-                  <div className="text-[#161313] text-xl font-bold  leading-7">
+                  <div className="text-center text-black text-xl font-normal leading-snug">
                     {work.title}
                   </div>
-                  <div className="text-black text-base font-normal  leading-snug">
+                  <div className="text-center text-[#a7a7a7] text-xl font-normal leading-snug">
                     {work.description}
                   </div>
                 </div>
