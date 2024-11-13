@@ -4,7 +4,7 @@ import MainLayout from "@/layouts/MainLayout";
 export default function Home() {
   return (
     <MainLayout>
-      <div className="bg-[url('/BGTableTop.jpg')] bg-no-repeat bg-top">
+      <div>
         <div className="pt-16 pb-32 flex items-center">
           <div className="container max-w-[1042px] px-5 lg:px-0">
             <div className="relative">
