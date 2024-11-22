@@ -11,6 +11,16 @@ export default function Contact() {
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Reach Out
           </h2>
+          <p className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
+            140 Soi Sukhumvit 4, Khlong Toei Sub-district,  
+            Khlong Toei District, Bangkok, 10110 (Thailand) 
+          </p>
+          <p className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
+            Tel: (+66) 2-128-0943 
+          </p>
+          <p className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
+            E-mail: info@malariafreemekong.org 
+          </p>
         </div>
       </div>
       <div className="px-5 py-6">
@@ -22,7 +32,7 @@ export default function Contact() {
             }}>
           <iframe
             className="absolute top-0 left-0 w-full h-full"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4950.546924615791!2d100.54520307599591!3d13.739172197583963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29edea246e935%3A0xc636f0e77537771a!2z4LmE4LiK4LiZ4LmI4LiyIOC4o-C4teC4i-C4reC4o-C5jOC4quC5gOC4i-C4qiDguJfguLLguKfguYDguKfguK3guKPguYwg4LmB4LiC4Lin4LiH4Lil4Li44Lih4Lie4Li04LiZ4Li1IOC5gOC4guC4leC4m-C4l-C4uOC4oeC4p-C4seC4mSDguIHguKPguLjguIfguYDguJfguJ7guKHguKvguLLguJnguITguKMgMTAzMzA!5e1!3m2!1sth!2sth!4v1727357689977!5m2!1sth!2sth"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2831.9170103145025!2d100.55108412730021!3d13.73476147547554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29ee01377c05b%3A0x4cd11fe2a4f8823c!2s140%20Sukhumvit%204%20Alley%2C%20Khwaeng%20Khlong%20Toei%2C%20Khet%20Khlong%20Toei%2C%20Krung%20Thep%20Maha%20Nakhon%2010110!5e1!3m2!1sen!2sth!4v1732286171884!5m2!1sen!2sth"
             width="100%"
             height="100%"
             style={{border:0}}
