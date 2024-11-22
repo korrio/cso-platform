@@ -47,13 +47,70 @@ const Footer = () => {
                 </Link>
               </div>
               <div className="text-black text-xs font-normal leading-[18px]">
-                (+66)2-6253133{" "}
+                <Link href={"tel:+6621280943"}>(+66)2-128-0943</Link>
               </div>
               <div className="text-black text-xs font-normal leading-[18px]">
-                info@malariafreemekong.org
+                <Link href={"mailto:info@malariafreemekong.org"}>
+                  info@malariafreemekong.org
+                </Link>
               </div>
             </div>
             <div className="col-span-5">
+              <div className="text-black text-xs font-black leading-[14.40px] pb-2">
+                Sitemap
+              </div>
+              <div className="flex gap-4 flex-col md:flex-row">
+                <div className="flex flex-col gap-2">
+                  <Link
+                    href={"/about-us"}
+                    className="text-black text-xs font-normal underline leading-[14.40px]"
+                  >
+                    About us
+                  </Link>
+                </div>
+                <div className="flex flex-col gap-2">
+                  <Link
+                    href={"/"}
+                    className="text-black text-xs font-normal underline leading-[14.40px]"
+                  >
+                    Resources
+                  </Link>
+                  <Link
+                    href={"/resources/tools"}
+                    className="text-black text-[10px] font-light underline leading-[10px]"
+                  >
+                    Tool
+                  </Link>{" "}
+                  <Link
+                    href={"/resources/reports"}
+                    className="text-black text-[10px] font-light underline leading-[10px]"
+                  >
+                    Reports
+                  </Link>
+                  <Link
+                    href={"/resources/reports"}
+                    className="text-black text-[10px] font-light underline leading-[10px]"
+                  >
+                    Community Stories
+                  </Link>
+                </div>
+                <div className="flex flex-col gap-2">
+                  <Link
+                    href={"/"}
+                    className="text-black text-xs font-normal underline leading-[14.40px]"
+                  >
+                    News & Updates
+                  </Link>
+                </div>
+                <div className="flex flex-col gap-2">
+                  <Link
+                    href={"/"}
+                    className="text-black text-xs font-normal underline leading-[14.40px]"
+                  >
+                    Contact Us
+                  </Link>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -72,7 +129,10 @@ const Footer = () => {
             </div>
           </div>
           <div className="flex items-center gap-2 pt-4 md:pt-0">
-            <div>
+            <Link
+              target="_blank"
+              href={"https://www.facebook.com/Malariacsoplatformgms"}
+            >
               <svg
                 width="25"
                 height="24"
@@ -88,8 +148,8 @@ const Footer = () => {
                   />
                 </g>
               </svg>
-            </div>
-            <div>
+            </Link>
+            <Link target="_blank" href={"https://x.com/malariafreegms"}>
               <svg
                 width="16"
                 height="16"
@@ -141,8 +201,11 @@ const Footer = () => {
                   </clipPath>
                 </defs>
               </svg>
-            </div>
-            <div>
+            </Link>
+            <Link
+              target="_blank"
+              href={"https://www.linkedin.com/company/71016027/"}
+            >
               <svg
                 width="24"
                 height="24"
@@ -158,7 +221,7 @@ const Footer = () => {
                   />
                 </g>
               </svg>
-            </div>
+            </Link>
           </div>
         </div>
       </div>
