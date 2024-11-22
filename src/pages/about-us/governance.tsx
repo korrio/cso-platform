@@ -164,7 +164,7 @@ const staffData = {
     {
       name: "Ms. Moh Moh Lwin",
       country: "Myanmar",
-      image: null, // Placeholder will be used
+      image: '/people/MohMohLwin.jpg', // Placeholder will be used
     },
   ],
   steeringCommitteeMembers: [
@@ -201,7 +201,7 @@ const staffData = {
     {
       name: "Ms. Moh Moh Lwin",
       country: "Myanmar - SCH, Focal Point",
-      image: null, // Placeholder will be used
+      image: '/people/MohMohLwin.jpg', // Placeholder will be used
     },
     {
       name: "Ms. Hnin Su Su Khin",
