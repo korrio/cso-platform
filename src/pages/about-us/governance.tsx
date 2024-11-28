@@ -104,28 +104,6 @@ export default function Governance() {
           </div>
         </div>
       </div>
-      <div className="px-5 mb-20">
-        <div className="container max-w-7xl">
-          <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
-            CSO Secretariat
-          </h2>
-        </div>
-        <div className="container max-w-7xl">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
-            {staffData.csoSecretariatStaff.map((staff, index) => (
-              <div key={index} className="bg-white">
-                <img
-                  src={staff.image || "https://placehold.co/400x400?text=Member+Image"}
-                  alt={staff.name}
-                  className="w-full h-[367px] object-cover rounded-md mb-4"
-                />
-                <h4 className="text-center text-[#21272a] text-lg font-normal leading-[25.20px]">{staff.name}</h4>
-                <p className="text-center text-[#697077] text-lg font-normal leading-[25.20px]">{staff.position}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
     </MainLayout>
   );
 }

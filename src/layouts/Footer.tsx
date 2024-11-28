@@ -70,6 +70,14 @@ const Footer = () => {
                 </div>
                 <div className="flex flex-col gap-2">
                   <Link
+                    href={"/works/malaria-and-other-infectious-disease"}
+                    className="text-black text-xs font-normal underline leading-[14.40px]"
+                  >
+                    Our Work
+                  </Link>
+                </div>
+                <div className="flex flex-col gap-2">
+                  <Link
                     href={"/"}
                     className="text-black text-xs font-normal underline leading-[14.40px]"
                   >
@@ -96,7 +104,7 @@ const Footer = () => {
                 </div>
                 <div className="flex flex-col gap-2">
                   <Link
-                    href={"/"}
+                    href={"/news"}
                     className="text-black text-xs font-normal underline leading-[14.40px]"
                   >
                     News & Updates
@@ -104,10 +112,10 @@ const Footer = () => {
                 </div>
                 <div className="flex flex-col gap-2">
                   <Link
-                    href={"/"}
+                    href={"/contact"}
                     className="text-black text-xs font-normal underline leading-[14.40px]"
                   >
-                    Contact Us
+                    Contact
                   </Link>
                 </div>
               </div>

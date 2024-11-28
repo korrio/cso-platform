@@ -12,7 +12,7 @@ export default function Home() {
                 CSO PLATFORM
               </div>
               <div className="text-black text-[64px] font-bold  leading-[76.80px]">
-                Supporting Malaria free community
+                Supporting Malaria Free Community
               </div>
             </div>
           </div>

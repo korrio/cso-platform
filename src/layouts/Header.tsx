@@ -84,7 +84,7 @@ const Header = () => {
       slug: "/news",
     },
     {
-      name: "Contacts",
+      name: "Contact",
       slug: "/contact",
     },
   ];
