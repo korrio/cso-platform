@@ -84,7 +84,7 @@ const Header = () => {
       slug: "/news",
     },
     {
-      name: "Contact",
+      name: "CSO Platform Secretariat and Contact",
       slug: "/contact",
     },
   ];

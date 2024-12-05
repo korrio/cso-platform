@@ -218,9 +218,11 @@ export default function Home() {
           </div>
         </div>
         <div className="container max-w-7xl px-5 py-16">
-          <div className="text-[#014870] text-[40px] font-bold  leading-[48px]">
+          <div className="text-[#014870] text-[40px] font-bold  leading-[48px] mb-5">
             Social Network
           </div>
+          <script src="https://static.elfsight.com/platform/platform.js" async></script>
+          <div className="elfsight-app-f7937236-b983-438c-93ec-d1d543b2a9e3" data-elfsight-app-lazy></div>
         </div>
       </div>
     </MainLayout>

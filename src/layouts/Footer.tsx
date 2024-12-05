@@ -55,7 +55,7 @@ const Footer = () => {
                 </Link>
               </div>
             </div>
-            <div className="col-span-5">
+            <div className="col-span-6">
               <div className="text-black text-xs font-black leading-[14.40px] pb-2">
                 Sitemap
               </div>
@@ -115,7 +115,7 @@ const Footer = () => {
                     href={"/contact"}
                     className="text-black text-xs font-normal underline leading-[14.40px]"
                   >
-                    Contact
+                    CSO Platform Secretariat and Contact
                   </Link>
                 </div>
               </div>
@@ -216,7 +216,7 @@ const Footer = () => {
             >
               <svg
                 id="fi_3128219"
-                enable-background="new 0 0 100 100"
+                enableBackground="new 0 0 100 100"
                 height="24"
                 viewBox="0 0 100 100"
                 width="24"

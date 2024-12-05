@@ -43,7 +43,7 @@ const NewsByCategory: React.FC<Props> = ({ category, limit, type = "default" }) 
   useEffect(() => {
     const getDetails = async () => {
       const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[category][slug][$eq]=${category}&fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=${limit}`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[category][slug][$eq]=${category}&fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=${limit}&sort=publishedAt:desc`,
         {
           method: "GET",
         }
