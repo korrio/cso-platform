@@ -75,8 +75,9 @@ export default function News() {
                   title={post.attributes.title}
                   url={post.attributes.slug}
                   imageUrl={
-                    post.attributes.image.data !== null ? post.attributes.image.data.attributes.url : '/600x400/000000/FFFFFF/png'
+                    post.attributes.image.data !== null ? post.attributes.image.data.attributes.url : '' 
                   }
+                  publishedAt={post.attributes.publishedAt}
                 />
               ))}
               </div>

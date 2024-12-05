@@ -181,13 +181,14 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
               onSwiper={(swiper) => console.log(swiper)}
             >
               {posts.map((post, index) => {
-                const { title, slug, image } = post.attributes;
+                const { title, slug, image, publishedAt } = post.attributes;
                 return (
                   <SwiperSlide key={index}>
                     <NewsCardDefault
                       title={title}
                       url={slug}
                       imageUrl={image.data.attributes.url}
+                      publishedAt={publishedAt}
                     />
                   </SwiperSlide>
                 );

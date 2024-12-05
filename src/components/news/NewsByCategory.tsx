@@ -82,6 +82,7 @@ const NewsByCategory: React.FC<Props> = ({ category, limit, type = "default" }) 
                 key={index}
                 title={title}
                 url={slug}
+                publishedAt={post.attributes.publishedAt}
               />
             );
           } else {
@@ -92,6 +93,7 @@ const NewsByCategory: React.FC<Props> = ({ category, limit, type = "default" }) 
                 title={title}
                 url={slug}
                 imageUrl={image.data.attributes.url}
+                publishedAt={post.attributes.publishedAt}
               />
             );
           }

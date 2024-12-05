@@ -1,11 +1,13 @@
+import { formatDate } from "@/utils/formattedDate";
 import Link from "next/link";
 
 interface Props {
   title: string;
   url: string;
+  publishedAt: string;
 }
 
-const NewsCardNoImage: React.FC<Props> = ({ title, url }) => {
+const NewsCardNoImage: React.FC<Props> = ({ title, url, publishedAt }) => {
   return (
     <Link 
       href={`/news/${url}`}
@@ -17,7 +19,7 @@ const NewsCardNoImage: React.FC<Props> = ({ title, url }) => {
       </div>
       <div className="self-stretch justify-between items-end inline-flex">
         <div className="text-[#818285] text-sm font-normal  leading-[21px]">
-          June 24, 2024{" "}
+          {formatDate(publishedAt)}{" "}
         </div>
         <div
           className="text-[#0277b9] text-base font-normal  underline leading-normal"

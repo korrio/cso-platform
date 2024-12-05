@@ -1,5 +1,6 @@
 /* eslint-disable jsx-a11y/alt-text */
 /* eslint-disable @next/next/no-img-element */
+import { formatDate } from "@/utils/formattedDate";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -7,9 +8,10 @@ interface Props {
   title: string;
   url: string;
   imageUrl: string;
+  publishedAt: string
 }
 
-const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl }) => {
+const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl, publishedAt }) => {
   return (
     <Link
       href={`/news/${url}`}
@@ -18,7 +20,11 @@ const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl }) => {
       <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
         <div className="w-full h-[164px] overflow-hidden">
           <Image
-            src={`${process.env.NEXT_PUBLIC_API_URL}${imageUrl}`}
+            src={
+              imageUrl
+                ? `${process.env.NEXT_PUBLIC_API_URL}${imageUrl}`
+                : "/600x400.jpg"
+            }
             layout="responsive"
             width={1920}
             height={1080}
@@ -35,7 +41,7 @@ const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl }) => {
       </div>
       <div className="self-stretch justify-between items-end inline-flex">
         <div className="text-[#818285] text-sm font-normal  leading-[21px]">
-          June 24, 2024 .
+          {formatDate(publishedAt)}
         </div>
         <button className="text-[#0277b9] text-base font-normal  underline">
           READ MORE
