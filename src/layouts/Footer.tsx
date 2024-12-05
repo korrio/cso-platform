@@ -78,7 +78,7 @@ const Footer = () => {
                 </div>
                 <div className="flex flex-col gap-2">
                   <Link
-                    href={"/"}
+                    href={"/resources/tools"}
                     className="text-black text-xs font-normal underline leading-[14.40px]"
                   >
                     Resources
@@ -96,7 +96,7 @@ const Footer = () => {
                     Reports
                   </Link>
                   <Link
-                    href={"/resources/reports"}
+                    href={"/resources/community-stories"}
                     className="text-black text-[10px] font-light underline leading-[10px]"
                   >
                     Community Stories

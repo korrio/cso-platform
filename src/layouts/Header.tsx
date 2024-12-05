@@ -75,7 +75,7 @@ const Header = () => {
         },
         {
           name: "Community Stories",
-          slug: "/resources/reports",
+          slug: "/resources/community-stories",
         },
       ],
     },

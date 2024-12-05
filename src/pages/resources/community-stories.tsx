@@ -1,6 +1,6 @@
 import MainLayout from "@/layouts/MainLayout";
 
-export default function File() {
+export default function CommunityStories() {
   interface FileItem {
     filename: string;
     fileType: string;
@@ -54,7 +54,7 @@ export default function File() {
       <div className="py-6 px-5">
         <div className="container max-w-7xl px-5">
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
-            File Download
+            Community Stories
           </h2>
           <p className="text-black text-base font-normal  leading-[17.60px]">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
