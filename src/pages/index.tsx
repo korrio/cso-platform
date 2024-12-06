@@ -15,14 +15,14 @@ export default function Home() {
                   CSO PLATFORM
                 </div>
                 <div className="text-black text-5xl lg:text-[64px] font-bold  lg:leading-[76.80px]">
-                  Supporting Malaria Free Community
+                  A platform of communities and civil society organizations
                 </div>
               </div>
             </div>
           </div>
         </div>
         <div className="container max-w-7xl px-5 pt-11">
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 xl:gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 xl:gap-4">
             <div>
               <div
                 className="flex pb-3 items-center gap-2 border-b mb-2"

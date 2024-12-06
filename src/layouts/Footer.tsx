@@ -6,37 +6,6 @@ import Link from "next/link";
 const Footer = () => {
   return (
     <div className="bg-[url('/footer-bg.png')] bg-no-repeat bg-bottom">
-      <div className="py-20">
-        <div className="container max-w-7xl px-5">
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
-            <div className="grow shrink basis-0 flex-col justify-center items-center gap-2.5 inline-flex">
-              <div className="h-16 relative">
-                <img src="/partners-mega.png" />
-              </div>
-            </div>
-            <div className="grow shrink basis-0 flex-col justify-center items-center gap-2.5 inline-flex">
-              <div className="h-16 relative">
-                <img src="/partners-hyper.png" />
-              </div>
-            </div>
-            <div className="grow shrink basis-0 flex-col justify-center items-center gap-2.5 inline-flex">
-              <div className="h-16 relative">
-                <img src="/partners-ultra.png" />
-              </div>
-            </div>
-            <div className="grow shrink basis-0 flex-col justify-center items-center gap-2.5 inline-flex">
-              <div className="h-16 relative">
-                <img src="/partners-ultimate.png" />
-              </div>
-            </div>
-            <div className="grow shrink basis-0 flex-col justify-center items-center gap-2.5 inline-flex">
-              <div className="h-16 relative">
-                <img src="/partners-winner.png" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
       <div className="pt-16 pb-8">
         <div className="container max-w-7xl flex flex-col px-5">
           <div className="grid grid-cols-1 gap-4 md:grid-cols-12">

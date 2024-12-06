@@ -15,7 +15,7 @@ const NewsCardLargeImage: React.FC<Props> = ({ title, url, imageUrl }) => {
       href={`/news/${url}`}
       className="pb-10 border-b border-[#ededed] flex-col justify-start items-start gap-3 inline-flex"
     >
-      <div className="w-full md:h-[341px] overflow-hidden">
+      <div className="w-full xl:h-[341px] overflow-hidden">
         <Image
           src={`${process.env.NEXT_PUBLIC_API_URL}${imageUrl}`}
           layout="responsive"

@@ -84,7 +84,7 @@ const Header = () => {
       slug: "/news",
     },
     {
-      name: "CSO Platform Secretariat and Contact",
+      name: "Contact",
       slug: "/contact",
     },
   ];
@@ -194,7 +194,7 @@ const Header = () => {
                           }}
                           key={index}
                         >
-                          {index + 1}. {menu.name}
+                          {menu.name}
                         </button>
                       ) : (
                         <Link
@@ -202,7 +202,7 @@ const Header = () => {
                           href={menu.slug}
                           key={index}
                         >
-                          {index + 1}. {menu.name}
+                          {menu.name}
                         </Link>
                       )
                     )}
