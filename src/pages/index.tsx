@@ -1,3 +1,5 @@
+/* eslint-disable jsx-a11y/alt-text */
+/* eslint-disable @next/next/no-img-element */
 import NewsByCategory from "@/components/news/NewsByCategory";
 import MainLayout from "@/layouts/MainLayout";
 
@@ -5,19 +7,21 @@ export default function Home() {
   return (
     <MainLayout>
       <div>
-        <div className="pt-16 pb-32 flex items-center">
-          <div className="container max-w-[1042px] px-5 lg:px-0">
-            <div className="relative">
-              <div className="text-black text-[40px] font-extralight  leading-[48px]">
-                CSO PLATFORM
-              </div>
-              <div className="text-black text-[64px] font-bold  leading-[76.80px]">
-                Supporting Malaria Free Community
+        <div className="container max-w-7xl px-5 lg:px-0">
+          <div className="pt-16 pb-32 h-[500px] flex items-center bg-[url('/website-cover.jpg')] bg-cover bg-bottom md:bg-[center_bottom_-6rem]">
+            <div className="container max-w-[1042px] px-5 lg:px-0">
+              <div className="relative">
+                <div className="text-black text-4xl lg:text-[40px] font-extralight  leading-[48px]">
+                  CSO PLATFORM
+                </div>
+                <div className="text-black text-5xl lg:text-[64px] font-bold  lg:leading-[76.80px]">
+                  Supporting Malaria Free Community
+                </div>
               </div>
             </div>
           </div>
         </div>
-        <div className="container max-w-7xl px-5">
+        <div className="container max-w-7xl px-5 pt-11">
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 xl:gap-4">
             <div>
               <div
@@ -221,8 +225,14 @@ export default function Home() {
           <div className="text-[#014870] text-[40px] font-bold  leading-[48px] mb-5">
             Social Network
           </div>
-          <script src="https://static.elfsight.com/platform/platform.js" async></script>
-          <div className="elfsight-app-f7937236-b983-438c-93ec-d1d543b2a9e3" data-elfsight-app-lazy></div>
+          <script
+            src="https://static.elfsight.com/platform/platform.js"
+            async
+          ></script>
+          <div
+            className="elfsight-app-f7937236-b983-438c-93ec-d1d543b2a9e3"
+            data-elfsight-app-lazy
+          ></div>
         </div>
       </div>
     </MainLayout>
