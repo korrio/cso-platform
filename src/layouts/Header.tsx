@@ -15,16 +15,16 @@ const Header = () => {
     setIsOpen((prevState) => !prevState);
   };
 
-    // Automatically close the menu when the route changes
-    useEffect(() => {
-      const handleRouteChange = () => setIsOpen(false);
-      router.events.on("routeChangeComplete", handleRouteChange);
-  
-      // Cleanup listener on component unmount
-      return () => {
-        router.events.off("routeChangeComplete", handleRouteChange);
-      };
-    }, [router]);
+  // Automatically close the menu when the route changes
+  useEffect(() => {
+    const handleRouteChange = () => setIsOpen(false);
+    router.events.on("routeChangeComplete", handleRouteChange);
+
+    // Cleanup listener on component unmount
+    return () => {
+      router.events.off("routeChangeComplete", handleRouteChange);
+    };
+  }, [router]);
 
   const menuList = [
     {
@@ -187,7 +187,7 @@ const Header = () => {
                     {menuList.map((menu, index) =>
                       menu.subMenu ? (
                         <button
-                          className="block text-black text-xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
+                          className="block text-black text-xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4 border-b-2 border-transparent hover:text-[#E9194B] hover:border-b-2 hover:border-[#e9194b]"
                           onClick={() => {
                             setSubMenu(menu.subMenu);
                             setTitleSubMenu(menu.name);
@@ -197,13 +197,14 @@ const Header = () => {
                           {menu.name}
                         </button>
                       ) : (
-                        <Link
-                          className="block text-black text-xl lg:text-5xl font-bold  lg:leading-[57.60px] mb-2 lg:mb-4"
-                          href={menu.slug}
-                          key={index}
-                        >
-                          {menu.name}
-                        </Link>
+                        <div key={index} className="mb-2 lg:mb-4">
+                          <Link
+                            className="inline text-black text-xl lg:text-5xl font-bold  lg:leading-[57.60px] border-b-2 border-transparent hover:text-[#E9194B] hover:border-b-2 hover:border-[#e9194b]"
+                            href={menu.slug}
+                          >
+                            {menu.name}
+                          </Link>
+                        </div>
                       )
                     )}
                   </div>
@@ -213,7 +214,7 @@ const Header = () => {
                     </div>
                     {subMenu.map((menu, index) => (
                       <Link
-                        className="block text-black text-base mb-3 lg:text-3xl font-light lg:mb-5"
+                        className="inline-block text-black text-base mb-3 lg:text-3xl font-light lg:mb-5 border-b-2 border-transparent hover:text-[#E9194B] hover:border-b-2 hover:border-[#e9194b]"
                         href={menu.slug}
                         key={index}
                       >

@@ -62,8 +62,7 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
               {pageData.attributes.title}
             </div>
             <div className="text-black text-base font-normal leading-[17.60px]">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
-              amet at molestie mattis.
+              Supporting Malaria Free Community
             </div>
             {pageData.attributes.image.data !== null && (
               <div className="w-full max-h-[600px] sm:max-h-[400px] lg:max-h-[600px] overflow-hidden pt-8">
