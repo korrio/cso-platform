@@ -213,13 +213,14 @@ const Header = () => {
                       {titleSubMenu}
                     </div>
                     {subMenu.map((menu, index) => (
+                      <div key={index}>
                       <Link
                         className="inline-block text-black text-base mb-3 lg:text-3xl font-light lg:mb-5 border-b-2 border-transparent hover:text-[#E9194B] hover:border-b-2 hover:border-[#e9194b]"
-                        href={menu.slug}
-                        key={index}
+                        href={menu.slug} 
                       >
                         {menu.name}
                       </Link>
+                      </div>
                     ))}
                   </div>
                 </div>

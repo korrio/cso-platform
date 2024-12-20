@@ -79,13 +79,20 @@ export default function GoalObjective() {
                 <div className="relative w-full h-full">
                   <div
                     className={classNames(
-                      "absolute w-full h-full flex flex-col transition-opacity duration-500 px-3 py-6",
+                      "absolute w-full h-full flex flex-col justify-center items-center transition-opacity duration-500 px-3 py-6",
                       flippedIndex === index ? "opacity-0" : "opacity-100"
                     )}
                   >
                     <p className="text-white font-bold text-[40px] leading-[44px] mb-3">
                       {box.title}
                     </p>
+                  </div>
+                  <div
+                    className={classNames(
+                      "absolute w-full h-full flex items-center justify-center transition-opacity duration-500 p-8",
+                      flippedIndex === index ? "opacity-100" : "opacity-0"
+                    )}
+                  >
                     <p className="text-white text-xl font-normal leading-snug">{box.description}</p>
                   </div>
                 </div>
