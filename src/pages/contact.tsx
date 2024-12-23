@@ -5,19 +5,24 @@ export default function Contact() {
   const staffData = {
     csoSecretariatStaff: [
       {
-        name: "Shreehari Acharya",
-        position: "CSO Secretariat",
+        name: "Sheehari Acharya",
+        position: "Project Manager",
         image: "/people/ShreehariAcharya.jpg", // Placeholder will be used
       },
       {
-        name: "Paweena Orachon",
-        position: "CSO Secretariat",
-        image: "/people/PaweenaOrachon.jpg", // Placeholder will be used
+        name: "Monthiporn Punya",
+        position: "Project Coordinator",
+        image: "/people/MonthipornPunya.jpg", // Placeholder will be used
       },
       {
         name: "Siripim Piboonwach",
-        position: "CSO Secretariat",
+        position: "Monitoring, Evaluation, Accountability, and Learning Officer",
         image: "/people/SiripimPiboonwach.jpg", // Placeholder will be used
+      },
+      {
+        name: "Paweena Orachon",
+        position: "Finance Coordinator",
+        image: "/people/PaweenaOrachon.jpg", // Placeholder will be used
       },
     ],
   };

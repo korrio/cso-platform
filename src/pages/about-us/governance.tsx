@@ -184,7 +184,7 @@ const staffData = {
     {
       name: "Ms. Hnin Su Su Khin",
       country: "Myanmar - URC",
-      image: null, // Placeholder will be used
+      image: '/people/HninSuSuKhin.jpg', // Placeholder will be used
     },
     {
       name: "Mr. Sai Nay Min Shein",
@@ -204,7 +204,7 @@ const staffData = {
     {
       name: "Mr. Aung Myint Thu",
       country: "Thailand - SMRU",
-      image: null, // Placeholder will be used
+      image: '/people/AungMyintThu.jpeg', // Placeholder will be used
     },
     {
       name: "Ms. Nham Thi Tuyet Thanh",
@@ -219,7 +219,7 @@ const staffData = {
     {
       name: "Mr. Vu Huu Than",
       country: "Vietnam - HPA (Observer)",
-      image: null, // Placeholder will be used
+      image: '/people/ThanVu.jpg', // Placeholder will be used
     },
   ],
   csoSecretariatStaff: [
