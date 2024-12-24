@@ -87,28 +87,43 @@ export default function Networking() {
   ];
   return (
     <MainLayout>
-      <div className="px-5">
-      <TabAboutUs />
-        <div className="container max-w-7xl pt-8">
-          <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
-            Partners and Networking
-          </h2>
-        </div>
-        <div className="container max-w-7xl">
-          <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
-            {workList.map((work, index) => (
-              <div className="flex flex-col items-center" key={index}>
-                <img className="w-[90px] h-[90px]" src={work.image} alt="work"/>
-                <div>
-                  <div className="text-center text-black text-xl font-normal leading-snug">
-                    {work.title}
-                  </div>
-                  <div className="text-center text-[#a7a7a7] text-xl font-normal leading-snug">
-                    {work.description}
-                  </div>
-                </div>
+      <div className="container max-w-7xl">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-4 px-4 md:px-16">
+          <div className="md:col-span-3 lg:col-span-2">
+            <div className="px-3 py-2 bg-[#ffc50c] justify-start items-center mb-4 hidden md:block">
+              <div className="grow shrink basis-0 text-white text-sm font-normal leading-none">
+                About us
               </div>
-            ))}
+            </div>
+            <TabAboutUs />
+          </div>
+          <div className="md:col-span-9 lg:col-span-10">
+            <div>
+              <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
+                Partners and Networking
+              </h2>
+            </div>
+            <div>
+              <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
+                {workList.map((work, index) => (
+                  <div className="flex flex-col items-center" key={index}>
+                    <img
+                      className="w-[90px] h-[90px]"
+                      src={work.image}
+                      alt="work"
+                    />
+                    <div>
+                      <div className="text-center text-black text-xl font-normal leading-snug">
+                        {work.title}
+                      </div>
+                      <div className="text-center text-[#a7a7a7] text-xl font-normal leading-snug">
+                        {work.description}
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>
