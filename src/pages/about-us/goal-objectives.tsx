@@ -68,53 +68,53 @@ export default function GoalObjective() {
                 environments.
               </p>
             </div>
-            <div className="px-5">
-            <div className="py-11">
-              <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
-                Objectives
-              </h2>
-            </div>
-          </div>
-          <div className="px-5">
-            <div className="">
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
-                {boxesData.map((box, index) => (
-                  <div
-                    key={index}
-                    className={classNames(
-                      "w-full h-60 rounded-lg shadow-lg transform transition-transform cursor-pointer",
-                      box.color,
-                      flippedIndex === index && "rotate-y-180"
-                    )}
-                    onClick={() => handleClick(index)}
-                  >
-                    <div className="relative w-full h-full">
-                      <div
-                        className={classNames(
-                          "absolute w-full h-full flex flex-col justify-center items-center transition-opacity duration-500 px-3 py-6",
-                          flippedIndex === index ? "opacity-0" : "opacity-100"
-                        )}
-                      >
-                        <p className="text-white font-bold text-2xl leading-[44px] mb-3">
-                          {box.title}
-                        </p>
-                      </div>
-                      <div
-                        className={classNames(
-                          "absolute w-full h-full flex items-center justify-center transition-opacity duration-500 p-8",
-                          flippedIndex === index ? "opacity-100" : "opacity-0"
-                        )}
-                      >
-                        <p className="text-white text-xl font-normal leading-snug">
-                          {box.description}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
+            <div>
+              <div className="py-11">
+                <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
+                  Objectives
+                </h2>
               </div>
             </div>
-          </div>
+            <div>
+              <div className="">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+                  {boxesData.map((box, index) => (
+                    <div
+                      key={index}
+                      className={classNames(
+                        "w-full h-60 rounded-lg shadow-lg transform transition-transform cursor-pointer",
+                        box.color,
+                        flippedIndex === index && "rotate-y-180"
+                      )}
+                      onClick={() => handleClick(index)}
+                    >
+                      <div className="relative w-full h-full">
+                        <div
+                          className={classNames(
+                            "absolute w-full h-full flex flex-col justify-center items-center transition-opacity duration-500 px-3 py-6",
+                            flippedIndex === index ? "opacity-0" : "opacity-100"
+                          )}
+                        >
+                          <p className="text-white font-bold text-2xl leading-[44px] mb-3">
+                            {box.title}
+                          </p>
+                        </div>
+                        <div
+                          className={classNames(
+                            "absolute w-full h-full flex items-center justify-center transition-opacity duration-500 p-8",
+                            flippedIndex === index ? "opacity-100" : "opacity-0"
+                          )}
+                        >
+                          <p className="text-white text-xl font-normal leading-snug">
+                            {box.description}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

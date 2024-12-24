@@ -3,88 +3,54 @@ import TabAboutUs from "@/components/aboutus/TabAboutUs";
 import MainLayout from "@/layouts/MainLayout";
 
 export default function Networking() {
-  const workList = [
+  interface Country {
+    name: string;
+    organizations: string[];
+  }
+
+  const countries: Country[] = [
     {
-      image: "/icon-a.svg",
-      title: "Clinton Health Access Initiative (CHAI)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
+      name: "Cambodia",
+      organizations: [
+        "Clinton Health Access Initiative (CHAI)",
+        "Malaria Consortium (MC)",
+        "Population Services International (PSI)",
+      ],
     },
     {
-      image: "/icon-b.svg",
-      title: "Malaria Consortium (MC)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
+      name: "Lao PDR",
+      organizations: [
+        "Community Health and Inclusion Association (CHIA)",
+        "Population Education and Development Association (PEDA)",
+        "Health Poverty Action (HPA)",
+      ],
     },
     {
-      image: "/icon-c.svg",
-      title: "Population Services International (PSI)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
+      name: "Myanmar",
+      organizations: [
+        "Sun Community Health (SCH)",
+        "University Research Community (URC)",
+        "Save The Children (SC)",
+      ],
     },
     {
-      image: "/icon-d.svg",
-      title: "Community Health and Inclusion Association (CHIA)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
+      name: "Thailand",
+      organizations: [
+        "Raks Thai Foundation (RTF)",
+        "World Vision Foundation Thailand (WVFT)",
+        "Shoklo Malaria Research Unit (SMRU)",
+      ],
     },
     {
-      image: "/icon-e.svg",
-      title: "Population Education and Development Association (PEDA)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-f.svg",
-      title: "Health Poverty Action (HPA)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-g.svg",
-      title: "Sun Community Health",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-h.svg",
-      title: "University Research Community (URC)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-a.svg",
-      title: "Save The Children (SC)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-b.svg",
-      title: "Raks Thai Foundation (RTF)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-c.svg",
-      title: "World Vision Foundation Thailand (WVFT)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-d.svg",
-      title: "Shoklo Malaria Research Unit (SMRU)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-e.svg",
-      title: "Center for Health Consultation and Community Development (CHD)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-f.svg",
-      title: "Center for Supporting Community Development Initiatives (SCDI)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-g.svg",
-      title: "Center for Health Consultation and Community Development (CHD)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
-    },
-    {
-      image: "/icon-h.svg",
-      title: "Health Action Coordinating Committee (HACC)",
-      description: "Vel odio leo lacus, maecenas elit sagittis aliquam amet.",
+      name: "Vietnam",
+      organizations: [
+        "Center for Supporting Community Development Initiatives (SCDI)",
+        "Center for Health Consultation and Community Development (CHD)",
+        "Health Poverty Action (HPA)",
+      ],
     },
   ];
+
   return (
     <MainLayout>
       <div className="container max-w-7xl">
@@ -104,22 +70,17 @@ export default function Networking() {
               </h2>
             </div>
             <div>
-              <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
-                {workList.map((work, index) => (
-                  <div className="flex flex-col items-center" key={index}>
-                    <img
-                      className="w-[90px] h-[90px]"
-                      src={work.image}
-                      alt="work"
-                    />
-                    <div>
-                      <div className="text-center text-black text-xl font-normal leading-snug">
-                        {work.title}
-                      </div>
-                      <div className="text-center text-[#a7a7a7] text-xl font-normal leading-snug">
-                        {work.description}
-                      </div>
-                    </div>
+              <div>
+                {countries.map((country: Country, index: number) => (
+                  <div className="mb-6" key={index}>
+                    <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
+                      {country.name}
+                    </h2>
+                    <ul className="list-disc ml-4">
+                      {country.organizations.map((org, idx) => (
+                        <li key={idx} className="text-black ck-content text-xl font-light leading-[34px]">{org}</li>
+                      ))}
+                    </ul>
                   </div>
                 ))}
               </div>
