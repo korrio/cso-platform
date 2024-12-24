@@ -61,9 +61,12 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
             <div className="text-black text-[40px] font-medium capitalize leading-[44px] mb-3">
               {pageData.attributes.title}
             </div>
-            <div className="text-black text-base font-normal leading-[17.60px]">
-              Supporting Malaria Free Community
-            </div>
+            {pageData.attributes.slug ===
+              "malaria-and-other-infectious-disease" && (
+              <div className="text-black text-base font-normal leading-[17.60px]">
+                Supporting Malaria Free Community
+              </div>
+            )}
             {pageData.attributes.image.data !== null && (
               <div className="w-full max-h-[600px] sm:max-h-[400px] lg:max-h-[600px] overflow-hidden pt-8">
                 <Image
