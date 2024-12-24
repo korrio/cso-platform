@@ -84,7 +84,7 @@ const Footer = () => {
                     href={"/contact"}
                     className="text-black text-xs font-normal underline leading-[14.40px]"
                   >
-                    CSO Platform Secretariat and Contact
+                    Contact
                   </Link>
                 </div>
               </div>
