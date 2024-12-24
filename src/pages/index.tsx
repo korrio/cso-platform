@@ -8,7 +8,7 @@ export default function Home() {
     <MainLayout>
       <div>
         <div className="container max-w-7xl px-5 lg:px-0">
-          <div className="pt-16 pb-32 h-[500px] flex items-center bg-[url('/website-cover.jpg')] bg-cover bg-bottom md:bg-[center_bottom_-6rem]">
+          <div className="py-16 h-[500px] flex items-center bg-[url('/website-cover.jpg')] bg-cover bg-bottom md:bg-[center_bottom_-6rem]">
             <div className="container max-w-[1042px] px-5 lg:px-0">
               <div className="relative">
                 <div className="text-black text-4xl lg:text-[40px] font-extralight  leading-[48px]">
