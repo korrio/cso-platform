@@ -33,7 +33,7 @@ const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl, publishedAt })
           />
         </div>
       </div>
-      <div className="self-stretch h-[60px] text-black text-xl font-medium line-clamp-2">
+      <div className="self-stretch h-[60px] text-black text-lg font-medium line-clamp-2">
         {title}
       </div>
       <div className="self-stretch text-[#818285] text-base font-normal ">

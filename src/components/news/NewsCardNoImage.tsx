@@ -13,7 +13,7 @@ const NewsCardNoImage: React.FC<Props> = ({ title, url, publishedAt }) => {
       href={`/news/${url}`}
       className="flex-col justify-start items-start gap-3 inline-flex w-full"
     >
-      <div className="text-black text-[32px] font-medium leading-8">{title}</div>
+      <div className="text-black text-[28px] font-medium leading-8">{title}</div>
       <div className="self-stretch text-[#818285] text-base font-normal  leading-normal">
         4 Minutes .{" "}
       </div>

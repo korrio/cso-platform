@@ -1,9 +1,9 @@
 import "@/styles/globals.css";
 import type { AppProps } from "next/app";
-import { Roboto } from '@next/font/google';
+import { Poppins } from '@next/font/google';
 import Head from "next/head";
 
-const roboto = Roboto({
+const poppins = Poppins({
   subsets: ['latin'],
   weight: ['100','300','400','500','700', '900'], // You can specify different font weights
   style: ['normal', 'italic'], // Optional: choose normal or italic styles
@@ -33,7 +33,7 @@ export default function MyApp({ Component, pageProps }: AppProps) {
         />
         <link rel="manifest" href="/site.webmanifest" />
     </Head>
-    <div className={roboto.className}>
+    <div className={poppins.className}>
       <Component {...pageProps} />
     </div>
     </>

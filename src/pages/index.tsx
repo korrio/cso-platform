@@ -7,14 +7,14 @@ export default function Home() {
   return (
     <MainLayout>
       <div>
-        <div className="container max-w-7xl px-5 lg:px-0">
+        <div className="">
           <div className="py-16 h-[500px] flex items-center bg-[url('/website-cover.jpg')] bg-cover bg-bottom md:bg-[center_bottom_-6rem]">
             <div className="container max-w-[1042px] px-5 lg:px-0">
-              <div className="relative">
-                <div className="text-black text-4xl lg:text-[40px] font-extralight  leading-[48px]">
+              <div className="relative lg:pt-14">
+                <div className="text-black text-3xl lg:text-[40px] font-extralight  leading-[48px]">
                   CSO PLATFORM
                 </div>
-                <div className="text-black text-5xl lg:text-[64px] font-bold  lg:leading-[76.80px]">
+                <div className="text-black text-4xl lg:text-[64px] font-bold  lg:leading-[76.80px]">
                   A platform of communities and civil society organizations
                 </div>
               </div>
