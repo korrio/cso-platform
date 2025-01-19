@@ -2,11 +2,14 @@
 import TabAboutUs from "@/components/aboutus/TabAboutUs";
 import MainLayout from "@/layouts/MainLayout";
 
+
+interface Country {
+  name: string;
+  organizations: string[];
+}
+
 export default function Networking() {
-  interface Country {
-    name: string;
-    organizations: string[];
-  }
+  
 
   const countries: Country[] = [
     {

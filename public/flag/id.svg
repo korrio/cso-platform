@@ -1,0 +1,32 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="INDONESIA">
+<g id="Group">
+<path id="Vector" d="M73.0451 45.6435C76.1746 27.3928 63.9164 10.0608 45.6658 6.93128C27.4151 3.8018 10.083 16.0599 6.95354 34.3106C3.82406 52.5613 16.0822 69.8934 34.3329 73.0229C52.5836 76.1524 69.9156 63.8942 73.0451 45.6435Z" fill="#A74DB3"/>
+<path id="Vector_2" d="M40 80C17.9416 80 0 62.0584 0 40C0 17.9416 17.9416 0 40 0C62.0584 0 80 17.9416 80 40C80 62.0584 62.0584 80 40 80ZM40 3.39772C19.8292 3.39772 3.39775 19.8112 3.39775 40C3.39775 60.1888 19.8112 76.6022 40 76.6022C60.1888 76.6022 76.6022 60.1888 76.6022 40C76.6022 19.8112 60.1888 3.39772 40 3.39772Z" fill="#A74DB3"/>
+</g>
+<g id="Clip path group">
+<mask id="mask0_166_31441" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="11" y="11" width="58" height="58">
+<g id="clippath">
+<path id="Vector_3" d="M40 68.4224C55.7073 68.4224 68.4405 55.6892 68.4405 39.982C68.4405 24.2747 55.7073 11.5415 40 11.5415C24.2928 11.5415 11.5596 24.2747 11.5596 39.982C11.5596 55.6892 24.2928 68.4224 40 68.4224Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_166_31441)">
+<g id="Group_2">
+<g id="Clip path group_2">
+<mask id="mask1_166_31441" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-8" y="9" width="106" height="62">
+<g id="clippath-1">
+<path id="Vector_4" d="M97.5101 9.72559H-7.29883V70.8672H97.5101V9.72559Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask1_166_31441)">
+<g id="Group_3">
+<path id="Vector_5" d="M97.5101 9.72559H-7.29883V40.3054H97.5101V9.72559Z" fill="#E03159"/>
+<path id="Vector_6" d="M97.5101 40.3052H-7.29883V70.867H97.5101V40.3052Z" fill="white"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

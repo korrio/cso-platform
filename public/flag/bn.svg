@@ -1,0 +1,46 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="BRUNEI">
+<g id="Group">
+<path id="Vector" d="M39.9997 73.5278C58.5168 73.5278 73.5278 58.5168 73.5278 39.9998C73.5278 21.4827 58.5168 6.47168 39.9997 6.47168C21.4826 6.47168 6.47168 21.4827 6.47168 39.9998C6.47168 58.5168 21.4826 73.5278 39.9997 73.5278Z" fill="#7AA0D5"/>
+<path id="Vector_2" d="M40 80C17.9416 80 0 62.0584 0 40C0 17.9416 17.9416 0 40 0C62.0584 0 80 17.9416 80 40C80 62.0584 62.0584 80 40 80ZM40 3.41573C19.8292 3.41573 3.39778 19.8292 3.39778 40.018C3.39778 60.2067 19.8112 76.6202 40 76.6202C60.1888 76.6202 76.6023 60.2067 76.6023 40.018C76.6023 19.8292 60.1888 3.41573 40 3.41573Z" fill="#7AA0D5"/>
+</g>
+<g id="Clip path group">
+<mask id="mask0_166_31503" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="11" y="11" width="58" height="58">
+<g id="clippath-5">
+<path id="Vector_3" d="M39.9999 68.4404C55.7071 68.4404 68.4404 55.7072 68.4404 40C68.4404 24.2928 55.7071 11.5596 39.9999 11.5596C24.2927 11.5596 11.5596 24.2928 11.5596 40C11.5596 55.7072 24.2927 68.4404 39.9999 68.4404Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_166_31503)">
+<g id="Group_2">
+<g id="BRUNEI_2">
+<g id="Clip path group_2">
+<mask id="mask1_166_31503" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-13" y="9" width="106" height="62">
+<g id="clippath-6">
+<path id="Vector_4" d="M92.4047 9.43799H-12.4043V70.5616H92.4047V9.43799Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask1_166_31503)">
+<g id="Group_3">
+<g id="Clip path group_3">
+<mask id="mask2_166_31503" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-13" y="9" width="106" height="62">
+<g id="clippath-7">
+<path id="Vector_5" d="M92.4047 9.43799H-12.4043V70.5616H92.4047V9.43799Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask2_166_31503)">
+<g id="Group_4">
+<path id="Vector_6" d="M92.4047 9.43799H-12.4043V70.5616H92.4047V9.43799Z" fill="#F0E030"/>
+<path id="Vector_7" d="M-12.4043 28.1166L92.4047 53.5908V39.1548L-12.4043 13.6807V28.1166Z" fill="white"/>
+<path id="Vector_8" d="M-12.4043 40.8448L92.4047 66.3189V53.5909L-12.4043 28.1167V40.8448Z" fill="black"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

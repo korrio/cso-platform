@@ -1,0 +1,35 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="TH">
+<g id="Group">
+<path id="Vector" d="M72.9843 45.948C76.2793 27.7265 64.179 10.2839 45.9575 6.98889C27.7359 3.6939 10.2933 15.7943 6.99833 34.0158C3.70334 52.2373 15.8037 69.6799 34.0252 72.9749C52.2468 76.2699 69.6894 64.1695 72.9843 45.948Z" fill="#616DFF"/>
+<path id="Vector_2" d="M40 80C17.9416 80 0 62.0584 0 40C0 17.9416 17.9416 0 40 0C62.0584 0 80 17.9416 80 40C80 62.0584 62.0584 80 40 80ZM40 3.39775C19.8292 3.39775 3.39775 19.8112 3.39775 40C3.39775 60.1888 19.8112 76.6022 40 76.6022C60.1888 76.6022 76.6022 60.1888 76.6022 40C76.6022 19.8112 60.1888 3.39775 40 3.39775Z" fill="#616DFF"/>
+</g>
+<g id="Clip path group">
+<mask id="mask0_166_31392" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="11" y="11" width="58" height="58">
+<g id="clippath-17">
+<path id="Vector_3" d="M40.001 68.4405C55.7082 68.4405 68.4414 55.7073 68.4414 40C68.4414 24.2928 55.7082 11.5596 40.001 11.5596C24.2938 11.5596 11.5605 24.2928 11.5605 40C11.5605 55.7073 24.2938 68.4405 40.001 68.4405Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_166_31392)">
+<g id="Group_2">
+<g id="THAILAND">
+<g id="Clip path group_2">
+<mask id="mask1_166_31392" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-22" y="9" width="106" height="62">
+<g id="clippath-18">
+<path id="Vector_4" d="M83.3988 9.42041H-21.4102V70.58H83.3988V9.42041Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask1_166_31392)">
+<g id="Group_3">
+<path id="Vector_5" d="M83.3988 9.42041H-21.4102V70.58H83.3988V9.42041Z" fill="#CB0028"/>
+<path id="Vector_6" d="M83.3988 19.6138H-21.4102V60.3508H83.3988V19.6138Z" fill="white"/>
+<path id="Vector_7" d="M83.3988 29.8071H-21.4102V50.1936H83.3988V29.8071Z" fill="#1A237B"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>
