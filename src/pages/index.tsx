@@ -2,26 +2,14 @@
 /* eslint-disable @next/next/no-img-element */
 import Map from "@/components/Map";
 import NewsByCategory from "@/components/news/NewsByCategory";
+import Slider from "@/components/Slider";
 import MainLayout from "@/layouts/MainLayout";
 
 export default function Home() {
   return (
     <MainLayout>
       <div>
-        <div className="">
-          <div className="py-16 h-[500px] flex items-center bg-[url('/website-cover.jpg')] bg-cover bg-bottom md:bg-[center_bottom_-6rem]">
-            <div className="container max-w-[1042px] px-5 lg:px-0">
-              <div className="relative lg:pt-14">
-                <div className="text-black text-3xl lg:text-[40px] font-extralight  leading-[48px]">
-                  CSO PLATFORM
-                </div>
-                <div className="text-black text-4xl lg:text-[64px] font-bold  lg:leading-[76.80px]">
-                  A platform of communities and civil society organizations
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <Slider />
         <div className="container max-w-7xl px-5 pt-11">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 xl:gap-4">
             <div>
@@ -76,16 +64,9 @@ export default function Home() {
           <div className="flex-col justify-start items-start gap-8 inline-flex relative">
             <div className="self-stretch flex-col justify-start items-center gap-2 flex">
               <h2 className="text-center text-[#21272a] text-[42px] font-bold  leading-[46.20px]">
-                Bibendum amet at molestie mattis.
+                Where we work
               </h2>
             </div>
-            <p className="self-stretch text-center text-[#21272a] text-lg font-normal  leading-[25.20px]">
-              Rhoncus morbi et augue nec, in id ullamcorper at sit. Condimentum
-              sit nunc in eros scelerisque sed. Commodo in viverra nunc,
-              ullamcorper ut. Non, amet, aliquet scelerisque nullam sagittis,
-              pulvinar. Fermentum scelerisque sit consectetur hac mi. Mollis leo
-              eleifend ultricies purus iaculis.
-            </p>
             <div className="">
               <Map />
             </div>

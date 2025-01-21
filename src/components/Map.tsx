@@ -15,7 +15,7 @@ const Map: React.FC = () => {
       ], // Single path (renders <path>)
       defaultColor: "#dbdbdb",
       hoverColor: "#ffae3d",
-      flag: '/flag/my.svg',
+      flag: "/flag/my.svg",
     },
     {
       id: "indonesia",
@@ -64,7 +64,7 @@ const Map: React.FC = () => {
       ],
       defaultColor: "#dddddd",
       hoverColor: "#a74db3",
-      flag: '/flag/id.svg',
+      flag: "/flag/id.svg",
     },
     {
       id: "vietnam",
@@ -74,7 +74,7 @@ const Map: React.FC = () => {
       ],
       defaultColor: "#dddddd",
       hoverColor: "#bba2e8",
-      flag: '/flag/vn.svg',
+      flag: "/flag/vn.svg",
     },
     {
       id: "phillipine",
@@ -94,7 +94,7 @@ const Map: React.FC = () => {
       ], // Multiple paths
       defaultColor: "#d6d6d6",
       hoverColor: "#3c87a1",
-      flag: '/flag/ph.svg',
+      flag: "/flag/ph.svg",
     },
     {
       id: "brunei",
@@ -104,7 +104,7 @@ const Map: React.FC = () => {
       ],
       defaultColor: "#aaabab",
       hoverColor: "#7aa0d5",
-      flag: '/flag/bn.svg',
+      flag: "/flag/bn.svg",
     },
     {
       id: "cambodia",
@@ -114,7 +114,7 @@ const Map: React.FC = () => {
       ],
       defaultColor: "#eaeaea",
       hoverColor: "#ff8f2d",
-      flag: '/flag/ca.svg',
+      flag: "/flag/ca.svg",
     },
     {
       id: "laos",
@@ -124,7 +124,7 @@ const Map: React.FC = () => {
       ],
       defaultColor: "#979797",
       hoverColor: "#cf6079",
-      flag: '/flag/lo.svg',
+      flag: "/flag/lo.svg",
     },
     {
       id: "myanmar",
@@ -134,7 +134,7 @@ const Map: React.FC = () => {
       ],
       defaultColor: "#dddddd",
       hoverColor: "#ffa8e2",
-      flag: '/flag/mr.svg',
+      flag: "/flag/mr.svg",
     },
     {
       id: "thailand",
@@ -144,7 +144,7 @@ const Map: React.FC = () => {
       ],
       defaultColor: "#babcbc",
       hoverColor: "#616dff",
-      flag: '/flag/th.svg',
+      flag: "/flag/th.svg",
     },
     {
       id: "singapore",
@@ -154,7 +154,7 @@ const Map: React.FC = () => {
       ],
       defaultColor: "#a3a3a3",
       hoverColor: "#ef4650",
-      flag: '/flag/sg.svg',
+      flag: "/flag/sg.svg",
     },
   ];
 
@@ -175,18 +175,24 @@ const Map: React.FC = () => {
         ))}
       </svg>
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 py-11 px-4">
-        {countries.map((country) => (
-          <CountryCard
-            key={country.id}
-            id={country.id}
-            name={country.name}
-            hoverColor={country.hoverColor}
-            flag={country.flag}
-            isHovered={hoveredCountry === country.id}
-            onMouseEnter={setHoveredCountry}
-            onMouseLeave={() => setHoveredCountry(null)}
-          />
-        ))}
+        {countries
+          .filter((country) =>
+            ["Cambodia", "Myanmar", "Thailand", "Laos", "Vietnam"].includes(
+              country.name
+            )
+          )
+          .map((country) => (
+            <CountryCard
+              key={country.id}
+              id={country.id}
+              name={country.name}
+              hoverColor={country.hoverColor}
+              flag={country.flag}
+              isHovered={hoveredCountry === country.id}
+              onMouseEnter={setHoveredCountry}
+              onMouseLeave={() => setHoveredCountry(null)}
+            />
+          ))}
       </div>
     </>
   );

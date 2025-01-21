@@ -16,7 +16,8 @@ export default function Contact() {
       },
       {
         name: "Siripim Piboonwach",
-        position: "Monitoring, Evaluation, Accountability, and Learning Officer",
+        position:
+          "Monitoring, Evaluation, Accountability, and Learning Officer",
         image: "/people/SiripimPiboonwach.jpg", // Placeholder will be used
       },
       {
@@ -30,9 +31,6 @@ export default function Contact() {
     <MainLayout>
       <div className="px-5">
         <div className="container max-w-7xl">
-        <div className="text-black text-xl font-light  leading-snug">
-            CSO Platform Secretariat and Contact
-          </div>
           <h2 className="text-black text-[40px] font-medium leading-[44px] mb-6">
             CSO Secretariat
           </h2>
@@ -63,7 +61,7 @@ export default function Contact() {
       <div className="py-6 px-5">
         <div className="container max-w-7xl">
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
-            Reach Out
+            Contact
           </h2>
           <p className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
             140 Soi Sukhumvit 4, Khlong Toei Sub-district, Khlong Toei District,
