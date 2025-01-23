@@ -62,7 +62,7 @@ export default function GoalObjective() {
               <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
                 Goal
               </h2>
-              <p className="text-black text-4xl font-extralight leading-[44px]">
+              <p className="text-black text-4xl font-light leading-[44px]">
                 Support communities to have equitable access to quality health
                 services and to live and work in healthy and malaria-free
                 environments.
@@ -101,11 +101,11 @@ export default function GoalObjective() {
                         </div>
                         <div
                           className={classNames(
-                            "absolute w-full h-full flex items-center justify-center transition-opacity duration-500 p-8",
+                            "absolute w-full h-full flex items-center justify-center transition-opacity duration-500 p-4",
                             flippedIndex === index ? "opacity-100" : "opacity-0"
                           )}
                         >
-                          <p className="text-white text-xl font-normal leading-snug">
+                          <p className="text-white text-sm font-normal leading-snug">
                             {box.description}
                           </p>
                         </div>
