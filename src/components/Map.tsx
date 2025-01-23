@@ -6,7 +6,7 @@ const Map: React.FC = () => {
   const [hoveredCountry, setHoveredCountry] = useState<string | null>(null);
 
   const countries = [
-    {
+/*     {
       id: "malaysia",
       name: "Malaysia",
       pathData: [
@@ -16,8 +16,8 @@ const Map: React.FC = () => {
       defaultColor: "#dbdbdb",
       hoverColor: "#ffae3d",
       flag: "/flag/my.svg",
-    },
-    {
+    }, */
+/*     {
       id: "indonesia",
       name: "Indonesia",
       pathData: [
@@ -65,7 +65,7 @@ const Map: React.FC = () => {
       defaultColor: "#dddddd",
       hoverColor: "#a74db3",
       flag: "/flag/id.svg",
-    },
+    }, */
     {
       id: "vietnam",
       name: "Vietnam",
@@ -76,7 +76,7 @@ const Map: React.FC = () => {
       hoverColor: "#bba2e8",
       flag: "/flag/vn.svg",
     },
-    {
+/*     {
       id: "phillipine",
       name: "Phillipines",
       pathData: [
@@ -105,7 +105,7 @@ const Map: React.FC = () => {
       defaultColor: "#aaabab",
       hoverColor: "#7aa0d5",
       flag: "/flag/bn.svg",
-    },
+    }, */
     {
       id: "cambodia",
       name: "Cambodia",
@@ -146,7 +146,7 @@ const Map: React.FC = () => {
       hoverColor: "#616dff",
       flag: "/flag/th.svg",
     },
-    {
+/*     {
       id: "singapore",
       name: "Singapore",
       pathData: [
@@ -155,12 +155,12 @@ const Map: React.FC = () => {
       defaultColor: "#a3a3a3",
       hoverColor: "#ef4650",
       flag: "/flag/sg.svg",
-    },
+    }, */
   ];
 
   return (
-    <>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1070 884">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 py-11">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600">
         {countries.map((country) => (
           <Country
             key={country.id}
@@ -174,27 +174,21 @@ const Map: React.FC = () => {
           />
         ))}
       </svg>
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 py-11 px-4">
-        {countries
-          .filter((country) =>
-            ["Cambodia", "Myanmar", "Thailand", "Laos", "Vietnam"].includes(
-              country.name
-            )
-          )
-          .map((country) => (
-            <CountryCard
-              key={country.id}
-              id={country.id}
-              name={country.name}
-              hoverColor={country.hoverColor}
-              flag={country.flag}
-              isHovered={hoveredCountry === country.id}
-              onMouseEnter={setHoveredCountry}
-              onMouseLeave={() => setHoveredCountry(null)}
-            />
-          ))}
+      <div className="flex flex-col gap-4">
+        {countries.map((country) => (
+          <CountryCard
+            key={country.id}
+            id={country.id}
+            name={country.name}
+            hoverColor={country.hoverColor}
+            flag={country.flag}
+            isHovered={hoveredCountry === country.id}
+            onMouseEnter={setHoveredCountry}
+            onMouseLeave={() => setHoveredCountry(null)}
+          />
+        ))}
       </div>
-    </>
+    </div>
   );
 };
 
