@@ -8,10 +8,6 @@ export default function WhoWeAre() {
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Who We Are
           </h2>
-          <p className="text-black text-base font-normal  leading-[17.60px]">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
-            amet at molestie mattis.
-          </p>
         </div>
       </div>
       <div className="px-5 py-6">

@@ -8,9 +8,6 @@ export default function OurPartners() {
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Our Partners
           </h2>
-          <p className="text-black text-base font-normal  leading-[17.60px]">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum amet at molestie mattis.
-          </p>
         </div>
       </div>
     </MainLayout>
