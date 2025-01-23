@@ -18,7 +18,7 @@ export default function Home() {
                 style={{ borderBottomColor: "#ffc50c" }}
               >
                 <img className="w-4 h-4" src="/brand-bullet.svg" />
-                <div className="text-black text-xl font-thin ">
+                <div className="text-black text-xl font-light ">
                   News and Update
                 </div>
               </div>
@@ -32,7 +32,7 @@ export default function Home() {
                 style={{ borderBottomColor: "#0283cb" }}
               >
                 <img className="w-4 h-4" src="/brand-bullet.svg" />
-                <div className="text-black text-xl font-thin ">
+                <div className="text-black text-xl font-light ">
                   New Tools and Resources
                 </div>
               </div>
@@ -48,7 +48,7 @@ export default function Home() {
                 style={{ borderBottomColor: "#60b706" }}
               >
                 <img className="w-4 h-4" src="/brand-bullet.svg" />
-                <div className="text-black text-xl font-thin ">New Report</div>
+                <div className="text-black text-xl font-light ">New Report</div>
               </div>
               <div className="flex flex-col gap-8">
                 <NewsByCategory
