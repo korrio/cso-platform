@@ -28,11 +28,11 @@ const Header = () => {
 
   const menuList = [
     {
-      name: "About us",
+      name: "About Us",
       slug: "/about-us",
     },
     {
-      name: "Our work",
+      name: "Our Work",
       slug: "",
       subMenu: [
         {
