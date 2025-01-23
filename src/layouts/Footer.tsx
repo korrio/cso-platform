@@ -89,6 +89,14 @@ const Footer = () => {
                 </div>
               </div>
             </div>
+            <div className="col-span-3 md:text-right">
+              <div className="text-black text-xs pb-2">
+                Regional CSO Platform Hosted by
+              </div>
+              <Link href={"/"} className="">
+                  <img className="w-auto h-10 md:ml-auto" src="/ALIGHT-Logo.png" alt="Company Logo" />
+              </Link>
+            </div>
           </div>
         </div>
         <div className="container max-w-7xl flex items-center justify-between px-5 pt-8 flex-col md:flex-row">
