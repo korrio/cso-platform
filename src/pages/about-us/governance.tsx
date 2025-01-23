@@ -10,7 +10,7 @@ export default function Governance() {
           <div className="md:col-span-3 lg:col-span-2">
             <div className="px-3 py-2 bg-[#ffc50c] justify-start items-center mb-4 hidden md:block">
               <div className="grow shrink basis-0 text-white text-sm font-normal leading-none">
-                About us
+                About CSO Platform
               </div>
             </div>
             <TabAboutUs />
