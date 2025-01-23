@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 
 const images = [
+  "/website-cover.jpg",
   "/slides/slide1.jpg",
   "/slides/slide2.jpg",
   "/slides/slide3.jpg",
@@ -34,7 +35,7 @@ const Slider = () => {
     <div className="relative w-full h-[500px] mx-auto overflow-hidden">
       <div className="container max-w-[1042px] px-5 lg:px-0 absolute z-10 inset-0 flex flex-col justify-end mb-32">
         <div className="relative">
-          <div className="text-black text-3xl lg:text-[40px] font-extralight  leading-[48px]">
+          <div className="text-black text-3xl lg:text-[40px] font-light  leading-[48px]">
             CSO PLATFORM
           </div>
           <div className="text-black text-4xl lg:text-[64px] font-bold  lg:leading-[76.80px]">
@@ -52,6 +53,7 @@ const Slider = () => {
               src={src}
               alt={`Slide ${index + 1}`}
               layout="fill"
+              className="grayscale-[0.5]"
               objectFit="cover"
             />
           </div>
