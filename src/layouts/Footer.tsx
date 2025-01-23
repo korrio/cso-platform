@@ -16,7 +16,7 @@ const Footer = () => {
                 </Link>
               </div>
               <div className="text-black text-xs font-normal leading-[18px]">
-                <Link href={"tel:+6621280943"}>(+66)2-128-0943</Link>
+                <Link href={"tel:+6621280943"}>(+66) 2-128-0943</Link>
               </div>
               <div className="text-black text-xs font-normal leading-[18px]">
                 <Link href={"mailto:info@malariafreemekong.org"}>
