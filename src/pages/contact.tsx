@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import MainLayout from "@/layouts/MainLayout";
+import Link from "next/link";
 
 export default function Contact() {
   const staffData = {
@@ -67,12 +68,16 @@ export default function Contact() {
             140 Soi Sukhumvit 4, Khlong Toei Sub-district, Khlong Toei District,
             Bangkok, 10110 (Thailand)
           </p>
-          <p className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
+          <div>
+          <Link href={"tel:+6621280943"} className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
             Tel: (+66) 2-128-0943
-          </p>
-          <p className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
+          </Link>
+          </div>
+          <div>
+          <Link href={"mailto:info@malariafreemekong.org"} className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
             E-mail: info@malariafreemekong.org
-          </p>
+          </Link>
+          </div>
         </div>
       </div>
     </MainLayout>
