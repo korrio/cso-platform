@@ -56,7 +56,7 @@ const Footer = () => {
                     href={"/resources/tools"}
                     className="text-black text-[10px] font-light underline leading-[10px]"
                   >
-                    Tool
+                    Tools
                   </Link>{" "}
                   <Link
                     href={"/resources/reports"}

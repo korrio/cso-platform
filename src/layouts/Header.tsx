@@ -66,7 +66,7 @@ const Header = () => {
       slug: "",
       subMenu: [
         {
-          name: "Tool",
+          name: "Tools",
           slug: "/resources/tools",
         },
         {

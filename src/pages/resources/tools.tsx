@@ -55,7 +55,7 @@ export default function Tools() {
       fileType: "file",
       url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
     },
-    {
+/*     {
       filename: "File name no.002 Template",
       fileType: "file",
       url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
@@ -89,7 +89,7 @@ export default function Tools() {
       filename: "File name no.004 Template",
       fileType: "file",
       url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
+    }, */
   ];
   return (
     <MainLayout>
@@ -98,10 +98,6 @@ export default function Tools() {
           <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
             Tools Download
           </h2>
-          <p className="text-black text-base font-normal  leading-[17.60px]">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bibendum
-            amet at molestie mattis.
-          </p>
         </div>
       </div>
       <div className="px-5 py-6">
