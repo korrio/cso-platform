@@ -62,7 +62,7 @@ export default function GoalObjective() {
               <h2 className="text-black text-[40px] font-medium  leading-[44px] mb-2">
                 Goal
               </h2>
-              <p className="text-black text-4xl font-light leading-[44px]">
+              <p className="text-black text-xl font-light leading-[44px]">
                 Support communities to have equitable access to quality health
                 services and to live and work in healthy and malaria-free
                 environments.
