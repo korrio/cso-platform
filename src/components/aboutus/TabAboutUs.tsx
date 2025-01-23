@@ -59,7 +59,7 @@ const TabAboutUs = () => {
             className={`py-2 w-full border-b text-base leading-[17.60px] ${
               asPath === item.slug
                 ? "text-[#e9194b] font-bold border-[#e9194b]"
-                : "text-black font-extralight border-[#ffc50c]"
+                : "text-black font-light border-[#ffc50c]"
             }`} // Add 'font-bold' if the path matches
           >
             {item.name}
