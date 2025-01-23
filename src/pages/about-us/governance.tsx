@@ -38,7 +38,7 @@ export default function Governance() {
                       <h4 className="text-center text-[#21272a] text-lg font-normal leading-[25.20px]">
                         {staff.name}
                       </h4>
-                      <p className="text-center text-[#697077] text-lg font-normal leading-[25.20px]">
+                      <p className="text-center text-[#697077] text-lg font-normal leading-[25.20px] uppercase">
                         {staff.position}
                       </p>
                     </div>
