@@ -33,16 +33,6 @@ const Slider = () => {
 
   return (
     <div className="relative w-full h-[500px] mx-auto overflow-hidden">
-      <div className="container max-w-[1042px] px-5 lg:px-0 absolute z-10 inset-0 flex flex-col justify-end mb-32">
-        <div className="relative">
-          <div className="text-black text-3xl lg:text-[40px] font-light  leading-[48px]">
-            CSO PLATFORM
-          </div>
-          <div className="text-black text-4xl lg:text-[64px] font-bold  lg:leading-[76.80px]">
-            A platform of communities and civil society organizations
-          </div>
-        </div>
-      </div>
       <div
         className="flex transition-transform duration-500 ease-in-out"
         style={{ transform: `translateX(-${currentIndex * 100}%)` }}
