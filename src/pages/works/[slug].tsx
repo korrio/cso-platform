@@ -58,7 +58,7 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
             <TabWorks />
           </div>
           <div className="md:col-span-9 lg:col-span-10">
-            <div className="text-black text-[40px] font-medium capitalize leading-[44px] mb-3">
+            <div className="text-black text-[40px] font-medium leading-[44px] mb-3">
               {pageData.attributes.title}
             </div>
             {pageData.attributes.slug ===
