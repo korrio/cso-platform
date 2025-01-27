@@ -24,7 +24,7 @@ const Footer = () => {
                 </Link>
               </div>
             </div>
-            <div className="col-span-6">
+            <div className="col-span-5">
               <div className="text-black text-xs font-black leading-[14.40px] pb-2">
                 Sitemap
               </div>
@@ -89,13 +89,31 @@ const Footer = () => {
                 </div>
               </div>
             </div>
-            <div className="col-span-3 md:text-right">
-              <div className="text-black text-xs pb-2">
-                Regional CSO Platform Hosted by
+            <div className="col-span-4 md:text-right flex gap-3 md:justify-end">
+              <div>
+                <div className="text-black text-xs pb-2">
+                  Archive of Previous Website
+                </div>
+                <Link href={"https://www.malariafreemekong.org/"} className="">
+                  <img
+                    className="w-auto h-10 md:ml-auto"
+                    src="/malariafreemekong-logo.png"
+                    alt="Company Logo"
+                  />
+                </Link>
               </div>
-              <Link href={"/"} className="">
-                  <img className="w-auto h-10 md:ml-auto" src="/ALIGHT-Logo.png" alt="Company Logo" />
-              </Link>
+              <div>
+                <div className="text-black text-xs pb-2">
+                  Regional CSO Platform Hosted by
+                </div>
+                <Link href={"/"} className="">
+                  <img
+                    className="w-auto h-10 md:ml-auto"
+                    src="/ALIGHT-Logo.png"
+                    alt="Company Logo"
+                  />
+                </Link>
+              </div>
             </div>
           </div>
         </div>
