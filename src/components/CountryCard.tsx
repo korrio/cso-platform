@@ -32,13 +32,6 @@ const CountryCard: React.FC<CountryProps> = ({
         <div className="self-stretch text-[#606060] text-base font-semibold">
           {name}
         </div>
-        <div className="self-stretch text-[#606060] text-sm font-bold">
-          Lorem ipsum
-        </div>
-        <div className="self-stretch text-[#606060] text-xs font-normal">
-          Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
-          nonummy nibh euismod tincidunt ut
-        </div>
       </div>
     </div>
   );

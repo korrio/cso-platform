@@ -37,15 +37,7 @@ export default function Reports() {
     "12th RSC meeting for RAI2E – 14-15 November 2018 (Vientiane, Laos)",
     "11th RSC meeting for RAI – 19-20 March 2018 (Bangkok, Thailand)",
     "10th RSC meeting for RAI – 14 September 2017 (Hanoi, Viet Nam)",
-    "9th RSC meeting for RAI – 3 March 2017 (Nay Pyi Taw, Myanmar)",
-    "8th RSC meeting for RAI – 11 October 2016 (Siem Reap, Cambodia)",
-    "7th RSC meeting for RAI – 11 May 2016 (Bangkok, Thailand)",
-    "6th RSC meeting for RAI – 19 Nov 2015 (Hanoi, Viet Nam)",
-    "5th RSC meeting for RAI – 9 April 2015 (Vientiane, Lao PDR)",
-    "4th RSC meeting for RAI – 30 Sept 2014 (Nay Pyi Taw, Myanmar)",
-    "3rd RSC meeting for RAI – 28th Mar 2014 (Phnom Penh, Cambodia)",
-    "2nd RSC meeting for RAI – 6th Dec 2013 (Bangkok, Thailand)",
-    "1st RSC meeting for RAI – 14th Aug 2013 (Bangkok, Thailand)",
+    "9th RSC meeting for RAI – 3 March 2017 (Nay Pyi Taw, Myanmar)"
   ];
 
   useEffect(() => {

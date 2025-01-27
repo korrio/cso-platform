@@ -32,10 +32,6 @@ export default function Tools() {
       slug: "malaria",
     },
     {
-      name: "TB",
-      slug: "tb",
-    },
-    {
       name: "Community Engagement",
       slug: "community-engagement",
     },

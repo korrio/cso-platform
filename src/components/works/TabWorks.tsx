@@ -27,7 +27,7 @@ const menuList: MenuItem[] = [
     slug: "/works/migration-and-health",
   },
   {
-    name: "Climate Change and One health",
+    name: "One Health and Climate Change",
     slug: "/works/one-health-and-climate-change",
   },
   {

@@ -6,7 +6,7 @@ const Map: React.FC = () => {
   const [hoveredCountry, setHoveredCountry] = useState<string | null>(null);
 
   const countries = [
-/*     {
+    /*     {
       id: "malaysia",
       name: "Malaysia",
       pathData: [
@@ -17,7 +17,7 @@ const Map: React.FC = () => {
       hoverColor: "#ffae3d",
       flag: "/flag/my.svg",
     }, */
-/*     {
+    /*     {
       id: "indonesia",
       name: "Indonesia",
       pathData: [
@@ -76,7 +76,7 @@ const Map: React.FC = () => {
       hoverColor: "#bba2e8",
       flag: "/flag/vn.svg",
     },
-/*     {
+    /*     {
       id: "phillipine",
       name: "Phillipines",
       pathData: [
@@ -146,7 +146,7 @@ const Map: React.FC = () => {
       hoverColor: "#616dff",
       flag: "/flag/th.svg",
     },
-/*     {
+    /*     {
       id: "singapore",
       name: "Singapore",
       pathData: [
@@ -174,19 +174,21 @@ const Map: React.FC = () => {
           />
         ))}
       </svg>
-      <div className="flex flex-col gap-4">
-        {countries.map((country) => (
-          <CountryCard
-            key={country.id}
-            id={country.id}
-            name={country.name}
-            hoverColor={country.hoverColor}
-            flag={country.flag}
-            isHovered={hoveredCountry === country.id}
-            onMouseEnter={setHoveredCountry}
-            onMouseLeave={() => setHoveredCountry(null)}
-          />
-        ))}
+      <div>
+        <div className="flex flex-col gap-4">
+          {countries.map((country) => (
+            <CountryCard
+              key={country.id}
+              id={country.id}
+              name={country.name}
+              hoverColor={country.hoverColor}
+              flag={country.flag}
+              isHovered={hoveredCountry === country.id}
+              onMouseEnter={setHoveredCountry}
+              onMouseLeave={() => setHoveredCountry(null)}
+            />
+          ))}
+        </div>
       </div>
     </div>
   );

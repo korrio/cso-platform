@@ -61,16 +61,12 @@ export default function Home() {
           </div>
         </div>
         <div className="container max-w-7xl px-5 py-16">
-          <div className="flex-col justify-start items-start gap-8 inline-flex relative">
-            <div className="self-stretch flex-col justify-start items-center gap-2 flex">
-              <h2 className="text-center text-[#21272a] text-[42px] font-bold  leading-[46.20px] capitalize">
-                Where We Work
-              </h2>
-            </div>
-            <div className="">
-              <Map />
-            </div>
+          <div className="self-stretch flex-col justify-start items-center gap-2 flex">
+            <h2 className="text-center text-[#21272a] text-[42px] font-bold  leading-[46.20px] capitalize">
+              Where We Work
+            </h2>
           </div>
+          <Map />
         </div>
         <div className="container max-w-7xl px-5 py-16">
           <div className="text-[#014870] text-[40px] font-bold  leading-[48px] mb-5">
