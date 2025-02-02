@@ -1,92 +1,77 @@
 /* eslint-disable jsx-a11y/alt-text */
 /* eslint-disable @next/next/no-img-element */
 import MainLayout from "@/layouts/MainLayout";
+import { useEffect, useState } from "react";
+
+
+export interface FileAttributes {
+  id: number;
+  attributes: {
+    name: string;
+    alternativeText: string | null;
+    caption: string | null;
+    width: number | null;
+    height: number | null;
+    formats: unknown | null;
+    hash: string;
+    ext: string;
+    mime: string;
+    size: number;
+    url: string;
+    previewUrl: string | null;
+    provider: string;
+    provider_metadata: unknown | null;
+    createdAt: string;
+    updatedAt: string;
+  };
+}
+
+export interface ToolAttributes {
+  id: number;
+  attributes: {
+    title: string;
+    slug: string;
+    createdAt: string;
+    updatedAt: string;
+    publishedAt: string;
+    file: {
+      data: FileAttributes;
+    };
+  };
+}
+
+export interface CategoryAttributes {
+  id: number;
+  attributes: {
+    title: string;
+    slug: string;
+    createdAt: string;
+    updatedAt: string;
+    publishedAt: string;
+    tools: {
+      data: ToolAttributes[];
+    };
+  };
+}
+
 
 export default function Tools() {
-  interface FileItem {
-    filename: string;
-    fileType: string;
-    url: string;
-  }
+  const [categories, setCategories] = useState<CategoryAttributes[]>([]);
 
-  interface Category {
-    name: string;
-    slug: string;
-  }
+  useEffect(() => {
+    const getDetails = async () => {
+      const res = await fetch(
+        `${process.env.NEXT_PUBLIC_API_URL}/api/tool-categories?populate[0]=tools&populate[1]=tools.file`,
+        {
+          method: "GET",
+        }
+      );
+      const data = await res.json();
+      setCategories(data.data);
+    };
+    getDetails();
+  }, []);
 
-  const cateogries: Category[] = [
-    {
-      name: "PSEAH",
-      slug: "pseah",
-    },
-    {
-      name: "GEDSI",
-      slug: "gedsi",
-    },
-    {
-      name: "CLM",
-      slug: "clm",
-    },
-    {
-      name: "Malaria",
-      slug: "malaria",
-    },
-    {
-      name: "Community Engagement",
-      slug: "community-engagement",
-    },
-    {
-      name: "One Health",
-      slug: "one-health",
-    },
-    {
-      name: "Others",
-      slug: "others",
-    },
-  ];
-
-  const fileList: FileItem[] = [
-    {
-      filename: "File name no.001 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-/*     {
-      filename: "File name no.002 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.003 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.004 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.001 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.002 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.003 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    },
-    {
-      filename: "File name no.004 Template",
-      fileType: "file",
-      url: "https://www.bigpigit.biz/csfs-police/new-arrival-sept-2024.pdf",
-    }, */
-  ];
   return (
     <MainLayout>
       <div className="py-6 px-5">
@@ -98,35 +83,48 @@ export default function Tools() {
       </div>
       <div className="px-5 py-6">
         <div className="container max-w-7xl">
-          {cateogries.map((category, index) => (
-            <div className="mb-8" key={index}>
-              <h2 className="text-black text-xl mb:text-3xl font-light mb-4 px-5">
-                {category.name}
-              </h2>
-              <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-6 px-5">
-                {fileList.map((file, index) => (
-                  <div
-                    className="h-10 px-2 py-3 bg-[#ffc50c]/25 rounded"
-                    key={index}
-                  >
-                    <a
-                      className="text-black text-base font-normal  leading-none tracking-wide flex"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      href={file.url}
-                    >
-                      {file.fileType === "file" ? (
-                        <img className="h-4 w-4 mr-3" src="/folder-fill.svg" />
-                      ) : (
-                        <img className="h-4 w-4 mr-3" src="/folder-fill.svg" />
-                      )}
-                      {file.filename}
-                    </a>{" "}
+          {categories.length > 0 ? (
+            categories.map((category) => (
+              <div key={category.id} className="mb-8">
+                <h2 className="text-black text-xl mb:text-3xl font-light mb-4 px-5">
+                  {category.attributes.title}
+                </h2>
+                {category.attributes.tools?.data.length > 0 ? (
+                  <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-6 px-5">
+                    {category.attributes.tools.data.map((tool) => (
+                      <div
+                        key={tool.id}
+                        className="h-10 px-2 py-3 bg-[#ffc50c]/25 rounded"
+                      >
+                        <a
+                          href={
+                            tool.attributes.file?.data?.attributes?.url
+                              ? `${process.env.NEXT_PUBLIC_API_URL}${tool.attributes.file.data.attributes.url}`
+                              : "#"
+                          }
+                          className="text-black text-base font-normal  leading-none tracking-wide flex"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <img
+                            className="h-4 w-4 mr-3"
+                            src="/folder-fill.svg"
+                          />
+                          <div className="line-clamp-1">
+                            {tool.attributes.title}
+                          </div>
+                        </a>
+                      </div>
+                    ))}
                   </div>
-                ))}
+                ) : (
+                  <p className="text-gray-400 mt-4 px-5">No tools available</p>
+                )}
               </div>
-            </div>
-          ))}
+            ))
+          ) : (
+            <p className="text-gray-500 px-5">No categories found</p>
+          )}
         </div>
       </div>
     </MainLayout>
