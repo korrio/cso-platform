@@ -138,16 +138,18 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
             <div className="w-6 h-6 relative" />
           </div>
         </div>
-        <div className="w-full max-h-[600px] sm:max-h-[400px] lg:max-h-[600px] overflow-hidden pt-10">
-          <Image
-            src={`${process.env.NEXT_PUBLIC_API_URL}${pageData.attributes.image.data.attributes.url}`}
-            alt="Full Width Image"
-            layout="responsive"
-            width={1920}
-            height={1080}
-            className="object-cover h-full w-full"
-          />
-        </div>
+        {pageData?.attributes?.image?.data && (
+          <div className="w-full max-h-[600px] sm:max-h-[400px] lg:max-h-[600px] overflow-hidden pt-10">
+            <Image
+              src={`${process.env.NEXT_PUBLIC_API_URL}${pageData.attributes.image.data.attributes.url}`}
+              alt="Full Width Image"
+              layout="responsive"
+              width={1920}
+              height={1080}
+              className="object-cover h-full w-full"
+            />
+          </div>
+        )}
         <div
           className="py-10 text-black ck-content text-xl font-light leading-[34px]"
           dangerouslySetInnerHTML={{
@@ -187,7 +189,7 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
                     <NewsCardDefault
                       title={title}
                       url={slug}
-                      imageUrl={image.data.attributes.url}
+                      imageUrl={image?.data?.attributes?.url || ''}
                       publishedAt={publishedAt}
                     />
                   </SwiperSlide>
