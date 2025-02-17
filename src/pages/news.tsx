@@ -73,6 +73,7 @@ export default function News() {
                   imageUrl={
                     post.attributes.image.data !== null ? post.attributes.image.data.attributes.url : '' 
                   }
+                  type="news"
                   publishedAt={post.attributes.publishedAt}
                 />
               ))}

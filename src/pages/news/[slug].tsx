@@ -189,8 +189,9 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
                     <NewsCardDefault
                       title={title}
                       url={slug}
-                      imageUrl={image?.data?.attributes?.url || ''}
+                      imageUrl={image?.data?.attributes?.url || ""}
                       publishedAt={publishedAt}
+                      type="news"
                     />
                   </SwiperSlide>
                 );
@@ -203,25 +204,35 @@ const NewsDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
   );
 };
 
+
 export const getServerSideProps: GetServerSideProps = async (context) => {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[slug]=${context.params?.slug}&populate[image][fields][0]=url&populate[category][fields]=name,slug`
-  );
-  const json = await res.json();
+  try {
+    const slug = context.params?.slug;
+    if (!slug) {
+      return { notFound: true }; // Redirect to 404
+    }
+    const response = await fetch(
+      `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[slug]=${slug}&populate[image][fields][0]=url&populate[category][fields]=name,slug`
+    );
 
-  /*   if (!json.data.length) {
-      return handleRedirection(
-        context.params.slug,
-        context.preview,
-        "restaurants"
-      );
-    } */
+    if (!response.ok) {
+      throw new Error("Failed to fetch article details.");
+    }
 
-  return {
-    props: {
-      pageData: json.data[0],
-    },
-  };
+    const data = await response.json();
+    if (!data?.data?.length) {
+      return { notFound: true }; // Redirect to 404 if no article found
+    }
+
+    return {
+      props: {
+        pageData: data.data[0],
+      },
+    };
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  } catch (error) {
+    return { notFound: true }; // Redirect to 404 on fetch error
+  }
 };
 
 export default NewsDetail;

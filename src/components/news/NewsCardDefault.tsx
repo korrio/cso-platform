@@ -9,12 +9,13 @@ interface Props {
   url: string;
   imageUrl: string;
   publishedAt: string
+  type: string;
 }
 
-const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl, publishedAt }) => {
+const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl, publishedAt, type }) => {
   return (
     <Link
-      href={`/news/${url}`}
+      href={`/${type}/${url}`}
       className="flex-col justify-start items-start gap-3 inline-flex w-full"
     >
       <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">

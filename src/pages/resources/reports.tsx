@@ -43,7 +43,7 @@ export default function Reports() {
   useEffect(() => {
     const getDetails = async () => {
       const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[category][slug][$eq]=new-report&filters[category][slug][$eq]=new-tools-and-resources&filters[category][slug][$eq]=news-and-update&fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=12&sort[0]=publishedAt:desc`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/articles?filters[category][slug][$eq]=new-report&fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=12&sort[0]=publishedAt:desc`,
         {
           method: "GET",
         }
@@ -87,6 +87,7 @@ export default function Reports() {
                           ? post.attributes.image.data.attributes.url
                           : ""
                       }
+                      type="report"
                       publishedAt={post.attributes.publishedAt}
                     />
                   ))}

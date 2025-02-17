@@ -94,6 +94,7 @@ const NewsByCategory: React.FC<Props> = ({ category, limit, type = "default" }) 
                 url={slug}
                 imageUrl={image.data.attributes.url}
                 publishedAt={post.attributes.publishedAt}
+                type="news"
               />
             );
           }
