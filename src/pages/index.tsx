@@ -1,5 +1,6 @@
 /* eslint-disable jsx-a11y/alt-text */
 /* eslint-disable @next/next/no-img-element */
+import ElfsightWidget from "@/components/ElfsightWidget";
 import Map from "@/components/Map";
 import NewsByCategory from "@/components/news/NewsByCategory";
 import Slider from "@/components/Slider";
@@ -72,14 +73,7 @@ export default function Home() {
           <div className="text-[#21272a] text-[40px] font-bold  text-center leading-[48px] mb-5">
             Social Network
           </div>
-          <script
-            src="https://static.elfsight.com/platform/platform.js"
-            async
-          ></script>
-          <div
-            className="elfsight-app-f7937236-b983-438c-93ec-d1d543b2a9e3"
-            data-elfsight-app-lazy
-          ></div>
+          <ElfsightWidget />
         </div>
       </div>
     </MainLayout>
