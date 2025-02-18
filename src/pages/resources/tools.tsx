@@ -1,8 +1,11 @@
+/* eslint-disable react/jsx-no-undef */
 /* eslint-disable jsx-a11y/alt-text */
 /* eslint-disable @next/next/no-img-element */
 import MainLayout from "@/layouts/MainLayout";
+import { formatDate } from "@/utils/formattedDate";
+import Link from "next/link";
+import Image from "next/image";
 import { useEffect, useState } from "react";
-
 
 export interface FileAttributes {
   id: number;
@@ -54,10 +57,16 @@ export interface CategoryAttributes {
   };
 }
 
-
 export default function Tools() {
   const [categories, setCategories] = useState<CategoryAttributes[]>([]);
-  const customOrder = ["Malaria and other infectious diseases", "Migration and Health", "One Health and Climate Change", "Gender Equity, Disability, and Social Inclusion (GEDSI)", "Community Led Monitoring (CLM)", "Prevention of Sexual Exploitation, Abuse, and Harassment (PSEAH)"];
+  const customOrder = [
+    "Malaria and other infectious diseases",
+    "Migration and Health",
+    "One Health and Climate Change",
+    "Gender Equity, Disability, and Social Inclusion (GEDSI)",
+    "Community Led Monitoring (CLM)",
+    "Prevention of Sexual Exploitation, Abuse, and Harassment (PSEAH)",
+  ];
 
   useEffect(() => {
     const getDetails = async () => {
@@ -92,32 +101,57 @@ export default function Tools() {
                 </h2>
                 {category.attributes.tools?.data.length > 0 ? (
                   <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-6 px-5">
-                  {category.attributes.tools.data
-                    .sort((a, b) =>
-                      (customOrder.indexOf(a.attributes.title) !== -1 ? customOrder.indexOf(a.attributes.title) : Infinity) -
-                      (customOrder.indexOf(b.attributes.title) !== -1 ? customOrder.indexOf(b.attributes.title) : Infinity)
-                    )
-                    .map((tool) => (
-                      <div
-                        key={tool.id}
-                        className="h-10 px-2 py-3 bg-[#ffc50c]/25 rounded"
-                      >
-                        <a
+                    {category.attributes.tools.data
+                      .sort(
+                        (a, b) =>
+                          (customOrder.indexOf(a.attributes.title) !== -1
+                            ? customOrder.indexOf(a.attributes.title)
+                            : Infinity) -
+                          (customOrder.indexOf(b.attributes.title) !== -1
+                            ? customOrder.indexOf(b.attributes.title)
+                            : Infinity)
+                      )
+                      .map((tool) => (
+                        <Link
                           href={
                             tool.attributes.file?.data?.attributes?.url
                               ? `${process.env.NEXT_PUBLIC_API_URL}${tool.attributes.file.data.attributes.url}`
                               : "#"
                           }
-                          className="text-black text-base font-normal leading-none tracking-wide flex"
+                          className="flex-col justify-start items-start gap-3 inline-flex w-full"
                           target="_blank"
                           rel="noopener noreferrer"
+                          key={tool.id}
                         >
-                          <img className="h-4 w-4 mr-3" src="/folder-fill.svg" />
-                          <div className="line-clamp-1">{tool.attributes.title}</div>
-                        </a>
-                      </div>
-                    ))}
-                </div>
+                          <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
+                            <div className="w-full overflow-hidden">
+                              <Image
+                                src="/600x400.jpg"
+                                layout="responsive"
+                                width={600}
+                                height={800}
+                                className="object-cover aspect-[3/4] w-full h-auto"
+                                alt="Picture of the author"
+                              />
+                            </div>
+                          </div>
+                          <div className="self-stretch h-[60px] text-[#21272a] text-lg font-medium line-clamp-2">
+                            {tool.attributes.title}
+                          </div>
+                          <div className="self-stretch text-[#818285] text-base font-normal ">
+                            4 Minutes .{" "}
+                          </div>
+                          <div className="self-stretch justify-between items-end inline-flex">
+                            <div className="text-[#818285] text-sm font-normal  leading-[21px]">
+                              {formatDate(tool.attributes.publishedAt)}
+                            </div>
+                            <button className="text-[#0277b9] text-base font-normal  underline">
+                              READ MORE
+                            </button>
+                          </div>
+                        </Link>
+                      ))}
+                  </div>
                 ) : (
                   <p className="text-gray-400 mt-4 px-5">No tools available</p>
                 )}
