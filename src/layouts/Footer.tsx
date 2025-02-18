@@ -104,7 +104,7 @@ const Footer = () => {
               </div>
               <div>
                 <div className="text-black text-xs pb-2">
-                  Regional CSO Platform Hosted by
+                  CSO Platform Hosted by
                 </div>
                 <Link href={"/"} className="">
                   <img
