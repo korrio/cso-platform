@@ -97,7 +97,7 @@ export default function Reports() {
             <div className="md:col-span-1">
               <div className="bg-[#dddddd] p-4 rounded-lg">
                 <h2 className="text-black text-lg font-medium mb-4">
-                  Recently Reported
+                  Recent Reports
                 </h2>
                 <ul className="list-outside list-disc ml-4">
                 {meetings.map((report, index) => (
