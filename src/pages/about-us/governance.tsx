@@ -200,9 +200,9 @@ const staffData = {
       image: "/people/PysalEart.jpg", // Placeholder will be used
     },
     {
-      name: "Mr. Viengakhone Souriyo",
+      name: "Ms. Phoutthakone Norphansy",
       country: "Focal Point, Lao PDR - CHIAS",
-      image: "/people/ViengakhoneSouriyo.jpg", // Placeholder will be used
+      image: "/people/PhoutthakoneNorphansy.jpg", // Placeholder will be used
     },
     {
       name: "Mr. Santi Douangpraseuth",
@@ -237,7 +237,7 @@ const staffData = {
     {
       name: "Ms. Amaralak Khamhong",
       country: "Thailand - WVFT",
-      image: null, // Placeholder will be used
+      image: "/people/AmaralakKhamhong.jpg", // Placeholder will be used
     },
     {
       name: "Mr. Aung Myint Thu",
