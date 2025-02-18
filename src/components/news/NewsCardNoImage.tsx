@@ -13,8 +13,8 @@ const NewsCardNoImage: React.FC<Props> = ({ title, url, publishedAt }) => {
       href={`/news/${url}`}
       className="flex-col justify-start items-start gap-3 inline-flex w-full"
     >
-      <div className="text-[#21272a] text-[28px] font-medium leading-8">{title}</div>
-      <div className="self-stretch text-[#818285] text-base font-normal  leading-normal">
+      <div className="self-stretch h-[60px] text-[#21272a] text-lg font-medium line-clamp-2">{title}</div>
+      <div className="self-stretch text-[#818285] text-base font-normal ">
         4 Minutes .{" "}
       </div>
       <div className="self-stretch justify-between items-end inline-flex">
@@ -22,7 +22,7 @@ const NewsCardNoImage: React.FC<Props> = ({ title, url, publishedAt }) => {
           {formatDate(publishedAt)}{" "}
         </div>
         <div
-          className="text-[#0277b9] text-base font-normal  underline leading-normal"
+          className="text-[#0277b9] text-base font-normal  underline"
         >
           READ MORE
         </div>
