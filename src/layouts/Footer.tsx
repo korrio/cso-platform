@@ -152,59 +152,6 @@ const Footer = () => {
                 </g>
               </svg>
             </Link>
-            <Link target="_blank" href={"https://x.com/malariafreegms"}>
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 16 16"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <g
-                  id="11244080_x_twitter_elon-musk_twitter-new-logo_icon-1"
-                  clipPath="url(#clip0_2076_9321)"
-                >
-                  <g id="Clip-path-group">
-                    <mask
-                      id="mask0_2076_9321"
-                      style={{ maskType: "luminance" }}
-                      maskUnits="userSpaceOnUse"
-                      x="0"
-                      y="0"
-                      width="16"
-                      height="16"
-                    >
-                      <g id="clip0_1_2">
-                        <path
-                          id="Vector_5"
-                          d="M16 0H0.352051V16H16V0Z"
-                          fill="white"
-                        />
-                      </g>
-                    </mask>
-                    <g mask="url(#mask0_2076_9321)">
-                      <g id="Group">
-                        <path
-                          id="Vector_6"
-                          d="M9.66469 6.77143L15.49 0H14.1096L9.05147 5.87954L5.01158 0H0.352051L6.46116 8.8909L0.352051 15.9918H1.73254L7.07402 9.78279L11.3404 15.9918H16L9.66435 6.77143H9.66469ZM7.77393 8.96923L7.15495 8.0839L2.22994 1.03921H4.35029L8.32482 6.7245L8.9438 7.60983L14.1102 14.9998H11.9899L7.77393 8.96957V8.96923Z"
-                          fill="black"
-                        />
-                      </g>
-                    </g>
-                  </g>
-                </g>
-                <defs>
-                  <clipPath id="clip0_2076_9321">
-                    <rect
-                      width="15.6479"
-                      height="16"
-                      fill="white"
-                      transform="translate(0.352051)"
-                    />
-                  </clipPath>
-                </defs>
-              </svg>
-            </Link>
             <Link
               target="_blank"
               href={"https://www.linkedin.com/company/71016027/"}
