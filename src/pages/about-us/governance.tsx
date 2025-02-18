@@ -186,7 +186,7 @@ const staffData = {
   steeringCommitteeMembers: [
     {
       name: "Mr. Bunmeng Chhun",
-      country: "Cambodia - CHAI, Focal Point",
+      country: "Focal Point, Cambodia - CHAI",
       image: "/people/BunmengChhun.jpg", // Placeholder will be used
     },
     {
@@ -201,7 +201,7 @@ const staffData = {
     },
     {
       name: "Mr. Viengakhone Souriyo",
-      country: "Lao PDR - CHIAS, Focal Point",
+      country: "Focal Point, Lao PDR - CHIAS",
       image: "/people/ViengakhoneSouriyo.jpg", // Placeholder will be used
     },
     {
@@ -216,7 +216,7 @@ const staffData = {
     },
     {
       name: "Ms. Moh Moh Lwin",
-      country: "Myanmar - SCH, Focal Point",
+      country: "Focal Point, Myanmar - SCH",
       image: "/people/MohMohLwin.jpg", // Placeholder will be used
     },
     {
@@ -231,7 +231,7 @@ const staffData = {
     },
     {
       name: "Mr. Wasurat Homsud",
-      country: "Thailand - RTF, Focal Point",
+      country: "Focal Point, Thailand - RTF",
       image: "/people/WasuratHomsud.jpg", // Placeholder will be used
     },
     {
@@ -246,7 +246,7 @@ const staffData = {
     },
     {
       name: "Ms. Nham Thi Tuyet Thanh",
-      country: "Vietnam - SCDI, Focal Point",
+      country: "Focal Point, Vietnam - SCDI",
       image: null, // Placeholder will be used
     },
     {
