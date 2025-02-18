@@ -135,11 +135,15 @@ const Header = () => {
       >
         <div className="fixed inset-0 flex w-screen items-center justify-center">
           <DialogPanel className="w-full space-y-4 border bg-white pb-12 h-full min-h-full bg-[url('/menu-resources-bg.png')] bg-no-repeat bg-top">
-            <div className="px-5 py-6">
+            <div className="px-5 py-5">
               <div className="container max-w-7xl flex items-center justify-between gap-2">
-                <div className="w-52 h-[58px] relative">
+                <div className="h-[64px] relative">
                   <Link href={"/"}>
-                    <img src="/csologo.svg" alt="Company Logo" />
+                    <img
+                      src="/csologo.svg"
+                      className="h-16"
+                      alt="Company Logo"
+                    />
                   </Link>
                 </div>
                 <button
@@ -214,12 +218,12 @@ const Header = () => {
                     </div>
                     {subMenu.map((menu, index) => (
                       <div key={index}>
-                      <Link
-                        className="inline-block text-black text-base mb-3 lg:text-3xl font-light lg:mb-5 border-b-2 border-transparent hover:text-[#E9194B] hover:border-b-2 hover:border-[#e9194b]"
-                        href={menu.slug} 
-                      >
-                        {menu.name}
-                      </Link>
+                        <Link
+                          className="inline-block text-black text-base mb-3 lg:text-3xl font-light lg:mb-5 border-b-2 border-transparent hover:text-[#E9194B] hover:border-b-2 hover:border-[#e9194b]"
+                          href={menu.slug}
+                        >
+                          {menu.name}
+                        </Link>
                       </div>
                     ))}
                   </div>
