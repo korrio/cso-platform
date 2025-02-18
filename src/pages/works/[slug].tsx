@@ -75,7 +75,7 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
   // const NEWS_FULL_URL = `${SITE_URL}/${pageData.attributes.slug}`;
   const limit = 3;
 
-  const [isLoading, setIsLoading] = useState<boolean>(true);
+  const [, setIsLoading] = useState<boolean>(true);
   const [posts, setPosts] = useState<Article[]>([]);
 
   const categorySlug = pageData.attributes.slug;
