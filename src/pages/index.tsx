@@ -69,7 +69,7 @@ export default function Home() {
           <Map />
         </div>
         <div className="container max-w-7xl px-5 py-16">
-          <div className="text-[#014870] text-[40px] font-bold  leading-[48px] mb-5">
+          <div className="text-[#21272a] text-[40px] font-bold  leading-[48px] mb-5">
             Social Network
           </div>
           <script

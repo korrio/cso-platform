@@ -52,7 +52,7 @@ export default function WhoWeAre() {
             <div className="text-center text-[#e9194b] text-4xl font-bold  uppercase leading-9 tracking-wide">
               Leadership Team
             </div>
-            <div className="text-center text-[#014870] text-[42px] font-light  leading-[46.20px]">
+            <div className="text-center text-[#21272a] text-[42px] font-light  leading-[46.20px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit.
               <br />
               Bibendum amet at molestie mattis.

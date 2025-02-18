@@ -25,7 +25,7 @@ const NewsCardLargeImage: React.FC<Props> = ({ title, url, imageUrl }) => {
           alt="Picture of the author"
         />
       </div>
-      <div className="self-stretch text-[#013755] text-[32px] font-medium  leading-[38.40px]">
+      <div className="self-stretch text-[#21272a] text-[32px] font-medium  leading-[38.40px]">
         {title}
       </div>
     </Link>

@@ -16,7 +16,7 @@ export default function AboutUs() {
             <TabAboutUs />
           </div>
           <div className="md:col-span-9 lg:col-span-10">
-            <p className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
+            <p className="mb-4 text-black ck-content text-xl font-light leading-[34px] text-justify">
               Initially focused on malaria in the five Mekong countries, the CSO
               Platform expanded its scope in 2022 to cover additional infectious
               diseases and broader regional priorities across ASEAN countries.
@@ -33,7 +33,7 @@ export default function AboutUs() {
               stakeholders, enhancing their capacities, and providing technical
               support in program design and advocacy.
             </p>
-            <p className="mb-4 text-black ck-content text-xl font-light leading-[34px]">
+            <p className="mb-4 text-black ck-content text-xl font-light leading-[34px] text-justify">
               The CSO Platform, formerly known as the Malaria Free Mekong, is a
               network of over 60 communities and Civil Society Organizations
               (CSOs) from the Mekong subregion. Established in 2014 with the
@@ -41,7 +41,7 @@ export default function AboutUs() {
               Grant, the platform spans Cambodia, Lao PDR, Myanmar, Thailand,
               and Vietnam.
             </p>
-            <p className="text-black ck-content text-xl font-light leading-[34px]">
+            <p className="text-black ck-content text-xl font-light leading-[34px] text-justify">
               Currently funded by the Global Fund under the Regional Artemisinin
               Initiative for Elimination (RAI4E) regional component, the CSO
               Platform serves as the community and civil society engagement

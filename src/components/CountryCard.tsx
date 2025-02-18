@@ -21,13 +21,13 @@ const CountryCard: React.FC<CountryProps> = ({
 }) => {
   return (
     <div
-      className={`p-5 bg-white rounded-3xl shadow-[0px_0px_94px_0px_rgba(0,0,0,0.14)] border-4 cursor-pointer
+      className={`p-4 bg-white rounded-3xl shadow-[0px_0px_94px_0px_rgba(0,0,0,0.14)] border-4 cursor-pointer
         ${isHovered ? `border-[#ffc50c]` : `border-white`}
         flex-row justify-start items-center gap-4 inline-flex transition-all duration-300`}
       onMouseEnter={() => onMouseEnter(id)}
       onMouseLeave={onMouseLeave}
     >
-      <Image src={flag} width={80} height={80} alt={name} />
+      <Image src={flag} width={56} height={56} alt={name} />
       <div>
         <div className="self-stretch text-[#606060] text-base font-semibold">
           {name}
