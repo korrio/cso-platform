@@ -1,4 +1,4 @@
-import NewsCardDefault from "@/components/news/NewsCardDefault";
+import ReportCardDefault from "@/components/news/ReportCardDefault";
 import MainLayout from "@/layouts/MainLayout";
 import { useEffect, useState } from "react";
 
@@ -66,9 +66,9 @@ export default function CommunityStories() {
           {isLoading ? (
             <>loading</>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
               {posts.map((post, index) => (
-                <NewsCardDefault
+                <ReportCardDefault
                   key={index}
                   title={post.attributes.title}
                   url={post.attributes.slug}
