@@ -91,11 +91,11 @@ const Header = () => {
 
   return (
     <>
-      <div className="px-5 py-6">
+      <div className="px-5 py-5">
         <div className="container max-w-7xl flex items-center justify-between gap-2">
-          <div className="w-52 h-[58px] relative">
+          <div className="h-[64px] relative">
             <Link href={"/"}>
-              <img src="/csologo.svg" alt="Company Logo" />
+              <img src="/csologo.svg" className="h-16" alt="Company Logo" />
             </Link>
           </div>
           <button
