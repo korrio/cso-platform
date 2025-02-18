@@ -60,7 +60,7 @@ export default function Networking() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4 px-4 md:px-16">
           <div className="md:col-span-3 lg:col-span-2">
             <div className="px-3 py-2 bg-[#ffc50c] justify-start items-center mb-4 hidden md:block">
-              <div className="grow shrink basis-0 text-white text-sm font-normal leading-none">
+              <div className="grow shrink basis-0 text-white text-base font-bold leading-none">
                 About CSO Platform
               </div>
             </div>
