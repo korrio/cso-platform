@@ -91,12 +91,12 @@ const Footer = () => {
             </div>
             <div className="col-span-4 md:text-right flex gap-3 md:justify-end">
               <div>
-                <div className="text-black text-xs pb-2">
+                <div className="text-black font-black text-xs pb-2">
                   Archive of Previous Website
                 </div>
                 <Link href={"https://www.malariafreemekong.org/"} className="">
                   <img
-                    className="w-auto h-10 md:ml-auto"
+                    className="w-auto h-10 md:ml-auto opacity-75"
                     src="/malariafreemekong-logo.png"
                     alt="Company Logo"
                   />
