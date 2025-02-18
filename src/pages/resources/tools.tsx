@@ -28,6 +28,12 @@ export interface FileAttributes {
     updatedAt: string;
   };
 }
+interface Media {
+  id: number;
+  attributes: {
+    url: string;
+  };
+}
 
 export interface ToolAttributes {
   id: number;
@@ -39,6 +45,9 @@ export interface ToolAttributes {
     publishedAt: string;
     file: {
       data: FileAttributes;
+    };
+    image: {
+      data: Media; // Image can be null if not available
     };
   };
 }
@@ -56,28 +65,32 @@ export interface CategoryAttributes {
     };
   };
 }
+const customOrder = [4, 8, 6, 2, 3, 1];
 
 export default function Tools() {
   const [categories, setCategories] = useState<CategoryAttributes[]>([]);
-  const customOrder = [
-    "Malaria and other infectious diseases",
-    "Migration and Health",
-    "One Health and Climate Change",
-    "Gender Equity, Disability, and Social Inclusion (GEDSI)",
-    "Community Led Monitoring (CLM)",
-    "Prevention of Sexual Exploitation, Abuse, and Harassment (PSEAH)",
-  ];
+
+  // 4,8,6,2,3,1
 
   useEffect(() => {
     const getDetails = async () => {
       const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}/api/tool-categories?populate[0]=tools&populate[1]=tools.file`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/tool-categories?populate[0]=tools&populate[1]=tools.file&populate[2]=tools.image`,
         {
           method: "GET",
         }
       );
       const data = await res.json();
-      setCategories(data.data);
+      const sortedCategories = data.data.sort((a: { id: number; }, b: { id: number; }) => {
+        const indexA = customOrder.indexOf(a.id);
+        const indexB = customOrder.indexOf(b.id);
+
+        return (
+          (indexA !== -1 ? indexA : customOrder.length) -
+          (indexB !== -1 ? indexB : customOrder.length)
+        );
+      });
+      setCategories(sortedCategories);
     };
     getDetails();
   }, []);
@@ -101,56 +114,44 @@ export default function Tools() {
                 </h2>
                 {category.attributes.tools?.data.length > 0 ? (
                   <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-6 px-5">
-                    {category.attributes.tools.data
-                      .sort(
-                        (a, b) =>
-                          (customOrder.indexOf(a.attributes.title) !== -1
-                            ? customOrder.indexOf(a.attributes.title)
-                            : Infinity) -
-                          (customOrder.indexOf(b.attributes.title) !== -1
-                            ? customOrder.indexOf(b.attributes.title)
-                            : Infinity)
-                      )
-                      .map((tool) => (
-                        <Link
-                          href={
-                            tool.attributes.file?.data?.attributes?.url
-                              ? `${process.env.NEXT_PUBLIC_API_URL}${tool.attributes.file.data.attributes.url}`
-                              : "#"
-                          }
-                          className="flex-col justify-start items-start gap-3 inline-flex w-full"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          key={tool.id}
-                        >
-                          <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
-                            <div className="w-full overflow-hidden">
-                              <Image
-                                src="/600x400.jpg"
-                                layout="responsive"
-                                width={600}
-                                height={800}
-                                className="object-cover aspect-[3/4] w-full h-auto"
-                                alt="Picture of the author"
-                              />
-                            </div>
+                    {category.attributes.tools.data.map((tool) => (
+                      <Link
+                        href={`/tools/${tool.attributes.slug}`}
+                        className="flex-col justify-start items-start gap-3 inline-flex w-full"
+                        key={tool.id}
+                      >
+                        <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
+                          <div className="w-full overflow-hidden">
+                            <Image
+                              src={
+                                tool.attributes.image.data !== null
+                                  ? `${process.env.NEXT_PUBLIC_API_URL}${tool.attributes.image.data.attributes.url}`
+                                  : "/600x400.jpg"
+                              }
+                              layout="responsive"
+                              width={600}
+                              height={800}
+                              className="object-cover aspect-[3/4] w-full h-auto"
+                              alt="Picture of the author"
+                            />
                           </div>
-                          <div className="self-stretch h-[60px] text-[#21272a] text-lg font-medium line-clamp-2">
-                            {tool.attributes.title}
+                        </div>
+                        <div className="self-stretch h-[60px] text-[#21272a] text-lg font-medium line-clamp-2">
+                          {tool.attributes.title}
+                        </div>
+                        <div className="self-stretch text-[#818285] text-base font-normal ">
+                          4 Minutes .{" "}
+                        </div>
+                        <div className="self-stretch justify-between items-end inline-flex">
+                          <div className="text-[#818285] text-sm font-normal  leading-[21px]">
+                            {formatDate(tool.attributes.publishedAt)}
                           </div>
-                          <div className="self-stretch text-[#818285] text-base font-normal ">
-                            4 Minutes .{" "}
-                          </div>
-                          <div className="self-stretch justify-between items-end inline-flex">
-                            <div className="text-[#818285] text-sm font-normal  leading-[21px]">
-                              {formatDate(tool.attributes.publishedAt)}
-                            </div>
-                            <button className="text-[#0277b9] text-base font-normal  underline">
-                              READ MORE
-                            </button>
-                          </div>
-                        </Link>
-                      ))}
+                          <button className="text-[#0277b9] text-base font-normal  underline">
+                            READ MORE
+                          </button>
+                        </div>
+                      </Link>
+                    ))}
                   </div>
                 ) : (
                   <p className="text-gray-400 mt-4 px-5">No tools available</p>

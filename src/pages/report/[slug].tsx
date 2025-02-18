@@ -1,5 +1,6 @@
 import MainLayout from "@/layouts/MainLayout";
 import { GetServerSideProps } from "next";
+import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 
@@ -21,7 +22,8 @@ import {
   XIcon,
 } from "react-share";
 import { useEffect, useState } from "react";
-import NewsCardDefault from "@/components/news/NewsCardDefault";
+import { formatDate } from "@/utils/formattedDate";
+import Link from "next/link";
 
 interface Category {
   id: number;
@@ -90,7 +92,7 @@ const ReportDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
   const defaultLayoutPluginInstance = defaultLayoutPlugin();
   
   const SITE_URL = `https://www.cso-platform.org`;
-  const NEWS_FULL_URL = `${SITE_URL}/${pageData.attributes.slug}`;
+  const NEWS_FULL_URL = `${SITE_URL}/report/${pageData.attributes.slug}`;
   const categorySlug = pageData.attributes.category.data.attributes.slug;
   const limit = 4;
 
@@ -178,13 +180,13 @@ const ReportDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
           <div className="pb-8">
             <Swiper
               spaceBetween={32}
-              slidesPerView={1}
+              slidesPerView={2}
               breakpoints={{
                 640: {
-                  slidesPerView: 2,
+                  slidesPerView: 3,
                 },
                 1024: {
-                  slidesPerView: 3,
+                  slidesPerView: 4,
                 },
               }}
               modules={[Navigation]}
@@ -193,16 +195,44 @@ const ReportDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
               onSwiper={(swiper) => console.log(swiper)}
             >
               {posts.map((post, index) => {
-                const { title, slug, image, publishedAt } = post.attributes;
                 return (
                   <SwiperSlide key={index}>
-                    <NewsCardDefault
-                      title={title}
-                      url={slug}
-                      imageUrl={image?.data?.attributes?.url || ""}
-                      publishedAt={publishedAt}
-                      type="report"
-                    />
+                    <Link
+                      href={`/report/${post.attributes.slug}`}
+                      className="flex-col justify-start items-start gap-3 inline-flex w-full"
+                      key={post.id}
+                    >
+                      <div className="self-stretch flex-col justify-start items-start gap-2.5 flex">
+                        <div className="w-full overflow-hidden">
+                          <Image
+                            src={
+                              post.attributes.image
+                                ? `${process.env.NEXT_PUBLIC_API_URL}${post.attributes.image.data.attributes.url}`
+                                : "/600x400.jpg"
+                            }
+                            layout="responsive"
+                            width={600}
+                            height={800}
+                            className="object-cover aspect-[3/4] w-full h-auto"
+                            alt="Picture of the author"
+                          />
+                        </div>
+                      </div>
+                      <div className="self-stretch h-[60px] text-[#21272a] text-lg font-medium line-clamp-2">
+                        {post.attributes.title}
+                      </div>
+                      <div className="self-stretch text-[#818285] text-base font-normal ">
+                        4 Minutes .{" "}
+                      </div>
+                      <div className="self-stretch justify-between items-end inline-flex">
+                        <div className="text-[#818285] text-sm font-normal  leading-[21px]">
+                          {formatDate(post.attributes.publishedAt)}
+                        </div>
+                        <button className="text-[#0277b9] text-base font-normal  underline">
+                          READ MORE
+                        </button>
+                      </div>
+                    </Link>
                   </SwiperSlide>
                 );
               })}

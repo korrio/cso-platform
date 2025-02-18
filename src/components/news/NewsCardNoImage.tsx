@@ -10,7 +10,7 @@ interface Props {
 const NewsCardNoImage: React.FC<Props> = ({ title, url, publishedAt }) => {
   return (
     <Link 
-      href={`/news/${url}`}
+      href={`/report/${url}`}
       className="flex-col justify-start items-start gap-3 inline-flex w-full"
     >
       <div className="self-stretch h-[60px] text-[#21272a] text-lg font-medium line-clamp-2">{title}</div>
