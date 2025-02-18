@@ -20,7 +20,7 @@ type MenuItem = {
 const menuList: MenuItem[] = [
   {
     name: "Malaria and other infectious diseases",
-    slug: "/works/malaria-and-other-infectious-disease",
+    slug: "/works/malaria-and-other-infectious-diseases",
   },
   {
     name: "Migration and Health",

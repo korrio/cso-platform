@@ -39,7 +39,7 @@ const Footer = () => {
                 </div>
                 <div className="flex flex-col gap-2">
                   <Link
-                    href={"/works/malaria-and-other-infectious-disease"}
+                    href={"/works/malaria-and-other-infectious-diseases"}
                     className="text-black text-xs font-normal underline leading-[14.40px]"
                   >
                     Our Work
