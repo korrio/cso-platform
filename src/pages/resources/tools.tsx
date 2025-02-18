@@ -57,6 +57,7 @@ export interface CategoryAttributes {
 
 export default function Tools() {
   const [categories, setCategories] = useState<CategoryAttributes[]>([]);
+  const customOrder = ["Malaria and other infectious diseases", "Migration and Health", "One Health and Climate Change", "Gender Equity, Disability, and Social Inclusion (GEDSI)", "Community Led Monitoring (CLM)", "Prevention of Sexual Exploitation, Abuse, and Harassment (PSEAH)"];
 
   useEffect(() => {
     const getDetails = async () => {
@@ -91,7 +92,12 @@ export default function Tools() {
                 </h2>
                 {category.attributes.tools?.data.length > 0 ? (
                   <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-6 px-5">
-                    {category.attributes.tools.data.map((tool) => (
+                  {category.attributes.tools.data
+                    .sort((a, b) =>
+                      (customOrder.indexOf(a.attributes.title) !== -1 ? customOrder.indexOf(a.attributes.title) : Infinity) -
+                      (customOrder.indexOf(b.attributes.title) !== -1 ? customOrder.indexOf(b.attributes.title) : Infinity)
+                    )
+                    .map((tool) => (
                       <div
                         key={tool.id}
                         className="h-10 px-2 py-3 bg-[#ffc50c]/25 rounded"
@@ -102,21 +108,16 @@ export default function Tools() {
                               ? `${process.env.NEXT_PUBLIC_API_URL}${tool.attributes.file.data.attributes.url}`
                               : "#"
                           }
-                          className="text-black text-base font-normal  leading-none tracking-wide flex"
+                          className="text-black text-base font-normal leading-none tracking-wide flex"
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          <img
-                            className="h-4 w-4 mr-3"
-                            src="/folder-fill.svg"
-                          />
-                          <div className="line-clamp-1">
-                            {tool.attributes.title}
-                          </div>
+                          <img className="h-4 w-4 mr-3" src="/folder-fill.svg" />
+                          <div className="line-clamp-1">{tool.attributes.title}</div>
                         </a>
                       </div>
                     ))}
-                  </div>
+                </div>
                 ) : (
                   <p className="text-gray-400 mt-4 px-5">No tools available</p>
                 )}
