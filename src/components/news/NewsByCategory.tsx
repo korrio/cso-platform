@@ -3,6 +3,7 @@ import Spinner from "../Spinner";
 import NewsCardDefault from "./NewsCardDefault";
 import NewsCardNoImage from "./NewsCardNoImage";
 import NewsCardLargeImage from "./NewsCardLargeImage";
+import ReportCardDefault from "./ReportCardDefault";
 
 interface Props {
   category: string;
@@ -36,7 +37,11 @@ interface Article {
   attributes: ArticleAttributes;
 }
 
-const NewsByCategory: React.FC<Props> = ({ category, limit, type = "default" }) => {
+const NewsByCategory: React.FC<Props> = ({
+  category,
+  limit,
+  type = "default",
+}) => {
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [posts, setPosts] = useState<Article[]>([]);
 
@@ -61,45 +66,60 @@ const NewsByCategory: React.FC<Props> = ({ category, limit, type = "default" }) 
         <Spinner />
       ) : (
         <>
-        {posts.map((post, index) => {
-          const { title, slug, image } = post.attributes;
+          {posts.map((post, index) => {
+            const { title, slug, image } = post.attributes;
 
-          // Render different components based on the `type` prop or image availability
-          if (type === "large-image" && image && image.data) {
-            // Render large image card
-            return (
-              <NewsCardLargeImage
-                key={index}
-                title={title}
-                url={slug}
-                imageUrl={image.data.attributes.url}
-              />
-            );
-          } else if (type === "no-image" || !image || !image.data) {
-            // Render no image card
-            return (
-              <NewsCardNoImage
-                key={index}
-                title={title}
-                url={slug}
-                publishedAt={post.attributes.publishedAt}
-              />
-            );
-          } else {
-            // Render default image card
-            return (
-              <NewsCardDefault
-                key={index}
-                title={title}
-                url={slug}
-                imageUrl={image.data.attributes.url}
-                publishedAt={post.attributes.publishedAt}
-                type="news"
-              />
-            );
-          }
-        })}
-      </>
+            // Render different components based on the `type` prop or image availability
+            if (type === "large-image" && image && image.data) {
+              // Render large image card
+              return (
+                <NewsCardLargeImage
+                  key={index}
+                  title={title}
+                  url={slug}
+                  imageUrl={image.data.attributes.url}
+                />
+              );
+            } else if (type === "no-image" || !image || !image.data) {
+              // Render no image card
+              return (
+                <NewsCardNoImage
+                  key={index}
+                  title={title}
+                  url={slug}
+                  publishedAt={post.attributes.publishedAt}
+                />
+              );
+            } else if (type === "report") {
+              return (
+                <ReportCardDefault
+                  key={index}
+                  title={title}
+                  url={slug}
+                  imageUrl={
+                    post.attributes.image.data !== null
+                      ? post.attributes.image.data.attributes.url
+                      : ""
+                  }
+                  type="report"
+                  publishedAt={post.attributes.publishedAt}
+                />
+              );
+            } else {
+              // Render default image card
+              return (
+                <NewsCardDefault
+                  key={index}
+                  title={title}
+                  url={slug}
+                  imageUrl={image.data.attributes.url}
+                  publishedAt={post.attributes.publishedAt}
+                  type="news"
+                />
+              );
+            }
+          })}
+        </>
       )}
     </>
   );

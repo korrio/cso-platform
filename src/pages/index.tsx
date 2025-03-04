@@ -54,8 +54,8 @@ export default function Home() {
               <div className="flex flex-col gap-8">
                 <NewsByCategory
                   category={"new-report"}
-                  limit={4}
-                  type="no-image"
+                  limit={1}
+                  type="report"
                 />
               </div>
             </div>
