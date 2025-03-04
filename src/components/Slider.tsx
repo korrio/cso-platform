@@ -12,24 +12,27 @@ const images = [
 
 const Slider = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [isPlaying, setIsPlaying] = useState(true);
 
   const nextSlide = () => {
     setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
   };
 
-/*   const prevSlide = () => {
+  const prevSlide = () => {
     setCurrentIndex((prevIndex) =>
       prevIndex === 0 ? images.length - 1 : prevIndex - 1
     );
-  }; */
+  };
 
   useEffect(() => {
+    if (!isPlaying) return;
+
     const interval = setInterval(() => {
       nextSlide();
-    }, 5000); // Change slide every 5 seconds
+    }, 5000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [isPlaying]);
 
   return (
     <div className="relative w-full h-[500px] mx-auto overflow-hidden">
@@ -49,21 +52,20 @@ const Slider = () => {
           </div>
         ))}
       </div>
-      {/* Left Button */}
-{/*       <button
+      <button
         onClick={prevSlide}
-        className="absolute left-2 top-1/2 -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full shadow-md"
+        className="absolute left-2 top-1/2 -translate-y-1/2 bg-gray-800 text-white rounded-full shadow-md w-10 h-10"
       >
         ❮
-      </button> */}
+      </button>
 
-      {/* Right Button */}
-{/*       <button
+      <button
         onClick={nextSlide}
-        className="absolute right-2 top-1/2 -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full shadow-md"
+        className="absolute right-2 top-1/2 -translate-y-1/2 bg-gray-800 text-white rounded-full shadow-md w-10 h-10"
       >
         ❯
-      </button> */}
+      </button>
+      
       <div className="absolute bottom-4 flex justify-center w-full gap-2">
         {images.map((_, index) => (
           <span
@@ -74,6 +76,13 @@ const Slider = () => {
           ></span>
         ))}
       </div>
+
+      <button
+        onClick={() => setIsPlaying(!isPlaying)}
+        className="absolute bottom-10 right-10 bg-gray-800 text-white px-4 py-2 rounded-full shadow-md"
+      >
+        {isPlaying ? "Pause" : "Play"}
+      </button>
     </div>
   );
 };
