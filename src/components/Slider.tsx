@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 
 const images = [
-  "/slides/slide0.jpg",
+  "/slides/slide250519.webp",
   "/slides/slide1.jpg",
   "/slides/slide2.jpg",
   "/slides/slide3.jpg",
