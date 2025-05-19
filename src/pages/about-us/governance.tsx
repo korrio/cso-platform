@@ -195,11 +195,6 @@ const staffData = {
       image: "/people/YomMeu.jpg", // Placeholder will be used
     },
     {
-      name: "Ms. Pysal Eart",
-      country: "Cambodia - PSI",
-      image: "/people/PysalEart.jpg", // Placeholder will be used
-    },
-    {
       name: "Ms. Phoutthakone Norphansy",
       country: "Focal Point, Lao PDR - CHIAS",
       image: "/people/PhoutthakoneNorphansy.jpg", // Placeholder will be used
@@ -218,11 +213,6 @@ const staffData = {
       name: "Ms. Moh Moh Lwin",
       country: "Focal Point, Myanmar - SCH",
       image: "/people/MohMohLwin.jpg", // Placeholder will be used
-    },
-    {
-      name: "Ms. Hnin Su Su Khin",
-      country: "Myanmar - URC",
-      image: "/people/HninSuSuKhin.jpg", // Placeholder will be used
     },
     {
       name: "Mr. Sai Nay Min Shein",
