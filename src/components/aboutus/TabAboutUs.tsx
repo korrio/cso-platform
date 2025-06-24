@@ -32,6 +32,10 @@ const menuList: MenuItem[] = [
     slug: "/about-us/governance",
   },
   {
+    name: "One Health and Climate Change Committee",
+    slug: "/about-us/one-health-and-climate-change-committee",
+  },
+  {
     name: "Networking",
     slug: "/about-us/networking",
   },
