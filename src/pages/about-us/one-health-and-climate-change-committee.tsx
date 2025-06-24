@@ -120,14 +120,14 @@ const staffData = {
     {
       name: "Professor Maxine Whittaker",
       position: "CSO Representative to Global Fund RAI4E Regional Steering Committee (RAI RSC)",
-      image: "/people/MaxineWhittaker.JPG",
+      image: "/people/MaxineWhittaker.jpg",
     },
   ],
   rscRepresentatives: [
     {
       name: "Viengakhone Souriyo",
       country: "Lao PDR",
-      image: "/people/ViengakhoneSouriyo.JPG", // Placeholder will be used
+      image: "/people/ViengakhoneSouriyo.jpg", // Placeholder will be used
     },
     {
       name: "Dr. Serge Morand",
