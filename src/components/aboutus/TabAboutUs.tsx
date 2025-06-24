@@ -32,31 +32,60 @@ const menuList: MenuItem[] = [
     slug: "/about-us/governance",
   },
   {
-    name: "One Health and Climate Change Committee",
-    slug: "/about-us/one-health-and-climate-change-committee",
-  },
-  {
     name: "Networking",
     slug: "/about-us/networking",
   },
 ];
 
+const menuList2: MenuItem[] = [
+  {
+    name: "Committee",
+    slug: "/about-us/one-health-and-climate-change-committee",
+  },
+];
+
+// Merge the two arrays into a new array
+const mergedMenuList: MenuItem[] = [...menuList, ...menuList2];
 
 const TabAboutUs = () => {
   const router = useRouter();
   const { asPath } = router; // Get the current path
-  const [selected, setSelected] = useState(menuList[0]);
+  const [selected, setSelected] = useState(mergedMenuList[0]);
 
   const handleSelectChange = (item: MenuItem) => {
     setSelected(item);
     router.push(item.slug);
   };
 
-
   return (
     <div className="container max-w-7xl">
-      <div className="flex-col items-start md:gap-3 md:flex justify-center w-full hidden">
+      <div className="px-3 py-2 bg-[#ffc50c] justify-start items-center mb-4 hidden md:block">
+        <div className="grow shrink basis-0 text-white text-base font-bold leading-none">
+          About CSO Platform
+        </div>
+      </div>
+      <div className="flex-col items-start md:gap-3 md:flex justify-center w-full hidden mb-4">
         {menuList.map((item, index) => (
+          <Link
+            key={index}
+            href={item.slug}
+            className={`py-2 w-full border-b text-base leading-[17.60px] ${
+              asPath === item.slug
+                ? "text-[#e9194b] font-bold border-[#e9194b]"
+                : "text-black font-normal border-[#ffc50c]"
+            }`} // Add 'font-bold' if the path matches
+          >
+            {item.name}
+          </Link>
+        ))}
+      </div>
+      <div className="px-3 py-2 bg-[#ffc50c] justify-start items-center mb-4 hidden md:block">
+        <div className="grow shrink basis-0 text-white text-base font-bold leading-none">
+        One Health and Climate Change
+        </div>
+      </div>
+      <div className="flex-col items-start md:gap-3 md:flex justify-center w-full hidden">
+        {menuList2.map((item, index) => (
           <Link
             key={index}
             href={item.slug}
@@ -92,13 +121,15 @@ const TabAboutUs = () => {
               "transition duration-100 ease-in data-[leave]:data-[closed]:opacity-0"
             )}
           >
-            {menuList.map((item) => (
+            {mergedMenuList.map((item) => (
               <ListboxOption
                 key={item.slug}
                 value={item}
                 className="group flex cursor-default items-center gap-2 rounded-lg py-2 px-4 select-none data-[focus]:bg-white/10"
               >
-                <div className="text-base font-light text-black">{item.name}</div>
+                <div className="text-base font-light text-black">
+                  {item.name}
+                </div>
               </ListboxOption>
             ))}
           </ListboxOptions>
