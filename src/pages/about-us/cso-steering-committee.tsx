@@ -2,7 +2,7 @@
 import TabAboutUs from "@/components/aboutus/TabAboutUs";
 import MainLayout from "@/layouts/MainLayout";
 
-export default function Governance() {
+export default function CsoSteeringCommittee() {
   return (
     <MainLayout>
       <div className="container max-w-7xl">

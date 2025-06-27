@@ -28,10 +28,6 @@ const menuList: MenuItem[] = [
     slug: "/about-us/goal-objectives",
   },
   {
-    name: "Governance",
-    slug: "/about-us/governance",
-  },
-  {
     name: "Networking",
     slug: "/about-us/networking",
   },
@@ -39,8 +35,12 @@ const menuList: MenuItem[] = [
 
 const menuList2: MenuItem[] = [
   {
-    name: "Committee",
-    slug: "/about-us/one-health-and-climate-change-committee",
+    name: "CSO Steering Committee",
+    slug: "/about-us/cso-steering-committee",
+  },
+  {
+    name: "One Health Committee",
+    slug: "/about-us/one-health-committee",
   },
 ];
 
@@ -81,7 +81,7 @@ const TabAboutUs = () => {
       </div>
       <div className="px-3 py-2 bg-[#ffc50c] justify-start items-center mb-4 hidden md:block">
         <div className="grow shrink basis-0 text-white text-base font-bold leading-none">
-        One Health and Climate Change
+          Governance
         </div>
       </div>
       <div className="flex-col items-start md:gap-3 md:flex justify-center w-full hidden">
