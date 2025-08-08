@@ -253,8 +253,13 @@ const staffData: StaffData = {
     {
       name: "Dr. Soy Ty Kheang",
       country: "Cambodia",
-      image: null,
+      image: "/people/SoyTy.jpg",
       bio: "A senior public health expert with over 20 years of experience leading infectious disease control efforts in the Greater Mekong Subregion. In Cambodia, he has advanced malaria elimination, TB surveillance, and HIV programs, including the national TB prevalence survey. His recent work focuses on high-threat pathogen (HTP) preparedness, antimicrobial resistance (AMR), and the One Health approach, collaborating with key ministries to strengthen detection, response, and bio surveillance systems. He also supports the development of diagnostic tools, clinical protocols, and infection prevention measures."
     },
+    {
+      name: "Shreehari Acharya",
+      position: "CSO Secretariat",
+      image: "/people/ShreehariAcharya.jpg", // Placeholder will be used
+    }
   ],
 };
