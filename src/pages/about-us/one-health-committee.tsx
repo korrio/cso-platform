@@ -258,8 +258,9 @@ const staffData: StaffData = {
     },
     {
       name: "Shreehari Acharya",
-      position: "CSO Secretariat",
-      image: "/people/ShreehariAcharya.jpg", // Placeholder will be used
+      country: "CSO Secretariat",
+      image: "/people/ShreehariAcharya.jpg",
+      bio: "CSO Secretariat member supporting the One Health Committee initiatives and coordination activities."
     }
   ],
 };
