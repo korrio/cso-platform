@@ -58,7 +58,16 @@ interface ArticleAttributes {
   updatedAt: string;
   publishedAt: string;
   locale: string;
-  ckeditor_content: string;
+  ckeditor_content?: string;
+  tool_category?: {
+    data: {
+      id: number;
+      attributes: {
+        name: string;
+        slug: string;
+      };
+    };
+  };
   image: {
     data: Media; // Image can be null if not available
   };
@@ -82,13 +91,26 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
 
   useEffect(() => {
     const getDetails = async () => {
-      const res = await fetch(
+      // First try to fetch tools for this category
+      let res = await fetch(
         `${process.env.NEXT_PUBLIC_API_URL}/api/tools?filters[tool_category][slug][$eq]=${categorySlug}&fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[tool_category][fields]=name,slug&pagination[limit]=${limit}`,
         {
           method: "GET",
         }
       );
-      const data = await res.json();
+      let data = await res.json();
+      
+      // If no tools found, try to fetch recent articles/reports
+      if (!data.data || data.data.length === 0) {
+        res = await fetch(
+          `${process.env.NEXT_PUBLIC_API_URL}/api/articles?fields[0]=title&fields[1]=slug&fields[2]=publishedAt&populate[image][fields][1]=url&populate[category][fields]=name,slug&pagination[limit]=${limit}&sort=publishedAt:desc`,
+          {
+            method: "GET",
+          }
+        );
+        data = await res.json();
+      }
+      
       setPosts(data.data);
       setIsLoading(false);
     };
@@ -132,20 +154,30 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
             <div
               className="py-8 text-black ck-content text-xl font-light leading-[34px]"
               dangerouslySetInnerHTML={{
-                __html: pageData.attributes.ckeditor_content.replaceAll(
-                  '"/uploads',
-                  `"${process.env.NEXT_PUBLIC_API_URL}/uploads`
-                ),
+                __html: pageData.attributes.ckeditor_content
+                  .replaceAll(
+                    '"/uploads',
+                    `"${process.env.NEXT_PUBLIC_API_URL}/uploads`
+                  )
+                  .replaceAll(
+                    '/about-us/governance',
+                    '/about-us/cso-steering-committee'
+                  ),
               }}
             ></div>
           </div>
           <div className="col-span-12 lg:col-span-2 xl:col-span-2">
-            <h4 className="font-bold mb-6">Tools Download</h4>
+            <h4 className="font-bold mb-6">Related Resources</h4>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-4">
               {posts.map((post, index) => {
+                // Determine the correct link based on whether it's a tool or article
+                const linkHref = post.attributes.tool_category 
+                  ? `/tools/${post.attributes.slug}` 
+                  : `/news/${post.attributes.slug}`;
+                
                 return (
                   <Link
-                    href={`/report/${post.attributes.slug}`}
+                    href={linkHref}
                     className="flex-col justify-start items-start gap-2 inline-flex w-full"
                     key={index}
                   >
@@ -154,7 +186,7 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
                         <Image
                           //src="/600x400.jpg"
                           src={
-                            post.attributes.image
+                            post.attributes.image && post.attributes.image.data
                               ? `${process.env.NEXT_PUBLIC_API_URL}${post.attributes.image.data.attributes.url}`
                               : "/600x400.jpg"
                           }
@@ -170,7 +202,6 @@ const WorkDetail: React.FC<NewsDetailProps> = ({ pageData }) => {
                       {post.attributes.title}
                     </div>
                     <div className="self-stretch text-[#818285] text-xs font-normal ">
-                      4 Minutes .{" "}
                     </div>
                     <div className="self-stretch justify-between items-end inline-flex">
                       <div className="text-[#818285] text-xs font-normal">

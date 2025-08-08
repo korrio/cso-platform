@@ -3,6 +3,7 @@
 import ElfsightWidget from "@/components/ElfsightWidget";
 import Map from "@/components/Map";
 import NewsByCategory from "@/components/news/NewsByCategory";
+import ToolsByCategory from "@/components/news/ToolsByCategory";
 import Slider from "@/components/Slider";
 import MainLayout from "@/layouts/MainLayout";
 
@@ -37,9 +38,7 @@ export default function Home() {
                   New Tools and Resources
                 </div>
               </div>
-              <NewsByCategory
-                category={"new-tools-and-resources"}
-                limit={2}
+              <ToolsByCategory
                 type="large-image"
               />
             </div>

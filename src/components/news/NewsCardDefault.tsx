@@ -38,7 +38,6 @@ const NewsCardDefault: React.FC<Props> = ({ title, url, imageUrl, publishedAt, t
         {title}
       </div>
       <div className="self-stretch text-[#818285] text-base font-normal ">
-        4 Minutes .{" "}
       </div>
       <div className="self-stretch justify-between items-end inline-flex">
         <div className="text-[#818285] text-sm font-normal  leading-[21px]">

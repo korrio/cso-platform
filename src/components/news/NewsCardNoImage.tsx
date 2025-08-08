@@ -15,7 +15,6 @@ const NewsCardNoImage: React.FC<Props> = ({ title, url, publishedAt }) => {
     >
       <div className="self-stretch h-[60px] text-[#21272a] text-lg font-medium line-clamp-2">{title}</div>
       <div className="self-stretch text-[#818285] text-base font-normal ">
-        4 Minutes .{" "}
       </div>
       <div className="self-stretch justify-between items-end inline-flex">
         <div className="text-[#818285] text-sm font-normal  leading-[21px]">
